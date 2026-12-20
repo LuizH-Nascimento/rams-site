@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAMS: 내 PC를 Claude와 다른 AI에 연결하는 AI</title>
+<meta name="description" content="RAMS는 PC와 휴대폰용 앱입니다. 로컬 AI가 사용자와 대화하고, PC를 Claude, GPT 및 다른 AI에 연결합니다. 실시간 모니터, 감독자, 일시정지, QR Code로 휴대폰 페어링을 지원합니다.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#1E0E38">
+<meta property="og:title" content="RAMS: 내 PC를 Claude와 다른 AI에 연결하는 AI">
+<meta property="og:description" content="PC에서 AI와 대화합니다. AI는 사용자를 Claude와 다른 AI에 연결하고, 사용자의 승인을 받아 무거운 작업을 넘기며, 모든 과정은 휴대폰으로도 확인할 수 있습니다.">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="pt-BR" href="../index.html">
+<link rel="alternate" hreflang="en" href="../en/index.html">
+<link rel="alternate" hreflang="es" href="../es/index.html">
+<link rel="alternate" hreflang="fr" href="../fr/index.html">
+<link rel="alternate" hreflang="de" href="../de/index.html">
+<link rel="alternate" hreflang="it" href="../it/index.html">
+<link rel="alternate" hreflang="ru" href="../ru/index.html">
+<link rel="alternate" hreflang="tr" href="../tr/index.html">
+<link rel="alternate" hreflang="ar" href="../ar/index.html">
+<link rel="alternate" hreflang="hi" href="../hi/index.html">
+<link rel="alternate" hreflang="id" href="../id/index.html">
+<link rel="alternate" hreflang="ja" href="../ja/index.html">
+<link rel="alternate" hreflang="ko" href="../ko/index.html">
+<link rel="alternate" hreflang="zh-CN" href="../zh/index.html">
+<link rel="icon" href="../img/ram-ativo-pequeno.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/idioma.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">본문으로 건너뛰기</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="RAMS, 페이지 처음">
+    <img src="../img/ram-ativo-pequeno.svg" alt="" width="36" height="30">
+    <span>RAMS</span>
+  </a>
+  <nav aria-label="섹션">
+    <ul>
+      <li><a href="#o-que-e">RAMS란</a></li>
+      <li><a href="#recursos">기능</a></li>
+      <li><a href="#perguntas">질문</a></li>
+      <li><a class="nav-baixar" href="#download">다운로드</a></li>
+    </ul>
+  </nav>
+  <details class="idioma">
+    <summary><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16"><span class="so-leitor">언어: 한국어</span><span aria-hidden="true">KO</span></summary>
+    <ul aria-label="언어">
+      <li><a href="../index.html" lang="pt-BR" hreflang="pt-BR"><img class="bandeira" src="../img/bandeiras/br.svg" alt="" width="24" height="16">Português (Brasil)</a></li>
+      <li><a href="../en/index.html" lang="en" hreflang="en"><img class="bandeira" src="../img/bandeiras/us.svg" alt="" width="24" height="16">English</a></li>
+      <li><a href="../es/index.html" lang="es" hreflang="es"><img class="bandeira" src="../img/bandeiras/es.svg" alt="" width="24" height="16">Español</a></li>
+      <li><a href="../fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="../img/bandeiras/fr.svg" alt="" width="24" height="16">Français</a></li>
+      <li><a href="../de/index.html" lang="de" hreflang="de"><img class="bandeira" src="../img/bandeiras/de.svg" alt="" width="24" height="16">Deutsch</a></li>
+      <li><a href="../it/index.html" lang="it" hreflang="it"><img class="bandeira" src="../img/bandeiras/it.svg" alt="" width="24" height="16">Italiano</a></li>
+      <li><a href="../ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="../img/bandeiras/ru.svg" alt="" width="24" height="16">Русский</a></li>
+      <li><a href="../tr/index.html" lang="tr" hreflang="tr"><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16">Türkçe</a></li>
+      <li><a href="../ar/index.html" lang="ar" hreflang="ar"><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16">العربية</a></li>
+      <li><a href="../hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="../img/bandeiras/in.svg" alt="" width="24" height="16">हिन्दी</a></li>
+      <li><a href="../id/index.html" lang="id" hreflang="id"><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16">Bahasa Indonesia</a></li>
+      <li><a href="../ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="../img/bandeiras/jp.svg" alt="" width="24" height="16">日本語</a></li>
+      <li><a href="../ko/index.html" lang="ko" hreflang="ko" aria-current="page"><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16">한국어</a></li>
+      <li><a href="../zh/index.html" lang="zh-CN" hreflang="zh-CN"><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16">简体中文</a></li>
+    </ul>
+  </details>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+  <section class="hero" id="inicio" aria-labelledby="titulo">
+    <img class="ram" src="../img/ram-ativo.svg" alt="">
+    <p class="selo">테스트 버전 곧 공개</p>
+    <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">내 PC를 Claude와 다른 AI에 연결하는 AI.</span></h1>
+    <p class="sub">로컬 AI와 글이나 음성으로 대화합니다. 작업이 크면 사용자의 승인을 받아 Claude나 GPT에 넘기고, 모든 단계를 휴대폰으로도 확인할 수 있습니다.</p>
+    <div class="acoes">
+      <a class="botao forte" href="#download">테스트 버전 다운로드</a>
+      <a class="botao" href="#o-que-e">작동 방식</a>
+    </div>
+    <ul class="garantias" aria-label="한눈에 보기">
+      <li>내 PC에서 시작합니다</li>
+      <li>승인 없이는 아무것도 나가지 않습니다</li>
+      <li>한 번 눌러 일시정지</li>
+      <li>화면 낭독기를 위해 만들었습니다</li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="o-que-e" aria-labelledby="t-o-que-e">
+    <h2 id="t-o-que-e">RAMS란 무엇인가요</h2>
+    <p class="intro">PC와 휴대폰용 앱으로, AI가 내 컴퓨터에서 직접 실행됩니다. AI는 혼자 할 수 있는 일은 스스로 처리합니다. 더 큰 힘이 필요하면 Claude나 GPT로 보내자고 제안하고, 이유를 설명한 뒤 사용자의 승인을 기다립니다. AutoTask가 작업을 넘기고, 진행을 지켜보고, 결과를 가져옵니다.</p>
+    <ol class="fluxo" aria-label="RAMS에서 작업이 진행되는 모습">
+      <li class="cartao"><span class="passo" aria-hidden="true">1</span><h3>사용자가 요청합니다</h3><p>글이나 음성으로, PC나 휴대폰에서.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>로컬 AI가 답합니다</h3><p>AI가 혼자 할 수 있는 일은 내 컴퓨터에 남습니다.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">3</span><h3>AutoTask가 넘깁니다</h3><p>큰 작업은 사용자의 승인을 받아 Claude나 GPT로 갑니다.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">4</span><h3>사용자가 지켜봅니다</h3><p>결과가 올 때까지 모니터가 각 단계를 보여 줍니다.</p></li>
+    </ol>
+  </section>
+
+  <section class="bloco" id="por-que" aria-labelledby="t-por-que">
+    <h2 id="t-por-que">왜 사용할까요</h2>
+    <ul class="tres">
+      <li class="cartao"><h3>AI는 직접 고릅니다</h3><p>이미 쓰는 AI를 연결하세요. 로컬 AI가 일상 작업을 맡고, 작업이 필요할 때만 다른 AI를 부르며 그 이유를 알려 줍니다.</p></li>
+      <li class="cartao"><h3>주도권은 사용자에게</h3><p>승인 없이는 아무것도 보내지 않습니다. 일시정지 버튼은 모든 화면 위쪽에 있으며, 모든 것을 즉시 멈춥니다.</p></li>
+      <li class="cartao"><h3>어디서든</h3><p>QR Code로 휴대폰과 PC를 페어링하고, 자리를 떠나서도 작업을 지켜보세요.</p></li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="recursos" aria-labelledby="t-recursos">
+    <h2 id="t-recursos">기능</h2>
+    <ul class="grade">
+      <li class="cartao"><h3>중심에 로컬 AI</h3><p>텍스트 입력창과 마이크가 있는 채팅. 대화는 내 PC에서 시작됩니다.</p></li>
+      <li class="cartao"><h3>AI 계정</h3><p>원하는 AI를 연결하는 탭입니다. Claude, ChatGPT, Gemini, Ollama의 로컬 AI, 그리고 채팅, 이미지, 영상용 다른 AI를 연결할 수 있습니다.</p></li>
+      <li class="cartao"><h3>AutoTask</h3><p>작업을 Claude나 GPT에 넘기고, 선택한 이유를 함께 알려 줍니다. 허용하면 작업 수와 일수 한도 안에서 알아서 보냅니다.</p></li>
+      <li class="cartao"><h3>실시간 모니터</h3><p>짧은 문장으로 보여 주는 타임라인: 전송됨, 작업 중, 결과 수신.</p></li>
+      <li class="cartao"><h3>감독자</h3><p>몇 시간 동안 켜 두고, 하루 한도를 정하고, 사용량을 확인하세요. 원하면 매일 자동으로 다시 켜집니다.</p></li>
+      <li class="cartao"><h3>언제나 곁에 있는 일시정지</h3><p>모든 화면에서 작동 중인지 일시정지인지 글로 알려 줍니다.</p></li>
+      <li class="cartao"><h3>QR Code로 연결하는 휴대폰</h3><p>PC에 보이는 코드에 카메라를 대면 끝입니다.</p></li>
+      <li class="cartao"><h3>화면마다 도움말</h3><p>각 제목 옆의 “?” 버튼이 그 기능을 쉬운 말로 설명합니다.</p></li>
+      <li class="cartao"><h3>진짜 접근성</h3><p>화면 낭독기, 키보드, 글꼴 크기 조절, 고대비를 지원합니다. 모든 상태를 글로 알려 줍니다.</p></li>
+      <li class="cartao"><h3>깔끔한 화면</h3><p>미니멀하고 어두우며 방해 요소가 없어서, 몇 시간을 일해도 지치지 않습니다.</p></li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="perguntas" aria-labelledby="t-perguntas">
+    <h2 id="t-perguntas">질문</h2>
+    <div class="faq">
+      <details class="cartao">
+        <summary><h3>내 PC에서 테스트해도 안전한가요?</h3></summary>
+        <p>테스트 버전은 테스트하는 사람의 PC가 망가지지 않도록 만들었습니다. 일부러 기능을 제한했고, 시스템과 분리되어 실행되며, 자기 폴더 밖의 것은 건드리지 않습니다.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>어떤 AI를 연결할 수 있나요?</h3></summary>
+        <p>Claude, ChatGPT, Gemini, Ollama의 로컬 AI는 이미 목록에 있습니다. 채팅, 이미지, 영상용 다른 AI도 PC 앱, 웹사이트, 명령줄로 추가할 수 있습니다.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>RAMS가 내 비밀번호를 저장하나요?</h3></summary>
+        <p>아니요. AI의 이름, 종류, 연결 방식만 기록합니다. 로그인은 각 AI의 앱이나 웹사이트에 그대로 남습니다.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>AI 비용을 내야 하나요?</h3></summary>
+        <p>RAMS는 이미 가진 계정을 사용합니다. 각 AI는 그곳에서 내 계정의 요금제와 한도를 따릅니다.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>알아서 움직이나요?</h3></summary>
+        <p>사용자가 허용한 것만 합니다. 전송할 때마다 사용자의 승인이 필요하거나, 직접 정한 작업 수와 일수 한도가 있습니다. 일시정지하면 즉시 모두 멈춥니다.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>테스트 버전에서 안 되는 것은 무엇인가요?</h3></summary>
+        <p>RAMS를 알아보는 데 필요한 기본 기능이 들어 있습니다. 일부 기능은 정식 버전까지 제한됩니다. 사용자의 의견이 무엇을 먼저 만들지 정하는 데 도움이 됩니다.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>오픈 소스로 공개되나요?</h3></summary>
+        <p>네. 테스트 버전 다음에 오픈 소스 버전이 나옵니다. 완전히 수정할 수 있습니다.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>휴대폰이 꼭 필요한가요?</h3></summary>
+        <p>아니요. RAMS는 PC만으로 작동합니다. 휴대폰은 멀리서 지켜보고 일시정지할 수 있는 추가 기능입니다.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="bloco" id="download" aria-labelledby="t-download">
+    <h2 id="t-download">다운로드</h2>
+    <div class="cartao baixar">
+      <img class="ram-p" src="../img/ram-ativo.svg" alt="">
+      <div>
+        <p class="destaque">누구보다 먼저 RAMS를 써 보세요.</p>
+        <p>첫 버전은 테스트 버전입니다. 기능이 제한되어 있고, 테스트하는 사람의 PC가 망가지지 않도록 만들었습니다.</p>
+        <p>이후에 완전히 수정할 수 있는 오픈 소스 버전이 나옵니다.</p>
+        <p class="em-breve">곧 다운로드 가능</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <p>RAMS, Ram’s Studio 제작. 테스트 버전, 개발 중입니다.</p>
+</footer>
+</body>
+</html>

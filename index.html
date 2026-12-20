@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAMS: uma IA que conecta o seu PC ao Claude e a outras IAs</title>
+<meta name="description" content="RAMS é um app de PC e celular com uma IA local que conversa com você e conecta o seu PC ao Claude, ao GPT e a outras IAs, com monitor ao vivo, supervisor, pausa e pareamento do celular por QR Code.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#1E0E38">
+<meta property="og:title" content="RAMS: uma IA que conecta o seu PC ao Claude e a outras IAs">
+<meta property="og:description" content="Você conversa com uma IA no seu PC. Ela conecta você ao Claude e a outras IAs, repassa o trabalho pesado com o seu OK, e você acompanha tudo, até pelo celular.">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="pt-BR" href="index.html">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<link rel="alternate" hreflang="es" href="es/index.html">
+<link rel="alternate" hreflang="fr" href="fr/index.html">
+<link rel="alternate" hreflang="de" href="de/index.html">
+<link rel="alternate" hreflang="it" href="it/index.html">
+<link rel="alternate" hreflang="ru" href="ru/index.html">
+<link rel="alternate" hreflang="tr" href="tr/index.html">
+<link rel="alternate" hreflang="ar" href="ar/index.html">
+<link rel="alternate" hreflang="hi" href="hi/index.html">
+<link rel="alternate" hreflang="id" href="id/index.html">
+<link rel="alternate" hreflang="ja" href="ja/index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="zh-CN" href="zh/index.html">
+<link rel="icon" href="img/ram-ativo-pequeno.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/idioma.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="RAMS, início da página">
+    <img src="img/ram-ativo-pequeno.svg" alt="" width="36" height="30">
+    <span>RAMS</span>
+  </a>
+  <nav aria-label="Seções">
+    <ul>
+      <li><a href="#o-que-e">O que é</a></li>
+      <li><a href="#recursos">Recursos</a></li>
+      <li><a href="#perguntas">Perguntas</a></li>
+      <li><a class="nav-baixar" href="#download">Download</a></li>
+    </ul>
+  </nav>
+  <details class="idioma">
+    <summary><img class="bandeira" src="img/bandeiras/br.svg" alt="" width="24" height="16"><span class="so-leitor">Idioma: Português (Brasil)</span><span aria-hidden="true">PT</span></summary>
+    <ul aria-label="Idioma">
+      <li><a href="index.html" lang="pt-BR" hreflang="pt-BR" aria-current="page"><img class="bandeira" src="img/bandeiras/br.svg" alt="" width="24" height="16">Português (Brasil)</a></li>
+      <li><a href="en/index.html" lang="en" hreflang="en"><img class="bandeira" src="img/bandeiras/us.svg" alt="" width="24" height="16">English</a></li>
+      <li><a href="es/index.html" lang="es" hreflang="es"><img class="bandeira" src="img/bandeiras/es.svg" alt="" width="24" height="16">Español</a></li>
+      <li><a href="fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="img/bandeiras/fr.svg" alt="" width="24" height="16">Français</a></li>
+      <li><a href="de/index.html" lang="de" hreflang="de"><img class="bandeira" src="img/bandeiras/de.svg" alt="" width="24" height="16">Deutsch</a></li>
+      <li><a href="it/index.html" lang="it" hreflang="it"><img class="bandeira" src="img/bandeiras/it.svg" alt="" width="24" height="16">Italiano</a></li>
+      <li><a href="ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="img/bandeiras/ru.svg" alt="" width="24" height="16">Русский</a></li>
+      <li><a href="tr/index.html" lang="tr" hreflang="tr"><img class="bandeira" src="img/bandeiras/tr.svg" alt="" width="24" height="16">Türkçe</a></li>
+      <li><a href="ar/index.html" lang="ar" hreflang="ar"><img class="bandeira" src="img/bandeiras/sa.svg" alt="" width="24" height="16">العربية</a></li>
+      <li><a href="hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="img/bandeiras/in.svg" alt="" width="24" height="16">हिन्दी</a></li>
+      <li><a href="id/index.html" lang="id" hreflang="id"><img class="bandeira" src="img/bandeiras/id.svg" alt="" width="24" height="16">Bahasa Indonesia</a></li>
+      <li><a href="ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="img/bandeiras/jp.svg" alt="" width="24" height="16">日本語</a></li>
+      <li><a href="ko/index.html" lang="ko" hreflang="ko"><img class="bandeira" src="img/bandeiras/kr.svg" alt="" width="24" height="16">한국어</a></li>
+      <li><a href="zh/index.html" lang="zh-CN" hreflang="zh-CN"><img class="bandeira" src="img/bandeiras/cn.svg" alt="" width="24" height="16">简体中文</a></li>
+    </ul>
+  </details>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+  <section class="hero" id="inicio" aria-labelledby="titulo">
+    <img class="ram" src="img/ram-ativo.svg" alt="">
+    <p class="selo">Versão de testes em breve</p>
+    <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">Uma IA que conecta o seu PC ao Claude e a outras IAs.</span></h1>
+    <p class="sub">Você conversa com a IA local por texto ou voz. Quando a tarefa é grande, ela repassa ao Claude ou ao GPT, com o seu OK, e você acompanha cada passo, até pelo celular.</p>
+    <div class="acoes">
+      <a class="botao forte" href="#download">Baixar a versão de testes</a>
+      <a class="botao" href="#o-que-e">Como funciona</a>
+    </div>
+    <ul class="garantias" aria-label="Em resumo">
+      <li>Começa no seu PC</li>
+      <li>Nada sai sem o seu OK</li>
+      <li>Pausa com um toque</li>
+      <li>Feito para leitor de tela</li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="o-que-e" aria-labelledby="t-o-que-e">
+    <h2 id="t-o-que-e">O que é o RAMS</h2>
+    <p class="intro">Um app de PC e celular com uma IA que roda no seu próprio computador. Ela resolve o que pode sozinha. O que pede mais força, ela propõe enviar ao Claude ou ao GPT, explica o motivo e espera você aprovar. O AutoTask entrega a tarefa, acompanha o trabalho e traz o resultado de volta.</p>
+    <ol class="fluxo" aria-label="Como uma tarefa percorre o RAMS">
+      <li class="cartao"><span class="passo" aria-hidden="true">1</span><h3>Você pede</h3><p>Por texto ou voz, no PC ou no celular.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>A IA local responde</h3><p>O que ela resolve sozinha fica no seu computador.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">3</span><h3>O AutoTask repassa</h3><p>Tarefas maiores vão ao Claude ou ao GPT, com o seu OK.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">4</span><h3>Você acompanha</h3><p>O monitor mostra cada etapa até o resultado chegar.</p></li>
+    </ol>
+  </section>
+
+  <section class="bloco" id="por-que" aria-labelledby="t-por-que">
+    <h2 id="t-por-que">Por que usar</h2>
+    <ul class="tres">
+      <li class="cartao"><h3>Você escolhe as IAs</h3><p>Conecte as IAs que você já usa. A IA local cuida do dia a dia e chama as outras só quando a tarefa pede, dizendo por quê.</p></li>
+      <li class="cartao"><h3>Você no controle</h3><p>Nada é enviado sem aprovação. Um botão de pausa fica no topo de todas as telas e para tudo na hora.</p></li>
+      <li class="cartao"><h3>De qualquer lugar</h3><p>Pareie o celular com o PC por QR Code e siga o trabalho longe da mesa.</p></li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="recursos" aria-labelledby="t-recursos">
+    <h2 id="t-recursos">Recursos</h2>
+    <ul class="grade">
+      <li class="cartao"><h3>IA local no centro</h3><p>Chat com campo de texto e microfone. A conversa começa no seu PC.</p></li>
+      <li class="cartao"><h3>Contas de IA</h3><p>Uma aba para conectar cada IA que você quiser: Claude, ChatGPT, Gemini, IAs locais pelo Ollama e outras de chat, imagem ou vídeo.</p></li>
+      <li class="cartao"><h3>AutoTask</h3><p>Repassa tarefas ao Claude ou ao GPT, cada uma com o motivo da escolha. Se você liberar, envia sozinho dentro de um limite de tarefas e de dias.</p></li>
+      <li class="cartao"><h3>Monitor ao vivo</h3><p>Linha do tempo em frases curtas: enviado, trabalhando, resultado recebido.</p></li>
+      <li class="cartao"><h3>Supervisor</h3><p>Ligue por algumas horas, defina limites do dia e veja o uso. Se quiser, ele religa sozinho todo dia.</p></li>
+      <li class="cartao"><h3>Pausa sempre à mão</h3><p>Diz em texto se está ativo ou em pausa, em todas as telas.</p></li>
+      <li class="cartao"><h3>Celular pareado por QR Code</h3><p>Aponte a câmera para o código no PC e pronto.</p></li>
+      <li class="cartao"><h3>Ajuda em cada tela</h3><p>Um botão “?” ao lado de cada título explica o que aquilo faz, em linguagem simples.</p></li>
+      <li class="cartao"><h3>Acessível de verdade</h3><p>Leitor de tela, teclado, fonte ajustável e alto contraste. Todo estado é dito em texto.</p></li>
+      <li class="cartao"><h3>Visual limpo</h3><p>Minimalista, escuro e sem distrações, para trabalhar horas sem cansar.</p></li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="perguntas" aria-labelledby="t-perguntas">
+    <h2 id="t-perguntas">Perguntas</h2>
+    <div class="faq">
+      <details class="cartao">
+        <summary><h3>É seguro testar no meu PC?</h3></summary>
+        <p>A versão de testes foi feita para não quebrar o PC de quem testa: ela é limitada de propósito, roda separada do sistema e não mexe em nada fora da própria pasta.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>Quais IAs posso conectar?</h3></summary>
+        <p>Claude, ChatGPT, Gemini e IAs locais pelo Ollama já aparecem na lista. Você pode adicionar outras, de chat, imagem ou vídeo, pelo aplicativo no PC, pelo site ou pela linha de comando.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>O RAMS guarda as minhas senhas?</h3></summary>
+        <p>Não. Ele anota só o nome da IA, o tipo e como ela conecta. O login continua no aplicativo ou no site de cada IA.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>Preciso pagar alguma IA?</h3></summary>
+        <p>O RAMS usa as contas que você já tem. Cada IA segue o plano e os limites da sua conta nela.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>Ele faz coisas sozinho?</h3></summary>
+        <p>Só o que você libera. Cada envio pede o seu OK, ou um limite de tarefas e de dias que você mesmo define. A pausa para tudo na hora.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>O que a versão de testes não faz?</h3></summary>
+        <p>Ela traz o essencial para você conhecer o RAMS. Alguns recursos ficam limitados até a versão completa. Sua opinião ajuda a decidir o que vem primeiro.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>Vai ter código aberto?</h3></summary>
+        <p>Sim. Depois da versão de testes virá uma versão de código aberto, totalmente modificável.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>Preciso do celular?</h3></summary>
+        <p>Não. O RAMS funciona só no PC. O celular é um extra para acompanhar e pausar de longe.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="bloco" id="download" aria-labelledby="t-download">
+    <h2 id="t-download">Download</h2>
+    <div class="cartao baixar">
+      <img class="ram-p" src="img/ram-ativo.svg" alt="">
+      <div>
+        <p class="destaque">Teste o RAMS antes de todo mundo.</p>
+        <p>A primeira versão é de testes: limitada e feita para não quebrar o PC de quem testar.</p>
+        <p>Depois virá uma versão de código aberto, totalmente modificável.</p>
+        <p class="em-breve">Download em breve</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <p>RAMS, da Ram’s Studio. Versão de testes, em desenvolvimento.</p>
+</footer>
+</body>
+</html>

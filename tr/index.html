@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAMS: bilgisayarınızı Claude ve diğer yapay zekâlara bağlayan bir yapay zekâ</title>
+<meta name="description" content="RAMS, sizinle konuşan ve bilgisayarınızı Claude, GPT ve diğer yapay zekâlara bağlayan yerel bir yapay zekâya sahip bir bilgisayar ve telefon uygulamasıdır. Canlı izleme, denetçi, duraklatma ve QR Code ile telefon eşleştirme sunar.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#1E0E38">
+<meta property="og:title" content="RAMS: bilgisayarınızı Claude ve diğer yapay zekâlara bağlayan bir yapay zekâ">
+<meta property="og:description" content="Bilgisayarınızda bir yapay zekâ ile konuşursunuz. O sizi Claude ve diğer yapay zekâlara bağlar, ağır işi onayınızla iletir, siz de her şeyi telefondan bile takip edersiniz.">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="pt-BR" href="../index.html">
+<link rel="alternate" hreflang="en" href="../en/index.html">
+<link rel="alternate" hreflang="es" href="../es/index.html">
+<link rel="alternate" hreflang="fr" href="../fr/index.html">
+<link rel="alternate" hreflang="de" href="../de/index.html">
+<link rel="alternate" hreflang="it" href="../it/index.html">
+<link rel="alternate" hreflang="ru" href="../ru/index.html">
+<link rel="alternate" hreflang="tr" href="../tr/index.html">
+<link rel="alternate" hreflang="ar" href="../ar/index.html">
+<link rel="alternate" hreflang="hi" href="../hi/index.html">
+<link rel="alternate" hreflang="id" href="../id/index.html">
+<link rel="alternate" hreflang="ja" href="../ja/index.html">
+<link rel="alternate" hreflang="ko" href="../ko/index.html">
+<link rel="alternate" hreflang="zh-CN" href="../zh/index.html">
+<link rel="icon" href="../img/ram-ativo-pequeno.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/idioma.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">İçeriğe geç</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="RAMS, sayfanın başı">
+    <img src="../img/ram-ativo-pequeno.svg" alt="" width="36" height="30">
+    <span>RAMS</span>
+  </a>
+  <nav aria-label="Bölümler">
+    <ul>
+      <li><a href="#o-que-e">Nedir</a></li>
+      <li><a href="#recursos">Özellikler</a></li>
+      <li><a href="#perguntas">Sorular</a></li>
+      <li><a class="nav-baixar" href="#download">İndir</a></li>
+    </ul>
+  </nav>
+  <details class="idioma">
+    <summary><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16"><span class="so-leitor">Dil: Türkçe</span><span aria-hidden="true">TR</span></summary>
+    <ul aria-label="Dil">
+      <li><a href="../index.html" lang="pt-BR" hreflang="pt-BR"><img class="bandeira" src="../img/bandeiras/br.svg" alt="" width="24" height="16">Português (Brasil)</a></li>
+      <li><a href="../en/index.html" lang="en" hreflang="en"><img class="bandeira" src="../img/bandeiras/us.svg" alt="" width="24" height="16">English</a></li>
+      <li><a href="../es/index.html" lang="es" hreflang="es"><img class="bandeira" src="../img/bandeiras/es.svg" alt="" width="24" height="16">Español</a></li>
+      <li><a href="../fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="../img/bandeiras/fr.svg" alt="" width="24" height="16">Français</a></li>
+      <li><a href="../de/index.html" lang="de" hreflang="de"><img class="bandeira" src="../img/bandeiras/de.svg" alt="" width="24" height="16">Deutsch</a></li>
+      <li><a href="../it/index.html" lang="it" hreflang="it"><img class="bandeira" src="../img/bandeiras/it.svg" alt="" width="24" height="16">Italiano</a></li>
+      <li><a href="../ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="../img/bandeiras/ru.svg" alt="" width="24" height="16">Русский</a></li>
+      <li><a href="../tr/index.html" lang="tr" hreflang="tr" aria-current="page"><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16">Türkçe</a></li>
+      <li><a href="../ar/index.html" lang="ar" hreflang="ar"><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16">العربية</a></li>
+      <li><a href="../hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="../img/bandeiras/in.svg" alt="" width="24" height="16">हिन्दी</a></li>
+      <li><a href="../id/index.html" lang="id" hreflang="id"><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16">Bahasa Indonesia</a></li>
+      <li><a href="../ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="../img/bandeiras/jp.svg" alt="" width="24" height="16">日本語</a></li>
+      <li><a href="../ko/index.html" lang="ko" hreflang="ko"><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16">한국어</a></li>
+      <li><a href="../zh/index.html" lang="zh-CN" hreflang="zh-CN"><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16">简体中文</a></li>
+    </ul>
+  </details>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+  <section class="hero" id="inicio" aria-labelledby="titulo">
+    <img class="ram" src="../img/ram-ativo.svg" alt="">
+    <p class="selo">Test sürümü yakında</p>
+    <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">Bilgisayarınızı Claude ve diğer yapay zekâlara bağlayan bir yapay zekâ.</span></h1>
+    <p class="sub">Yerel yapay zekâ ile yazıyla veya sesle konuşursunuz. Görev büyükse onu onayınızla Claude veya GPT&#x27;ye iletir, siz de her adımı telefondan bile takip edersiniz.</p>
+    <div class="acoes">
+      <a class="botao forte" href="#download">Test sürümünü indir</a>
+      <a class="botao" href="#o-que-e">Nasıl çalışır</a>
+    </div>
+    <ul class="garantias" aria-label="Kısaca">
+      <li>Bilgisayarınızda başlar</li>
+      <li>Onayınız olmadan hiçbir şey çıkmaz</li>
+      <li>Tek dokunuşla duraklatma</li>
+      <li>Ekran okuyucu için tasarlandı</li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="o-que-e" aria-labelledby="t-o-que-e">
+    <h2 id="t-o-que-e">RAMS nedir</h2>
+    <p class="intro">Kendi bilgisayarınızda çalışan bir yapay zekâya sahip, bilgisayar ve telefon için bir uygulama. Yapabildiğini kendisi çözer. Daha fazla güç gerektireni Claude veya GPT&#x27;ye göndermeyi önerir, nedenini açıklar ve onayınızı bekler. AutoTask görevi teslim eder, işi izler ve sonucu geri getirir.</p>
+    <ol class="fluxo" aria-label="Bir görev RAMS içinde nasıl ilerler">
+      <li class="cartao"><span class="passo" aria-hidden="true">1</span><h3>Siz istersiniz</h3><p>Yazıyla veya sesle, bilgisayardan ya da telefondan.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>Yerel yapay zekâ yanıtlar</h3><p>Kendisinin çözdüğü iş bilgisayarınızda kalır.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">3</span><h3>AutoTask iletir</h3><p>Büyük görevler onayınızla Claude veya GPT&#x27;ye gider.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">4</span><h3>Siz takip edersiniz</h3><p>İzleme ekranı, sonuç gelene kadar her adımı gösterir.</p></li>
+    </ol>
+  </section>
+
+  <section class="bloco" id="por-que" aria-labelledby="t-por-que">
+    <h2 id="t-por-que">Neden kullanmalı</h2>
+    <ul class="tres">
+      <li class="cartao"><h3>Yapay zekâları siz seçersiniz</h3><p>Zaten kullandığınız yapay zekâları bağlayın. Yerel yapay zekâ günlük işlere bakar, diğerlerini yalnızca görev gerektirdiğinde ve nedenini söyleyerek çağırır.</p></li>
+      <li class="cartao"><h3>Kontrol sizde</h3><p>Onay olmadan hiçbir şey gönderilmez. Her ekranın üstündeki duraklatma düğmesi her şeyi anında durdurur.</p></li>
+      <li class="cartao"><h3>Her yerden</h3><p>Telefonu bilgisayarla QR Code ile eşleştirin ve işi masadan uzakta takip edin.</p></li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="recursos" aria-labelledby="t-recursos">
+    <h2 id="t-recursos">Özellikler</h2>
+    <ul class="grade">
+      <li class="cartao"><h3>Merkezde yerel yapay zekâ</h3><p>Metin alanı ve mikrofonlu sohbet. Konuşma bilgisayarınızda başlar.</p></li>
+      <li class="cartao"><h3>Yapay zekâ hesapları</h3><p>İstediğiniz her yapay zekâyı bağlamak için bir sekme: Claude, ChatGPT, Gemini, Ollama ile yerel yapay zekâlar ve sohbet, görsel veya video için diğerleri.</p></li>
+      <li class="cartao"><h3>AutoTask</h3><p>Görevleri Claude veya GPT&#x27;ye iletir ve her biri için seçim nedenini söyler. İzin verirseniz, görev ve gün sınırı içinde kendisi gönderir.</p></li>
+      <li class="cartao"><h3>Canlı izleme</h3><p>Kısa cümlelerle zaman çizelgesi: gönderildi, çalışıyor, sonuç alındı.</p></li>
+      <li class="cartao"><h3>Denetçi</h3><p>Birkaç saatliğine açın, günlük sınırları belirleyin ve kullanımı görün. İsterseniz her gün kendisi yeniden açılır.</p></li>
+      <li class="cartao"><h3>Duraklatma her zaman elinizin altında</h3><p>Etkin mi yoksa duraklatılmış mı olduğunu her ekranda yazıyla söyler.</p></li>
+      <li class="cartao"><h3>QR Code ile eşleşen telefon</h3><p>Kamerayı bilgisayardaki koda doğrultun, bu kadar.</p></li>
+      <li class="cartao"><h3>Her ekranda yardım</h3><p>Her başlığın yanındaki «?» düğmesi, ne işe yaradığını sade bir dille anlatır.</p></li>
+      <li class="cartao"><h3>Gerçekten erişilebilir</h3><p>Ekran okuyucu, klavye, ayarlanabilir yazı tipi ve yüksek karşıtlık. Her durum yazıyla söylenir.</p></li>
+      <li class="cartao"><h3>Temiz görünüm</h3><p>Sade, koyu ve dikkat dağıtmayan bir yapı; saatlerce yorulmadan çalışmanız için.</p></li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="perguntas" aria-labelledby="t-perguntas">
+    <h2 id="t-perguntas">Sorular</h2>
+    <div class="faq">
+      <details class="cartao">
+        <summary><h3>Bilgisayarımda denemek güvenli mi?</h3></summary>
+        <p>Test sürümü, deneyenin bilgisayarını bozmayacak şekilde yapıldı: bilerek sınırlıdır, sistemden ayrı çalışır ve kendi klasörü dışında hiçbir şeye dokunmaz.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>Hangi yapay zekâları bağlayabilirim?</h3></summary>
+        <p>Claude, ChatGPT, Gemini ve Ollama ile yerel yapay zekâlar listede zaten var. Sohbet, görsel veya video için başkalarını bilgisayardaki uygulamadan, siteden veya komut satırından ekleyebilirsiniz.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>RAMS şifrelerimi saklıyor mu?</h3></summary>
+        <p>Hayır. Yalnızca yapay zekânın adını, türünü ve nasıl bağlandığını not eder. Giriş, her yapay zekânın kendi uygulamasında veya sitesinde kalır.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>Herhangi bir yapay zekâya ödeme yapmam gerekir mi?</h3></summary>
+        <p>RAMS zaten sahip olduğunuz hesapları kullanır. Her yapay zekâ, hesabınızın o yapay zekâdaki planına ve sınırlarına uyar.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>Kendi kendine bir şey yapar mı?</h3></summary>
+        <p>Yalnızca izin verdiğiniz şeyi. Her gönderim onayınızı ister veya kendinizin belirlediği bir görev ve gün sınırı gerekir. Duraklatma her şeyi anında durdurur.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>Test sürümü neyi yapmaz?</h3></summary>
+        <p>RAMS&#x27;i tanımanız için temel özellikleri sunar. Bazı özellikler tam sürüme kadar sınırlıdır. Görüşünüz, önce neyin geleceğine karar vermeye yardım eder.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>Açık kaynak olacak mı?</h3></summary>
+        <p>Evet. Test sürümünden sonra tamamen değiştirilebilir bir açık kaynak sürümü gelecek.</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>Telefona ihtiyacım var mı?</h3></summary>
+        <p>Hayır. RAMS yalnızca bilgisayarda çalışır. Telefon, uzaktan takip etmek ve duraklatmak için bir ektir.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="bloco" id="download" aria-labelledby="t-download">
+    <h2 id="t-download">İndir</h2>
+    <div class="cartao baixar">
+      <img class="ram-p" src="../img/ram-ativo.svg" alt="">
+      <div>
+        <p class="destaque">RAMS&#x27;i herkesten önce deneyin.</p>
+        <p>İlk sürüm bir test sürümüdür: sınırlıdır ve deneyenin bilgisayarını bozmayacak şekilde yapılmıştır.</p>
+        <p>Sonra tamamen değiştirilebilir bir açık kaynak sürümü gelecek.</p>
+        <p class="em-breve">İndirme yakında</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <p>RAMS, Ram’s Studio&#x27;dan. Test sürümü, geliştirme aşamasında.</p>
+</footer>
+</body>
+</html>

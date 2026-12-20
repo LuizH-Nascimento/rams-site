@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAMS：把你的电脑连接到 Claude 和其他 AI 的 AI</title>
+<meta name="description" content="RAMS 是一款电脑和手机应用，内置本地 AI。它与你对话，并把你的电脑连接到 Claude、GPT 和其他 AI。它带有实时监视器、监督器、暂停功能，还支持用 QR Code 配对手机。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#1E0E38">
+<meta property="og:title" content="RAMS：把你的电脑连接到 Claude 和其他 AI 的 AI">
+<meta property="og:description" content="你在自己的电脑上与一个 AI 对话。它把你连接到 Claude 和其他 AI，经你同意后转交繁重的工作，你还可以用手机查看一切。">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="pt-BR" href="../index.html">
+<link rel="alternate" hreflang="en" href="../en/index.html">
+<link rel="alternate" hreflang="es" href="../es/index.html">
+<link rel="alternate" hreflang="fr" href="../fr/index.html">
+<link rel="alternate" hreflang="de" href="../de/index.html">
+<link rel="alternate" hreflang="it" href="../it/index.html">
+<link rel="alternate" hreflang="ru" href="../ru/index.html">
+<link rel="alternate" hreflang="tr" href="../tr/index.html">
+<link rel="alternate" hreflang="ar" href="../ar/index.html">
+<link rel="alternate" hreflang="hi" href="../hi/index.html">
+<link rel="alternate" hreflang="id" href="../id/index.html">
+<link rel="alternate" hreflang="ja" href="../ja/index.html">
+<link rel="alternate" hreflang="ko" href="../ko/index.html">
+<link rel="alternate" hreflang="zh-CN" href="../zh/index.html">
+<link rel="icon" href="../img/ram-ativo-pequeno.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/idioma.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">跳到正文</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="RAMS，页面开头">
+    <img src="../img/ram-ativo-pequeno.svg" alt="" width="36" height="30">
+    <span>RAMS</span>
+  </a>
+  <nav aria-label="栏目">
+    <ul>
+      <li><a href="#o-que-e">它是什么</a></li>
+      <li><a href="#recursos">功能</a></li>
+      <li><a href="#perguntas">常见问题</a></li>
+      <li><a class="nav-baixar" href="#download">下载</a></li>
+    </ul>
+  </nav>
+  <details class="idioma">
+    <summary><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16"><span class="so-leitor">语言: 简体中文</span><span aria-hidden="true">ZH</span></summary>
+    <ul aria-label="语言">
+      <li><a href="../index.html" lang="pt-BR" hreflang="pt-BR"><img class="bandeira" src="../img/bandeiras/br.svg" alt="" width="24" height="16">Português (Brasil)</a></li>
+      <li><a href="../en/index.html" lang="en" hreflang="en"><img class="bandeira" src="../img/bandeiras/us.svg" alt="" width="24" height="16">English</a></li>
+      <li><a href="../es/index.html" lang="es" hreflang="es"><img class="bandeira" src="../img/bandeiras/es.svg" alt="" width="24" height="16">Español</a></li>
+      <li><a href="../fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="../img/bandeiras/fr.svg" alt="" width="24" height="16">Français</a></li>
+      <li><a href="../de/index.html" lang="de" hreflang="de"><img class="bandeira" src="../img/bandeiras/de.svg" alt="" width="24" height="16">Deutsch</a></li>
+      <li><a href="../it/index.html" lang="it" hreflang="it"><img class="bandeira" src="../img/bandeiras/it.svg" alt="" width="24" height="16">Italiano</a></li>
+      <li><a href="../ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="../img/bandeiras/ru.svg" alt="" width="24" height="16">Русский</a></li>
+      <li><a href="../tr/index.html" lang="tr" hreflang="tr"><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16">Türkçe</a></li>
+      <li><a href="../ar/index.html" lang="ar" hreflang="ar"><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16">العربية</a></li>
+      <li><a href="../hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="../img/bandeiras/in.svg" alt="" width="24" height="16">हिन्दी</a></li>
+      <li><a href="../id/index.html" lang="id" hreflang="id"><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16">Bahasa Indonesia</a></li>
+      <li><a href="../ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="../img/bandeiras/jp.svg" alt="" width="24" height="16">日本語</a></li>
+      <li><a href="../ko/index.html" lang="ko" hreflang="ko"><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16">한국어</a></li>
+      <li><a href="../zh/index.html" lang="zh-CN" hreflang="zh-CN" aria-current="page"><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16">简体中文</a></li>
+    </ul>
+  </details>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+  <section class="hero" id="inicio" aria-labelledby="titulo">
+    <img class="ram" src="../img/ram-ativo.svg" alt="">
+    <p class="selo">测试版即将推出</p>
+    <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">一个把你的电脑连接到 Claude 和其他 AI 的 AI。</span></h1>
+    <p class="sub">你可以用文字或语音与本地 AI 对话。任务太大时，它会经你同意转交给 Claude 或 GPT，你还可以用手机查看每一步。</p>
+    <div class="acoes">
+      <a class="botao forte" href="#download">下载测试版</a>
+      <a class="botao" href="#o-que-e">它如何工作</a>
+    </div>
+    <ul class="garantias" aria-label="简单来说">
+      <li>从你的电脑开始</li>
+      <li>未经你同意，什么都不会发出</li>
+      <li>一键暂停</li>
+      <li>专为读屏软件设计</li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="o-que-e" aria-labelledby="t-o-que-e">
+    <h2 id="t-o-que-e">RAMS 是什么</h2>
+    <p class="intro">这是一款电脑和手机应用，其中的 AI 运行在你自己的电脑上。能自己完成的事，它自己做。需要更强能力时，它会建议发送给 Claude 或 GPT，说明原因，并等你批准。AutoTask 负责交付任务、跟进工作，并把结果带回来。</p>
+    <ol class="fluxo" aria-label="一项任务在 RAMS 里如何流转">
+      <li class="cartao"><span class="passo" aria-hidden="true">1</span><h3>你提出请求</h3><p>用文字或语音，在电脑或手机上都行。</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>本地 AI 回答</h3><p>它能自己解决的事，都留在你的电脑上。</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">3</span><h3>AutoTask 转交</h3><p>较大的任务经你同意后交给 Claude 或 GPT。</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">4</span><h3>你随时查看</h3><p>监视器会显示每个阶段，直到结果送达。</p></li>
+    </ol>
+  </section>
+
+  <section class="bloco" id="por-que" aria-labelledby="t-por-que">
+    <h2 id="t-por-que">为什么使用</h2>
+    <ul class="tres">
+      <li class="cartao"><h3>AI 由你选择</h3><p>连接你已经在用的 AI。本地 AI 负责日常事务，只有任务需要时才会叫上其他 AI，并告诉你原因。</p></li>
+      <li class="cartao"><h3>由你掌控</h3><p>未经批准，什么都不会发送。每个界面顶部都有暂停按钮，一按就立刻停下所有操作。</p></li>
+      <li class="cartao"><h3>随时随地</h3><p>用 QR Code 把手机和电脑配对，离开桌子也能跟进工作。</p></li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="recursos" aria-labelledby="t-recursos">
+    <h2 id="t-recursos">功能</h2>
+    <ul class="grade">
+      <li class="cartao"><h3>以本地 AI 为核心</h3><p>带文字输入框和麦克风的聊天。对话从你的电脑开始。</p></li>
+      <li class="cartao"><h3>AI 账号</h3><p>一个用来连接任意 AI 的标签页：Claude、ChatGPT、Gemini、通过 Ollama 运行的本地 AI，以及其他用于聊天、图片或视频的 AI。</p></li>
+      <li class="cartao"><h3>AutoTask</h3><p>把任务转交给 Claude 或 GPT，并附上每次选择的原因。如果你允许，它会在任务数量和天数的限额内自动发送。</p></li>
+      <li class="cartao"><h3>实时监视器</h3><p>用短句显示的时间线：已发送、处理中、已收到结果。</p></li>
+      <li class="cartao"><h3>监督器</h3><p>可以开启几个小时，设定每天的限额，并查看用量。如果你愿意，它每天都会自动重新开启。</p></li>
+      <li class="cartao"><h3>暂停随手可及</h3><p>在每个界面上用文字告诉你，现在是运行中还是已暂停。</p></li>
+      <li class="cartao"><h3>用 QR Code 配对手机</h3><p>用摄像头对准电脑上的二维码，就完成了。</p></li>
+      <li class="cartao"><h3>每个界面都有帮助</h3><p>每个标题旁边的“?”按钮，用简单的话解释这个功能的作用。</p></li>
+      <li class="cartao"><h3>真正无障碍</h3><p>支持读屏软件、键盘操作、可调字体和高对比度。每种状态都用文字说明。</p></li>
+      <li class="cartao"><h3>界面简洁</h3><p>极简、深色、没有干扰，让你连续工作数小时也不累。</p></li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="perguntas" aria-labelledby="t-perguntas">
+    <h2 id="t-perguntas">常见问题</h2>
+    <div class="faq">
+      <details class="cartao">
+        <summary><h3>在我的电脑上测试安全吗？</h3></summary>
+        <p>测试版的设计目标是不弄坏测试者的电脑：它被有意限制了功能，与系统隔离运行，也不会改动自己文件夹以外的任何内容。</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>我可以连接哪些 AI？</h3></summary>
+        <p>Claude、ChatGPT、Gemini 和通过 Ollama 运行的本地 AI 已经在列表里。你还可以通过电脑应用、网站或命令行，添加其他用于聊天、图片或视频的 AI。</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>RAMS 会保存我的密码吗？</h3></summary>
+        <p>不会。它只记录 AI 的名称、类型和连接方式。登录仍然留在每个 AI 自己的应用或网站里。</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>我需要为某个 AI 付费吗？</h3></summary>
+        <p>RAMS 使用你已有的账号。每个 AI 都按你在它那里的套餐和限额运行。</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>它会自己做事吗？</h3></summary>
+        <p>只做你允许的事。每次发送都需要你的同意，或者遵守你自己设定的任务数量和天数限额。暂停会立刻停下一切。</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>测试版有哪些功能做不到？</h3></summary>
+        <p>它提供了让你了解 RAMS 所需的基本功能。有些功能在完整版之前会受到限制。你的意见会帮助我们决定先做什么。</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>会开源吗？</h3></summary>
+        <p>会。测试版之后，会推出可以完全修改的开源版本。</p>
+      </details>
+      <details class="cartao">
+        <summary><h3>我需要手机吗？</h3></summary>
+        <p>不需要。RAMS 只用电脑也能运行。手机是额外的功能，用来远程查看和暂停。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="bloco" id="download" aria-labelledby="t-download">
+    <h2 id="t-download">下载</h2>
+    <div class="cartao baixar">
+      <img class="ram-p" src="../img/ram-ativo.svg" alt="">
+      <div>
+        <p class="destaque">抢先体验 RAMS。</p>
+        <p>第一个版本是测试版：功能有限，并且设计为不会弄坏测试者的电脑。</p>
+        <p>之后会推出可以完全修改的开源版本。</p>
+        <p class="em-breve">即将开放下载</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <p>RAMS，来自 Ram’s Studio。测试版，开发中。</p>
+</footer>
+</body>
+</html>
