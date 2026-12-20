@@ -12,13 +12,22 @@ Página estática, sem build para servir, no tema Ametista fixo, em 14 idiomas.
 ## Textos e idiomas
 
 As páginas são geradas a partir de `_fonte/textos/<idioma>.json`. Depois de mudar um texto, rode
-`python -I _fonte/gerar.py` na raiz do repositório. Para um idioma novo, crie o JSON com as mesmas
+`python -I site/_fonte/gerar.py` na raiz do repositório. Para um idioma novo, crie o JSON com as mesmas
 chaves do `pt-BR.json` e acrescente uma linha em `IDIOMAS` no `gerar.py`.
 As traduções foram feitas por IA e ainda não foram revisadas por falantes nativos.
 
-Para ver localmente: `python -m http.server 8795` e abrir http://127.0.0.1:8795/.
-O botão Download mostra "Download em breve" enquanto `RELEASES` estiver vazio no `gerar.py`.
+Para ver localmente: `python -m http.server 8795 --directory site` e abrir http://127.0.0.1:8795/.
+O botão Download aponta para a página de Releases do GitHub. O site ainda não está publicado.
 
-## Contribuir
+## Ligar o apoio e o download
 
-A branch `main` é protegida: mudanças entram só por pull request, sem push direto, sem force push e sem apagar a branch.
+No topo do `gerar.py`, preencha e rode o gerador de novo. Cada item vazio aparece como "em breve", sem link.
+- `RELEASES`: página de versões do GitHub.
+- `SPONSORS`: `https://github.com/sponsors/<usuário>`. No nível de apoio, ligue o acesso ao repositório privado (é a recompensa prometida: acesso antecipado ao código).
+- `KOFI`: `https://ko-fi.com/<usuário>`. Aparecem dois botões, "um café, uma vez" e "apoio mensal". Os dois abrem `<endereço>/tiers`, a página do Ko-fi que mostra a caixa de doação com as opções "One time" e "Monthly" (em 20/12/2026 a página principal não mostrava a caixa).
+- `PIX_CHAVE` (chave **aleatória**; CPF, telefone e e-mail são recusados pelo gerador), `PIX_NOME` e `PIX_CIDADE` (como no banco). O site monta sozinho o código Pix Copia e Cola (BR Code, Pix estático, com CRC16) e desenha o QR Code no navegador (`js/pix.js`), sem serviço de terceiro. Valores sugeridos em `PIX_VALORES`, mais "outro valor". O Pix só aparece na página em português.
+- `BETA_URL`: o recebedor do formulário de testador beta (o endereço dele entra sozinho na CSP).
+
+## Idioma automático
+
+Só a página inicial (português) escolhe o idioma: primeiro a escolha que a pessoa fez no seletor (guardada no navegador), senão o idioma do navegador, e inglês se não for um dos 14. Não usa IP nem rastreador. As páginas de cada idioma nunca redirecionam, então os links continuam compartilháveis. O `js/auto-idioma.js` é gerado pelo `gerar.py`.

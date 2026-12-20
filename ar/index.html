@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RAMS: ذكاء اصطناعي يربط حاسوبك بـ Claude وبذكاءات اصطناعية أخرى</title>
-<meta name="description" content="RAMS تطبيق للحاسوب والهاتف فيه ذكاء اصطناعي محلي يتحدث معك ويربط حاسوبك بـ Claude وGPT وذكاءات اصطناعية أخرى، مع مراقب مباشر ومشرف وإيقاف مؤقت وربط الهاتف عبر QR Code.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="RAMS تطبيق للحاسوب والهاتف فيه Hades، ذكاء اصطناعي يتحدث معك ويربط حاسوبك بـ Claude وGPT وذكاءات اصطناعية أخرى، مع مراقب مباشر ومشرف وإيقاف مؤقت وربط الهاتف عبر QR Code.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src https://rams-oficial.pages.dev">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1E0E38">
 <meta property="og:title" content="RAMS: ذكاء اصطناعي يربط حاسوبك بـ Claude وبذكاءات اصطناعية أخرى">
@@ -25,16 +25,17 @@
 <link rel="alternate" hreflang="ja" href="../ja/index.html">
 <link rel="alternate" hreflang="ko" href="../ko/index.html">
 <link rel="alternate" hreflang="zh-CN" href="../zh/index.html">
-<link rel="icon" href="../img/ram-ativo-pequeno.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/site.css">
-<script src="../js/idioma.js" defer></script>
+<link rel="icon" href="../img/ram-ativo-pequeno.svg?v=9419c639" type="image/svg+xml">
+<link rel="stylesheet" href="../css/site.css?v=86ad8453">
+<script src="../js/idioma.js?v=ebb538a6" defer></script>
+<script src="../js/beta.js?v=eabf33e6" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">انتقل إلى المحتوى</a>
 
 <header class="topo">
   <a class="marca" href="#inicio" aria-label="RAMS، بداية الصفحة">
-    <img src="../img/ram-ativo-pequeno.svg" alt="" width="36" height="30">
+    <img src="../img/ram-ativo-pequeno.svg?v=9419c639" alt="" width="36" height="30">
     <span>RAMS</span>
   </a>
   <nav aria-label="الأقسام">
@@ -42,26 +43,27 @@
       <li><a href="#o-que-e">ما هو</a></li>
       <li><a href="#recursos">الميزات</a></li>
       <li><a href="#perguntas">الأسئلة</a></li>
+      <li><a href="#apoie">ادعم</a></li>
       <li><a class="nav-baixar" href="#download">التنزيل</a></li>
     </ul>
   </nav>
   <details class="idioma">
     <summary><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16"><span class="so-leitor">اللغة: العربية</span><span aria-hidden="true">AR</span></summary>
     <ul aria-label="اللغة">
-      <li><a href="../index.html" lang="pt-BR" hreflang="pt-BR"><img class="bandeira" src="../img/bandeiras/br.svg" alt="" width="24" height="16">Português (Brasil)</a></li>
-      <li><a href="../en/index.html" lang="en" hreflang="en"><img class="bandeira" src="../img/bandeiras/us.svg" alt="" width="24" height="16">English</a></li>
-      <li><a href="../es/index.html" lang="es" hreflang="es"><img class="bandeira" src="../img/bandeiras/es.svg" alt="" width="24" height="16">Español</a></li>
-      <li><a href="../fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="../img/bandeiras/fr.svg" alt="" width="24" height="16">Français</a></li>
-      <li><a href="../de/index.html" lang="de" hreflang="de"><img class="bandeira" src="../img/bandeiras/de.svg" alt="" width="24" height="16">Deutsch</a></li>
-      <li><a href="../it/index.html" lang="it" hreflang="it"><img class="bandeira" src="../img/bandeiras/it.svg" alt="" width="24" height="16">Italiano</a></li>
-      <li><a href="../ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="../img/bandeiras/ru.svg" alt="" width="24" height="16">Русский</a></li>
-      <li><a href="../tr/index.html" lang="tr" hreflang="tr"><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16">Türkçe</a></li>
-      <li><a href="../ar/index.html" lang="ar" hreflang="ar" aria-current="page"><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16">العربية</a></li>
-      <li><a href="../hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="../img/bandeiras/in.svg" alt="" width="24" height="16">हिन्दी</a></li>
-      <li><a href="../id/index.html" lang="id" hreflang="id"><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16">Bahasa Indonesia</a></li>
-      <li><a href="../ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="../img/bandeiras/jp.svg" alt="" width="24" height="16">日本語</a></li>
-      <li><a href="../ko/index.html" lang="ko" hreflang="ko"><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16">한국어</a></li>
-      <li><a href="../zh/index.html" lang="zh-CN" hreflang="zh-CN"><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16">简体中文</a></li>
+      <li><a href="../index.html" lang="pt-BR" hreflang="pt-BR"><img class="bandeira" src="../img/bandeiras/br.svg" alt="" width="24" height="16" loading="lazy">Português (Brasil)</a></li>
+      <li><a href="../en/index.html" lang="en" hreflang="en"><img class="bandeira" src="../img/bandeiras/us.svg" alt="" width="24" height="16" loading="lazy">English</a></li>
+      <li><a href="../es/index.html" lang="es" hreflang="es"><img class="bandeira" src="../img/bandeiras/es.svg" alt="" width="24" height="16" loading="lazy">Español</a></li>
+      <li><a href="../fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="../img/bandeiras/fr.svg" alt="" width="24" height="16" loading="lazy">Français</a></li>
+      <li><a href="../de/index.html" lang="de" hreflang="de"><img class="bandeira" src="../img/bandeiras/de.svg" alt="" width="24" height="16" loading="lazy">Deutsch</a></li>
+      <li><a href="../it/index.html" lang="it" hreflang="it"><img class="bandeira" src="../img/bandeiras/it.svg" alt="" width="24" height="16" loading="lazy">Italiano</a></li>
+      <li><a href="../ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="../img/bandeiras/ru.svg" alt="" width="24" height="16" loading="lazy">Русский</a></li>
+      <li><a href="../tr/index.html" lang="tr" hreflang="tr"><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16" loading="lazy">Türkçe</a></li>
+      <li><a href="../ar/index.html" lang="ar" hreflang="ar" aria-current="page"><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16" loading="lazy">العربية</a></li>
+      <li><a href="../hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="../img/bandeiras/in.svg" alt="" width="24" height="16" loading="lazy">हिन्दी</a></li>
+      <li><a href="../id/index.html" lang="id" hreflang="id"><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16" loading="lazy">Bahasa Indonesia</a></li>
+      <li><a href="../ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="../img/bandeiras/jp.svg" alt="" width="24" height="16" loading="lazy">日本語</a></li>
+      <li><a href="../ko/index.html" lang="ko" hreflang="ko"><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16" loading="lazy">한국어</a></li>
+      <li><a href="../zh/index.html" lang="zh-CN" hreflang="zh-CN"><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16" loading="lazy">简体中文</a></li>
     </ul>
   </details>
 </header>
@@ -69,16 +71,17 @@
 <main id="conteudo" tabindex="-1">
 
   <section class="hero" id="inicio" aria-labelledby="titulo">
-    <img class="ram" src="../img/ram-ativo.svg" alt="">
-    <p class="selo">النسخة التجريبية قريبًا</p>
+    <img class="ram" src="../img/ram-ativo.svg?v=b1b22cec" alt="" width="240" height="200">
+    <p class="selo"><a href="#beta">نسخة تجريبية مغلقة للهاتف: اطلب دعوتك</a></p>
+    <p class="selo-br"><img src="../img/bandeiras/br.svg" alt="" width="24" height="16">صُنع في البرازيل، بيد مطوّر برازيلي</p>
     <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">ذكاء اصطناعي يربط حاسوبك بـ Claude وبذكاءات اصطناعية أخرى.</span></h1>
-    <p class="sub">تتحدث مع الذكاء الاصطناعي المحلي بالكتابة أو بالصوت. وعندما تكون المهمة كبيرة، يحوّلها إلى Claude أو GPT بموافقتك، وأنت تتابع كل خطوة، حتى من الهاتف.</p>
+    <p class="sub">تتحدث مع Hades، ذكاء RAMS الاصطناعي، بالكتابة أو بالصوت. عندما تكون المهمة كبيرة يحيلها إلى Claude أو GPT بموافقتك، وتتابع كل خطوة حتى من الهاتف.</p>
     <div class="acoes">
-      <a class="botao forte" href="#download">نزّل النسخة التجريبية</a>
+      <a class="botao forte" href="#beta">أريد أن أجربه أولًا</a>
       <a class="botao" href="#o-que-e">كيف يعمل</a>
     </div>
     <ul class="garantias" aria-label="باختصار">
-      <li>يبدأ على حاسوبك</li>
+      <li>يبدأ على جهازك</li>
       <li>لا يخرج شيء بدون موافقتك</li>
       <li>إيقاف مؤقت بلمسة واحدة</li>
       <li>مصمم لقارئ الشاشة</li>
@@ -90,7 +93,7 @@
     <p class="intro">تطبيق للحاسوب والهاتف فيه ذكاء اصطناعي يعمل على حاسوبك الخاص. يحل وحده ما يستطيع. وما يحتاج إلى قوة أكبر، يقترح إرساله إلى Claude أو GPT، ويشرح السبب وينتظر موافقتك. يسلّم AutoTask المهمة، ويتابع العمل، ويعيد النتيجة.</p>
     <ol class="fluxo" aria-label="كيف تمر المهمة عبر RAMS">
       <li class="cartao"><span class="passo" aria-hidden="true">1</span><h3>أنت تطلب</h3><p>بالكتابة أو بالصوت، من الحاسوب أو من الهاتف.</p></li>
-      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>يجيب الذكاء الاصطناعي المحلي</h3><p>ما يحله وحده يبقى على حاسوبك.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>يجيب Hades</h3><p>ما يحله وحده يبقى على حاسوبك.</p></li>
       <li class="cartao"><span class="passo" aria-hidden="true">3</span><h3>يحوّل AutoTask المهمة</h3><p>المهام الأكبر تذهب إلى Claude أو GPT بموافقتك.</p></li>
       <li class="cartao"><span class="passo" aria-hidden="true">4</span><h3>أنت تتابع</h3><p>يعرض المراقب كل مرحلة حتى تصل النتيجة.</p></li>
     </ol>
@@ -98,8 +101,9 @@
 
   <section class="bloco" id="por-que" aria-labelledby="t-por-que">
     <h2 id="t-por-que">لماذا تستخدمه</h2>
+    <p class="intro">كفى نسخًا ولصقًا للمحادثة نفسها من ذكاء اصطناعي إلى آخر. ينقل RAMS المهمة إلى الذكاء الاصطناعي المناسب ويعيد إليك الإجابة.</p>
     <ul class="tres">
-      <li class="cartao"><h3>أنت تختار الذكاءات الاصطناعية</h3><p>اربط الذكاءات الاصطناعية التي تستخدمها بالفعل. يتولى الذكاء الاصطناعي المحلي الأمور اليومية، ولا يستدعي غيره إلا عندما تتطلب المهمة ذلك، مع ذكر السبب.</p></li>
+      <li class="cartao"><h3>أنت تختار الذكاءات الاصطناعية</h3><p>اربط أدوات الذكاء الاصطناعي التي تستخدمها. يتولى Hades، الذكاء الاصطناعي في RAMS، المهام اليومية ولا يستدعي غيره إلا عند الحاجة، مع ذكر السبب.</p></li>
       <li class="cartao"><h3>التحكم بيدك</h3><p>لا يُرسل شيء بدون موافقة. زر الإيقاف المؤقت في أعلى كل شاشة، ويوقف كل شيء فورًا.</p></li>
       <li class="cartao"><h3>من أي مكان</h3><p>اربط الهاتف بالحاسوب عبر QR Code وتابع العمل بعيدًا عن المكتب.</p></li>
     </ul>
@@ -108,7 +112,7 @@
   <section class="bloco" id="recursos" aria-labelledby="t-recursos">
     <h2 id="t-recursos">الميزات</h2>
     <ul class="grade">
-      <li class="cartao"><h3>ذكاء اصطناعي محلي في المركز</h3><p>محادثة بحقل نص وميكروفون. تبدأ المحادثة على حاسوبك.</p></li>
+      <li class="cartao"><h3>Hades في المركز</h3><p>محادثة بحقل نص وميكروفون. تبدأ المحادثة على حاسوبك.</p></li>
       <li class="cartao"><h3>حسابات الذكاء الاصطناعي</h3><p>تبويب لربط أي ذكاء اصطناعي تريده: Claude وChatGPT وGemini وذكاءات اصطناعية محلية عبر Ollama وغيرها للمحادثة أو الصور أو الفيديو.</p></li>
       <li class="cartao"><h3>AutoTask</h3><p>يحوّل المهام إلى Claude أو GPT، ومع كل مهمة سبب الاختيار. وإذا سمحت، يرسل وحده ضمن حد من المهام والأيام.</p></li>
       <li class="cartao"><h3>مراقب مباشر</h3><p>سجل زمني بجمل قصيرة: أُرسلت، قيد العمل، وصلت النتيجة.</p></li>
@@ -125,8 +129,8 @@
     <h2 id="t-perguntas">الأسئلة</h2>
     <div class="faq">
       <details class="cartao">
-        <summary><h3>هل التجربة آمنة على حاسوبي؟</h3></summary>
-        <p>صُممت النسخة التجريبية كي لا تتلف حاسوب من يجربها: هي محدودة عمدًا، وتعمل بمعزل عن النظام، ولا تمس أي شيء خارج مجلدها.</p>
+        <summary><h3>هل تبقى بياناتي معي؟</h3></summary>
+        <p>يحفظ RAMS بياناتك ومحادثاتك في مجلده الخاص ولا يرسل شيئًا إلى السحابة دون طلبك. على الهاتف يعمل Hades على الجهاز نفسه. وعلى الحاسوب يستخدم Ollama المثبّت بشكل منفصل.</p>
       </details>
       <details class="cartao">
         <summary><h3>ما الذكاءات الاصطناعية التي يمكنني ربطها؟</h3></summary>
@@ -146,7 +150,7 @@
       </details>
       <details class="cartao">
         <summary><h3>ما الذي لا تقدمه النسخة التجريبية؟</h3></summary>
-        <p>تقدم الأساسيات لتتعرف على RAMS. بعض الميزات تبقى محدودة حتى النسخة الكاملة. ورأيك يساعد في تحديد ما يأتي أولًا.</p>
+        <p>تبدأ النسخة التجريبية على الهاتف فقط، بالأساسيات لتتعرف على RAMS. يأتي تطبيق الحاسوب لاحقًا، أولًا لمن يدعم عبر GitHub Sponsors. رأيك يساعد في تحديد ما يأتي أولًا.</p>
       </details>
       <details class="cartao">
         <summary><h3>هل سيكون هناك كود مفتوح؟</h3></summary>
@@ -154,7 +158,7 @@
       </details>
       <details class="cartao">
         <summary><h3>هل أحتاج إلى الهاتف؟</h3></summary>
-        <p>لا. يعمل RAMS على الحاسوب وحده. الهاتف إضافة للمتابعة والإيقاف المؤقت عن بُعد.</p>
+        <p>ليس ضروريًا. يعمل RAMS على الحاسوب وعلى الهاتف: للهاتف ذكاؤه الخاص، ومن لديه حاسوب يمكنه ربطهما برمز QR للمتابعة والإيقاف المؤقت عن بُعد.</p>
       </details>
     </div>
   </section>
@@ -162,19 +166,90 @@
   <section class="bloco" id="download" aria-labelledby="t-download">
     <h2 id="t-download">التنزيل</h2>
     <div class="cartao baixar">
-      <img class="ram-p" src="../img/ram-ativo.svg" alt="">
+      <img class="ram-p" src="../img/ram-ativo.svg?v=b1b22cec" alt="" width="240" height="200" loading="lazy">
       <div>
-        <p class="destaque">جرّب RAMS قبل الجميع.</p>
-        <p>النسخة الأولى تجريبية: محدودة، وصُممت كي لا تتلف حاسوب من يجربها.</p>
-        <p>وبعدها ستأتي نسخة مفتوحة المصدر، قابلة للتعديل بالكامل.</p>
-        <p class="em-breve">التنزيل قريبًا</p>
+        <p class="destaque">جرّب RAMS على هاتفك قبل الجميع.</p>
+        <p>الهاتف: اطلب دعوتك للنسخة التجريبية. تُرسل الدعوات على دفعات عبر النموذج أدناه.</p>
+        <p>الحاسوب: قريبًا، أولًا لمن يدعم عبر GitHub Sponsors. وبعد ذلك ستأتي نسخة مفتوحة المصدر قابلة للتعديل بالكامل.</p>
+        <p class="em-breve">تطبيق الحاسوب قريبًا</p>
       </div>
     </div>
+    <form class="cartao beta" id="beta" novalidate aria-labelledby="t-beta" data-url="https://rams-oficial.pages.dev/v1/pedido-beta" data-idioma="ar" data-beta-e-nome="اكتب اسمك." data-beta-e-email="اكتب بريدًا إلكترونيًا صحيحًا." data-beta-e-motivo="استخدم 500 حرف على الأكثر." data-beta-e-aceite="ضع علامة في مربع الموافقة للمتابعة." data-beta-e-dados="تحقق من الاسم والبريد وحاول مجددًا." data-beta-e-limite="طلبات كثيرة من هذه الشبكة اليوم. حاول غدًا." data-beta-e-falha="تعذّر الإرسال الآن. حاول بعد بضع دقائق." data-beta-e-resumo="صحّح الحقول المحددة." data-beta-enviando="جارٍ الإرسال…">
+      <h3 id="t-beta">أريد أن أكون مختبِرًا تجريبيًا</h3>
+      <p>انضم إلى قائمة النسخة التجريبية للهاتف. تُرسل الدعوات على دفعات. رأيك يشكّل RAMS: ما تشاركه يحدد ما يتحسن أولًا.</p>
+      <p class="vagas">الدفعات صغيرة، لذلك أماكن كل دفعة محدودة.</p>
+      <div class="campo">
+        <label for="beta-nome">اسمك</label>
+        <input id="beta-nome" name="nome" type="text" maxlength="60" autocomplete="name" required aria-describedby="beta-nome-erro">
+        <p class="erro" id="beta-nome-erro" hidden></p>
+      </div>
+      <div class="campo">
+        <label for="beta-email">بريدك الإلكتروني</label>
+        <input id="beta-email" name="email" type="email" maxlength="254" autocomplete="email" inputmode="email" required aria-describedby="beta-email-erro">
+        <p class="erro" id="beta-email-erro" hidden></p>
+      </div>
+      <div class="campo">
+        <label for="beta-aparelho">جهازك <span class="opcional">(اختياري)</span></label>
+        <input id="beta-aparelho" name="aparelho" type="text" maxlength="80" aria-describedby="beta-aparelho-dica">
+        <p class="dica" id="beta-aparelho-dica">مثلًا: Android 14 مع 6 GB</p>
+      </div>
+      <div class="campo">
+        <label for="beta-motivo">ماذا تريد أن يفعل RAMS من أجلك؟ <span class="opcional">(اختياري)</span></label>
+        <textarea id="beta-motivo" name="motivo" rows="3" maxlength="500" aria-describedby="beta-motivo-dica beta-motivo-erro"></textarea>
+        <p class="dica" id="beta-motivo-dica">حتى 500 حرف.</p>
+        <p class="erro" id="beta-motivo-erro" hidden></p>
+      </div>
+      <div class="armadilha" aria-hidden="true">
+        <label for="beta-site">اترك هذا الحقل فارغًا</label>
+        <input id="beta-site" name="site" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="campo aceite">
+        <input id="beta-aceite" name="aceite" type="checkbox" required aria-describedby="beta-leia beta-aceite-erro">
+        <label for="beta-aceite">أوافق على أن تحتفظ Ram’s Studio بهذه البيانات فقط لدعوتي إلى النسخة التجريبية وتحسين RAMS. يمكنني طلب حذفها في أي وقت.</label>
+        <p class="leia" id="beta-leia">اقرأ <a href="../privacidade/index.html" hreflang="pt-BR">سياسة الخصوصية <span class="so-pt">(بالبرتغالية، وهي النسخة المعتمدة)</span></a> و<a href="../termos/index.html" hreflang="pt-BR">شروط النسخة التجريبية <span class="so-pt">(بالبرتغالية، وهي النسخة المعتمدة)</span></a>.</p>
+        <p class="erro" id="beta-aceite-erro" hidden></p>
+      </div>
+      <button class="botao forte" type="submit">أريد المشاركة</button>
+      <p class="estado" role="status" aria-live="polite"></p>
+      <div class="sucesso" hidden>
+        <h3 tabindex="-1">تم، أنت الآن في القائمة!</h3>
+        <p>شكرًا لمساعدتك في بناء RAMS. ستصلك دعوة بالبريد الإلكتروني عند فتح الدفعة القادمة.</p>
+      </div>
+    </form>
+  </section>
+
+  <section class="bloco" id="apoie" aria-labelledby="t-apoie">
+    <h2 id="t-apoie">ادعم RAMS</h2>
+    <div class="cartao apoio">
+        <p class="destaque">مشروع مستقل سيكون مجانيًا ومفتوح المصدر.</p>
+        <p class="apoio-br"><img src="../img/bandeiras/br.svg" alt="" width="24" height="16">دعم RAMS هو دعم لمطوّر برازيلي مستقل.</p>
+        <p>إذا كان RAMS يُحدث فرقًا لك، فأي دعم بأي مبلغ يتحول إلى عمل حقيقي:</p>
+        <ul class="paga" aria-label="ما الذي يموّله دعمك">
+          <li>اختبارات على مزيد من الحواسيب والهواتف</li>
+          <li>وصول أفضل لمستخدمي قارئ الشاشة</li>
+          <li>إصدارات جديدة أسرع</li>
+        </ul>
+        <ul class="caminhos" aria-label="طرق الدعم">
+        <li class="caminho">
+          <h3>اشترِ لي قهوة</h3>
+          <p>قهوة واحدة لمرة واحدة، أو دعم شهري بأي مبلغ تريده. يقبل البطاقة عبر Ko-fi.</p>
+          <p class="botoes"><a class="botao forte" href="https://ko-fi.com/ramsoficial/tiers" target="_blank" rel="noopener">قهوة واحدة، مرة واحدة<span class="so-leitor"> (يفتح Ko-fi)</span></a><a class="botao" href="https://ko-fi.com/ramsoficial/tiers" target="_blank" rel="noopener">دعم شهري<span class="so-leitor"> (يفتح Ko-fi)</span></a></p>
+        </li>
+        <li class="caminho dev">
+          <h3>GitHub Sponsors</h3>
+          <p class="selo-dev">وصول مبكر إلى الشيفرة</p>
+          <p>للمبرمجين: ادعم واحصل على وصول إلى المستودع الخاص لـ RAMS قبل الإصدار العام، واحصل على تطبيق الحاسوب قبل الجميع. اقرأ الشيفرة وشغّلها وافتح بلاغات وأثّر في البنية. يمنح GitHub الوصول تلقائيًا.</p>
+          <p class="em-breve">الدعم قريبًا</p>
+        </li>
+        </ul>
+        <p class="livre">يبقى استخدام RAMS مجانيًا، بدعم أو بدونه.</p>
+      </div>
   </section>
 
 </main>
 
 <footer class="rodape">
+  <nav class="rodape-links" aria-label="المستندات"><a href="../privacidade/index.html" hreflang="pt-BR">سياسة الخصوصية <span class="so-pt">(بالبرتغالية، وهي النسخة المعتمدة)</span></a><a href="../termos/index.html" hreflang="pt-BR">شروط النسخة التجريبية <span class="so-pt">(بالبرتغالية، وهي النسخة المعتمدة)</span></a></nav>
   <p>RAMS من Ram’s Studio. نسخة تجريبية، قيد التطوير.</p>
 </footer>
 </body>

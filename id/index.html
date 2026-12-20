@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RAMS: AI yang menghubungkan PC Anda ke Claude dan AI lainnya</title>
-<meta name="description" content="RAMS adalah aplikasi PC dan ponsel dengan AI lokal yang berbicara dengan Anda dan menghubungkan PC Anda ke Claude, GPT, dan AI lainnya, dengan monitor langsung, pengawas, jeda, dan pemasangan ponsel lewat QR Code.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="RAMS adalah aplikasi PC dan ponsel dengan Hades, AI yang berbicara dengan Anda dan menghubungkan PC Anda ke Claude, GPT, dan AI lainnya, dengan monitor langsung, pengawas, jeda, dan pemasangan ponsel lewat QR Code.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src https://rams-oficial.pages.dev">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1E0E38">
 <meta property="og:title" content="RAMS: AI yang menghubungkan PC Anda ke Claude dan AI lainnya">
@@ -25,16 +25,17 @@
 <link rel="alternate" hreflang="ja" href="../ja/index.html">
 <link rel="alternate" hreflang="ko" href="../ko/index.html">
 <link rel="alternate" hreflang="zh-CN" href="../zh/index.html">
-<link rel="icon" href="../img/ram-ativo-pequeno.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/site.css">
-<script src="../js/idioma.js" defer></script>
+<link rel="icon" href="../img/ram-ativo-pequeno.svg?v=9419c639" type="image/svg+xml">
+<link rel="stylesheet" href="../css/site.css?v=86ad8453">
+<script src="../js/idioma.js?v=ebb538a6" defer></script>
+<script src="../js/beta.js?v=eabf33e6" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Lompat ke konten</a>
 
 <header class="topo">
   <a class="marca" href="#inicio" aria-label="RAMS, awal halaman">
-    <img src="../img/ram-ativo-pequeno.svg" alt="" width="36" height="30">
+    <img src="../img/ram-ativo-pequeno.svg?v=9419c639" alt="" width="36" height="30">
     <span>RAMS</span>
   </a>
   <nav aria-label="Bagian">
@@ -42,26 +43,27 @@
       <li><a href="#o-que-e">Apa itu</a></li>
       <li><a href="#recursos">Fitur</a></li>
       <li><a href="#perguntas">Pertanyaan</a></li>
+      <li><a href="#apoie">Dukung</a></li>
       <li><a class="nav-baixar" href="#download">Unduh</a></li>
     </ul>
   </nav>
   <details class="idioma">
     <summary><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16"><span class="so-leitor">Bahasa: Bahasa Indonesia</span><span aria-hidden="true">ID</span></summary>
     <ul aria-label="Bahasa">
-      <li><a href="../index.html" lang="pt-BR" hreflang="pt-BR"><img class="bandeira" src="../img/bandeiras/br.svg" alt="" width="24" height="16">Português (Brasil)</a></li>
-      <li><a href="../en/index.html" lang="en" hreflang="en"><img class="bandeira" src="../img/bandeiras/us.svg" alt="" width="24" height="16">English</a></li>
-      <li><a href="../es/index.html" lang="es" hreflang="es"><img class="bandeira" src="../img/bandeiras/es.svg" alt="" width="24" height="16">Español</a></li>
-      <li><a href="../fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="../img/bandeiras/fr.svg" alt="" width="24" height="16">Français</a></li>
-      <li><a href="../de/index.html" lang="de" hreflang="de"><img class="bandeira" src="../img/bandeiras/de.svg" alt="" width="24" height="16">Deutsch</a></li>
-      <li><a href="../it/index.html" lang="it" hreflang="it"><img class="bandeira" src="../img/bandeiras/it.svg" alt="" width="24" height="16">Italiano</a></li>
-      <li><a href="../ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="../img/bandeiras/ru.svg" alt="" width="24" height="16">Русский</a></li>
-      <li><a href="../tr/index.html" lang="tr" hreflang="tr"><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16">Türkçe</a></li>
-      <li><a href="../ar/index.html" lang="ar" hreflang="ar"><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16">العربية</a></li>
-      <li><a href="../hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="../img/bandeiras/in.svg" alt="" width="24" height="16">हिन्दी</a></li>
-      <li><a href="../id/index.html" lang="id" hreflang="id" aria-current="page"><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16">Bahasa Indonesia</a></li>
-      <li><a href="../ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="../img/bandeiras/jp.svg" alt="" width="24" height="16">日本語</a></li>
-      <li><a href="../ko/index.html" lang="ko" hreflang="ko"><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16">한국어</a></li>
-      <li><a href="../zh/index.html" lang="zh-CN" hreflang="zh-CN"><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16">简体中文</a></li>
+      <li><a href="../index.html" lang="pt-BR" hreflang="pt-BR"><img class="bandeira" src="../img/bandeiras/br.svg" alt="" width="24" height="16" loading="lazy">Português (Brasil)</a></li>
+      <li><a href="../en/index.html" lang="en" hreflang="en"><img class="bandeira" src="../img/bandeiras/us.svg" alt="" width="24" height="16" loading="lazy">English</a></li>
+      <li><a href="../es/index.html" lang="es" hreflang="es"><img class="bandeira" src="../img/bandeiras/es.svg" alt="" width="24" height="16" loading="lazy">Español</a></li>
+      <li><a href="../fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="../img/bandeiras/fr.svg" alt="" width="24" height="16" loading="lazy">Français</a></li>
+      <li><a href="../de/index.html" lang="de" hreflang="de"><img class="bandeira" src="../img/bandeiras/de.svg" alt="" width="24" height="16" loading="lazy">Deutsch</a></li>
+      <li><a href="../it/index.html" lang="it" hreflang="it"><img class="bandeira" src="../img/bandeiras/it.svg" alt="" width="24" height="16" loading="lazy">Italiano</a></li>
+      <li><a href="../ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="../img/bandeiras/ru.svg" alt="" width="24" height="16" loading="lazy">Русский</a></li>
+      <li><a href="../tr/index.html" lang="tr" hreflang="tr"><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16" loading="lazy">Türkçe</a></li>
+      <li><a href="../ar/index.html" lang="ar" hreflang="ar"><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16" loading="lazy">العربية</a></li>
+      <li><a href="../hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="../img/bandeiras/in.svg" alt="" width="24" height="16" loading="lazy">हिन्दी</a></li>
+      <li><a href="../id/index.html" lang="id" hreflang="id" aria-current="page"><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16" loading="lazy">Bahasa Indonesia</a></li>
+      <li><a href="../ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="../img/bandeiras/jp.svg" alt="" width="24" height="16" loading="lazy">日本語</a></li>
+      <li><a href="../ko/index.html" lang="ko" hreflang="ko"><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16" loading="lazy">한국어</a></li>
+      <li><a href="../zh/index.html" lang="zh-CN" hreflang="zh-CN"><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16" loading="lazy">简体中文</a></li>
     </ul>
   </details>
 </header>
@@ -69,16 +71,17 @@
 <main id="conteudo" tabindex="-1">
 
   <section class="hero" id="inicio" aria-labelledby="titulo">
-    <img class="ram" src="../img/ram-ativo.svg" alt="">
-    <p class="selo">Versi uji coba segera hadir</p>
+    <img class="ram" src="../img/ram-ativo.svg?v=b1b22cec" alt="" width="240" height="200">
+    <p class="selo"><a href="#beta">Beta tertutup di ponsel: minta undanganmu</a></p>
+    <p class="selo-br"><img src="../img/bandeiras/br.svg" alt="" width="24" height="16">Buatan Brasil, oleh pengembang Brasil</p>
     <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">AI yang menghubungkan PC Anda ke Claude dan AI lainnya.</span></h1>
-    <p class="sub">Anda berbicara dengan AI lokal lewat teks atau suara. Saat tugasnya besar, AI meneruskannya ke Claude atau GPT, dengan persetujuan Anda, dan Anda memantau setiap langkah, bahkan dari ponsel.</p>
+    <p class="sub">Kamu berbicara dengan Hades, AI dari RAMS, lewat teks atau suara. Jika tugasnya besar, ia meneruskannya ke Claude atau GPT dengan persetujuanmu, dan kamu mengikuti setiap langkah, bahkan dari ponsel.</p>
     <div class="acoes">
-      <a class="botao forte" href="#download">Unduh versi uji coba</a>
+      <a class="botao forte" href="#beta">Saya ingin mencobanya duluan</a>
       <a class="botao" href="#o-que-e">Cara kerjanya</a>
     </div>
     <ul class="garantias" aria-label="Singkatnya">
-      <li>Dimulai di PC Anda</li>
+      <li>Dimulai di perangkatmu</li>
       <li>Tidak ada yang keluar tanpa persetujuan Anda</li>
       <li>Jeda dengan satu sentuhan</li>
       <li>Dibuat untuk pembaca layar</li>
@@ -90,7 +93,7 @@
     <p class="intro">Aplikasi PC dan ponsel dengan AI yang berjalan di komputer Anda sendiri. AI menyelesaikan sendiri apa yang bisa. Untuk yang butuh tenaga lebih besar, AI mengusulkan untuk mengirimnya ke Claude atau GPT, menjelaskan alasannya, dan menunggu persetujuan Anda. AutoTask menyerahkan tugas, memantau pekerjaan, dan membawa hasilnya kembali.</p>
     <ol class="fluxo" aria-label="Bagaimana tugas berjalan di RAMS">
       <li class="cartao"><span class="passo" aria-hidden="true">1</span><h3>Anda meminta</h3><p>Lewat teks atau suara, di PC atau di ponsel.</p></li>
-      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>AI lokal menjawab</h3><p>Yang diselesaikannya sendiri tetap ada di komputer Anda.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>Hades menjawab</h3><p>Yang diselesaikannya sendiri tetap ada di komputer Anda.</p></li>
       <li class="cartao"><span class="passo" aria-hidden="true">3</span><h3>AutoTask meneruskan</h3><p>Tugas yang lebih besar dikirim ke Claude atau GPT, dengan persetujuan Anda.</p></li>
       <li class="cartao"><span class="passo" aria-hidden="true">4</span><h3>Anda memantau</h3><p>Monitor menunjukkan setiap tahap sampai hasilnya tiba.</p></li>
     </ol>
@@ -98,8 +101,9 @@
 
   <section class="bloco" id="por-que" aria-labelledby="t-por-que">
     <h2 id="t-por-que">Mengapa menggunakannya</h2>
+    <p class="intro">Tidak perlu lagi menyalin dan menempel percakapan yang sama dari satu AI ke AI lain. RAMS membawa tugas ke AI yang tepat dan mengembalikan jawabannya kepada Anda.</p>
     <ul class="tres">
-      <li class="cartao"><h3>Anda memilih AI-nya</h3><p>Hubungkan AI yang sudah Anda pakai. AI lokal mengurus keseharian dan memanggil yang lain hanya saat tugas membutuhkannya, dengan menyebutkan alasannya.</p></li>
+      <li class="cartao"><h3>Anda memilih AI-nya</h3><p>Hubungkan AI yang sudah kamu pakai. Hades, AI dari RAMS, menangani urusan sehari-hari dan hanya memanggil yang lain bila perlu, sambil menjelaskan alasannya.</p></li>
       <li class="cartao"><h3>Anda yang mengendalikan</h3><p>Tidak ada yang dikirim tanpa persetujuan. Tombol jeda ada di bagian atas semua layar dan menghentikan semuanya seketika.</p></li>
       <li class="cartao"><h3>Dari mana saja</h3><p>Pasangkan ponsel dengan PC lewat QR Code dan ikuti pekerjaan dari jauh.</p></li>
     </ul>
@@ -108,7 +112,7 @@
   <section class="bloco" id="recursos" aria-labelledby="t-recursos">
     <h2 id="t-recursos">Fitur</h2>
     <ul class="grade">
-      <li class="cartao"><h3>AI lokal di pusatnya</h3><p>Obrolan dengan kolom teks dan mikrofon. Percakapan dimulai di PC Anda.</p></li>
+      <li class="cartao"><h3>Hades di pusatnya</h3><p>Obrolan dengan kolom teks dan mikrofon. Percakapan dimulai di PC Anda.</p></li>
       <li class="cartao"><h3>Akun AI</h3><p>Satu tab untuk menghubungkan AI apa pun yang Anda mau: Claude, ChatGPT, Gemini, AI lokal lewat Ollama, dan lainnya untuk obrolan, gambar, atau video.</p></li>
       <li class="cartao"><h3>AutoTask</h3><p>Meneruskan tugas ke Claude atau GPT, masing-masing dengan alasan pilihannya. Jika Anda mengizinkan, AutoTask mengirim sendiri dalam batas jumlah tugas dan hari.</p></li>
       <li class="cartao"><h3>Monitor langsung</h3><p>Lini masa dengan kalimat pendek: terkirim, sedang dikerjakan, hasil diterima.</p></li>
@@ -125,8 +129,8 @@
     <h2 id="t-perguntas">Pertanyaan</h2>
     <div class="faq">
       <details class="cartao">
-        <summary><h3>Apakah aman dicoba di PC saya?</h3></summary>
-        <p>Versi uji coba dibuat agar tidak merusak PC orang yang mencobanya: sengaja dibatasi, berjalan terpisah dari sistem, dan tidak menyentuh apa pun di luar foldernya sendiri.</p>
+        <summary><h3>Apakah dataku tetap padaku?</h3></summary>
+        <p>RAMS menyimpan data dan percakapanmu di foldernya sendiri dan tidak mengirim apa pun ke cloud tanpa permintaanmu. Di ponsel, Hades berjalan langsung di perangkat. Di PC, ia memakai Ollama yang dipasang terpisah.</p>
       </details>
       <details class="cartao">
         <summary><h3>AI apa saja yang bisa saya hubungkan?</h3></summary>
@@ -146,7 +150,7 @@
       </details>
       <details class="cartao">
         <summary><h3>Apa yang tidak ada di versi uji coba?</h3></summary>
-        <p>Versi ini memuat hal-hal penting agar Anda mengenal RAMS. Beberapa fitur dibatasi sampai versi lengkap. Pendapat Anda membantu menentukan apa yang hadir lebih dulu.</p>
+        <p>Beta dimulai hanya di ponsel, dengan fitur penting agar kamu mengenal RAMS. Aplikasi PC menyusul, lebih dulu untuk pendukung lewat GitHub Sponsors. Pendapatmu membantu menentukan apa yang datang lebih dulu.</p>
       </details>
       <details class="cartao">
         <summary><h3>Apakah akan ada kode terbuka?</h3></summary>
@@ -154,7 +158,7 @@
       </details>
       <details class="cartao">
         <summary><h3>Apakah saya butuh ponsel?</h3></summary>
-        <p>Tidak. RAMS berjalan hanya di PC. Ponsel adalah tambahan untuk memantau dan menjeda dari jauh.</p>
+        <p>Tidak wajib. RAMS berjalan di PC dan ponsel: ponsel punya AI sendiri, dan jika punya PC kamu bisa memasangkan keduanya lewat kode QR untuk memantau dan menjeda dari jauh.</p>
       </details>
     </div>
   </section>
@@ -162,19 +166,90 @@
   <section class="bloco" id="download" aria-labelledby="t-download">
     <h2 id="t-download">Unduh</h2>
     <div class="cartao baixar">
-      <img class="ram-p" src="../img/ram-ativo.svg" alt="">
+      <img class="ram-p" src="../img/ram-ativo.svg?v=b1b22cec" alt="" width="240" height="200" loading="lazy">
       <div>
-        <p class="destaque">Coba RAMS lebih dulu dari semua orang.</p>
-        <p>Versi pertama adalah versi uji coba: terbatas dan dibuat agar tidak merusak PC orang yang mencobanya.</p>
-        <p>Setelah itu akan hadir versi sumber terbuka yang bisa diubah sepenuhnya.</p>
-        <p class="em-breve">Unduhan segera hadir</p>
+        <p class="destaque">Coba RAMS di ponsel sebelum yang lain.</p>
+        <p>Ponsel: minta undangan beta. Undangan dikirim bertahap, lewat formulir di bawah.</p>
+        <p>PC: segera, lebih dulu untuk pendukung lewat GitHub Sponsors. Setelah itu akan ada versi sumber terbuka yang bisa diubah sepenuhnya.</p>
+        <p class="em-breve">Aplikasi PC segera hadir</p>
       </div>
     </div>
+    <form class="cartao beta" id="beta" novalidate aria-labelledby="t-beta" data-url="https://rams-oficial.pages.dev/v1/pedido-beta" data-idioma="id" data-beta-e-nome="Tulis nama Anda." data-beta-e-email="Tulis email yang valid." data-beta-e-motivo="Gunakan maksimal 500 karakter." data-beta-e-aceite="Centang kotak persetujuan untuk melanjutkan." data-beta-e-dados="Periksa nama dan email, lalu coba lagi." data-beta-e-limite="Terlalu banyak permintaan dari jaringan ini hari ini. Coba lagi besok." data-beta-e-falha="Belum bisa mengirim sekarang. Coba lagi beberapa menit lagi." data-beta-e-resumo="Perbaiki kolom yang ditandai." data-beta-enviando="Mengirim…">
+      <h3 id="t-beta">Saya ingin jadi penguji beta</h3>
+      <p>Masuk ke daftar beta ponsel. Undangan dikirim bertahap. Masukanmu membentuk RAMS: yang kamu ceritakan menentukan apa yang diperbaiki lebih dulu.</p>
+      <p class="vagas">Kelompoknya kecil, jadi tempat di setiap kelompok terbatas.</p>
+      <div class="campo">
+        <label for="beta-nome">Nama Anda</label>
+        <input id="beta-nome" name="nome" type="text" maxlength="60" autocomplete="name" required aria-describedby="beta-nome-erro">
+        <p class="erro" id="beta-nome-erro" hidden></p>
+      </div>
+      <div class="campo">
+        <label for="beta-email">Email Anda</label>
+        <input id="beta-email" name="email" type="email" maxlength="254" autocomplete="email" inputmode="email" required aria-describedby="beta-email-erro">
+        <p class="erro" id="beta-email-erro" hidden></p>
+      </div>
+      <div class="campo">
+        <label for="beta-aparelho">Perangkat Anda <span class="opcional">(opsional)</span></label>
+        <input id="beta-aparelho" name="aparelho" type="text" maxlength="80" aria-describedby="beta-aparelho-dica">
+        <p class="dica" id="beta-aparelho-dica">Contoh: Android 14 dengan 6 GB</p>
+      </div>
+      <div class="campo">
+        <label for="beta-motivo">Apa yang Anda ingin RAMS lakukan untuk Anda? <span class="opcional">(opsional)</span></label>
+        <textarea id="beta-motivo" name="motivo" rows="3" maxlength="500" aria-describedby="beta-motivo-dica beta-motivo-erro"></textarea>
+        <p class="dica" id="beta-motivo-dica">Maksimal 500 karakter.</p>
+        <p class="erro" id="beta-motivo-erro" hidden></p>
+      </div>
+      <div class="armadilha" aria-hidden="true">
+        <label for="beta-site">Biarkan kolom ini kosong</label>
+        <input id="beta-site" name="site" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="campo aceite">
+        <input id="beta-aceite" name="aceite" type="checkbox" required aria-describedby="beta-leia beta-aceite-erro">
+        <label for="beta-aceite">Saya setuju Ram’s Studio menyimpan data ini hanya untuk mengundang saya ke beta dan meningkatkan RAMS. Saya bisa meminta penghapusannya kapan saja.</label>
+        <p class="leia" id="beta-leia">Baca <a href="../privacidade/index.html" hreflang="pt-BR">Kebijakan privasi <span class="so-pt">(dalam bahasa Portugis, versi yang berlaku)</span></a> dan <a href="../termos/index.html" hreflang="pt-BR">Ketentuan beta <span class="so-pt">(dalam bahasa Portugis, versi yang berlaku)</span></a>.</p>
+        <p class="erro" id="beta-aceite-erro" hidden></p>
+      </div>
+      <button class="botao forte" type="submit">Saya ikut</button>
+      <p class="estado" role="status" aria-live="polite"></p>
+      <div class="sucesso" hidden>
+        <h3 tabindex="-1">Selesai, Anda sudah masuk daftar!</h3>
+        <p>Terima kasih telah membantu membangun RAMS. Anda akan menerima undangan lewat email saat kelompok berikutnya dibuka.</p>
+      </div>
+    </form>
+  </section>
+
+  <section class="bloco" id="apoie" aria-labelledby="t-apoie">
+    <h2 id="t-apoie">Dukung RAMS</h2>
+    <div class="cartao apoio">
+        <p class="destaque">Proyek independen yang akan gratis dan sumber terbuka.</p>
+        <p class="apoio-br"><img src="../img/bandeiras/br.svg" alt="" width="24" height="16">Mendukung RAMS berarti mendukung pengembang independen dari Brasil.</p>
+        <p>Jika RAMS membantu Anda, dukungan berapa pun jumlahnya menjadi kerja nyata:</p>
+        <ul class="paga" aria-label="Untuk apa dukungan Anda">
+          <li>Pengujian di lebih banyak komputer dan ponsel</li>
+          <li>Aksesibilitas lebih baik bagi pengguna pembaca layar</li>
+          <li>Versi baru lebih cepat</li>
+        </ul>
+        <ul class="caminhos" aria-label="Cara mendukung">
+        <li class="caminho">
+          <h3>Traktir saya kopi</h3>
+          <p>Satu kopi sekali, atau dukungan bulanan berapa pun jumlahnya. Bisa kartu, lewat Ko-fi.</p>
+          <p class="botoes"><a class="botao forte" href="https://ko-fi.com/ramsoficial/tiers" target="_blank" rel="noopener">Satu kopi, sekali<span class="so-leitor"> (membuka Ko-fi)</span></a><a class="botao" href="https://ko-fi.com/ramsoficial/tiers" target="_blank" rel="noopener">Dukungan bulanan<span class="so-leitor"> (membuka Ko-fi)</span></a></p>
+        </li>
+        <li class="caminho dev">
+          <h3>GitHub Sponsors</h3>
+          <p class="selo-dev">Akses awal ke kode</p>
+          <p>Untuk programmer: dukung dan dapatkan akses ke repositori privat RAMS sebelum rilis publik, serta aplikasi PC sebelum yang lain. Baca kodenya, jalankan, buka issue, dan ikut membentuk arsitekturnya. GitHub memberi akses secara otomatis.</p>
+          <p class="em-breve">Dukungan segera hadir</p>
+        </li>
+        </ul>
+        <p class="livre">RAMS tetap gratis, dengan atau tanpa dukungan.</p>
+      </div>
   </section>
 
 </main>
 
 <footer class="rodape">
+  <nav class="rodape-links" aria-label="Dokumen"><a href="../privacidade/index.html" hreflang="pt-BR">Kebijakan privasi <span class="so-pt">(dalam bahasa Portugis, versi yang berlaku)</span></a><a href="../termos/index.html" hreflang="pt-BR">Ketentuan beta <span class="so-pt">(dalam bahasa Portugis, versi yang berlaku)</span></a></nav>
   <p>RAMS, dari Ram’s Studio. Versi uji coba, dalam pengembangan.</p>
 </footer>
 </body>
