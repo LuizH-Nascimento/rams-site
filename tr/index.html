@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RAMS: bilgisayarınızı Claude ve diğer yapay zekâlara bağlayan bir yapay zekâ</title>
-<meta name="description" content="RAMS, sizinle konuşan ve bilgisayarınızı Claude, GPT ve diğer yapay zekâlara bağlayan yerel bir yapay zekâya sahip bir bilgisayar ve telefon uygulamasıdır. Canlı izleme, denetçi, duraklatma ve QR Code ile telefon eşleştirme sunar.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="RAMS, sizinle konuşan ve bilgisayarınızı Claude, GPT ve diğer yapay zekâlara bağlayan yapay zekâ Hades’e sahip bir bilgisayar ve telefon uygulamasıdır. Canlı izleme, denetçi, duraklatma ve QR Code ile telefon eşleştirme sunar.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src https://rams-oficial.pages.dev">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1E0E38">
 <meta property="og:title" content="RAMS: bilgisayarınızı Claude ve diğer yapay zekâlara bağlayan bir yapay zekâ">
@@ -25,16 +25,17 @@
 <link rel="alternate" hreflang="ja" href="../ja/index.html">
 <link rel="alternate" hreflang="ko" href="../ko/index.html">
 <link rel="alternate" hreflang="zh-CN" href="../zh/index.html">
-<link rel="icon" href="../img/ram-ativo-pequeno.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/site.css">
-<script src="../js/idioma.js" defer></script>
+<link rel="icon" href="../img/ram-ativo-pequeno.svg?v=9419c639" type="image/svg+xml">
+<link rel="stylesheet" href="../css/site.css?v=86ad8453">
+<script src="../js/idioma.js?v=ebb538a6" defer></script>
+<script src="../js/beta.js?v=eabf33e6" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">İçeriğe geç</a>
 
 <header class="topo">
   <a class="marca" href="#inicio" aria-label="RAMS, sayfanın başı">
-    <img src="../img/ram-ativo-pequeno.svg" alt="" width="36" height="30">
+    <img src="../img/ram-ativo-pequeno.svg?v=9419c639" alt="" width="36" height="30">
     <span>RAMS</span>
   </a>
   <nav aria-label="Bölümler">
@@ -42,26 +43,27 @@
       <li><a href="#o-que-e">Nedir</a></li>
       <li><a href="#recursos">Özellikler</a></li>
       <li><a href="#perguntas">Sorular</a></li>
+      <li><a href="#apoie">Destekle</a></li>
       <li><a class="nav-baixar" href="#download">İndir</a></li>
     </ul>
   </nav>
   <details class="idioma">
     <summary><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16"><span class="so-leitor">Dil: Türkçe</span><span aria-hidden="true">TR</span></summary>
     <ul aria-label="Dil">
-      <li><a href="../index.html" lang="pt-BR" hreflang="pt-BR"><img class="bandeira" src="../img/bandeiras/br.svg" alt="" width="24" height="16">Português (Brasil)</a></li>
-      <li><a href="../en/index.html" lang="en" hreflang="en"><img class="bandeira" src="../img/bandeiras/us.svg" alt="" width="24" height="16">English</a></li>
-      <li><a href="../es/index.html" lang="es" hreflang="es"><img class="bandeira" src="../img/bandeiras/es.svg" alt="" width="24" height="16">Español</a></li>
-      <li><a href="../fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="../img/bandeiras/fr.svg" alt="" width="24" height="16">Français</a></li>
-      <li><a href="../de/index.html" lang="de" hreflang="de"><img class="bandeira" src="../img/bandeiras/de.svg" alt="" width="24" height="16">Deutsch</a></li>
-      <li><a href="../it/index.html" lang="it" hreflang="it"><img class="bandeira" src="../img/bandeiras/it.svg" alt="" width="24" height="16">Italiano</a></li>
-      <li><a href="../ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="../img/bandeiras/ru.svg" alt="" width="24" height="16">Русский</a></li>
-      <li><a href="../tr/index.html" lang="tr" hreflang="tr" aria-current="page"><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16">Türkçe</a></li>
-      <li><a href="../ar/index.html" lang="ar" hreflang="ar"><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16">العربية</a></li>
-      <li><a href="../hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="../img/bandeiras/in.svg" alt="" width="24" height="16">हिन्दी</a></li>
-      <li><a href="../id/index.html" lang="id" hreflang="id"><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16">Bahasa Indonesia</a></li>
-      <li><a href="../ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="../img/bandeiras/jp.svg" alt="" width="24" height="16">日本語</a></li>
-      <li><a href="../ko/index.html" lang="ko" hreflang="ko"><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16">한국어</a></li>
-      <li><a href="../zh/index.html" lang="zh-CN" hreflang="zh-CN"><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16">简体中文</a></li>
+      <li><a href="../index.html" lang="pt-BR" hreflang="pt-BR"><img class="bandeira" src="../img/bandeiras/br.svg" alt="" width="24" height="16" loading="lazy">Português (Brasil)</a></li>
+      <li><a href="../en/index.html" lang="en" hreflang="en"><img class="bandeira" src="../img/bandeiras/us.svg" alt="" width="24" height="16" loading="lazy">English</a></li>
+      <li><a href="../es/index.html" lang="es" hreflang="es"><img class="bandeira" src="../img/bandeiras/es.svg" alt="" width="24" height="16" loading="lazy">Español</a></li>
+      <li><a href="../fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="../img/bandeiras/fr.svg" alt="" width="24" height="16" loading="lazy">Français</a></li>
+      <li><a href="../de/index.html" lang="de" hreflang="de"><img class="bandeira" src="../img/bandeiras/de.svg" alt="" width="24" height="16" loading="lazy">Deutsch</a></li>
+      <li><a href="../it/index.html" lang="it" hreflang="it"><img class="bandeira" src="../img/bandeiras/it.svg" alt="" width="24" height="16" loading="lazy">Italiano</a></li>
+      <li><a href="../ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="../img/bandeiras/ru.svg" alt="" width="24" height="16" loading="lazy">Русский</a></li>
+      <li><a href="../tr/index.html" lang="tr" hreflang="tr" aria-current="page"><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16" loading="lazy">Türkçe</a></li>
+      <li><a href="../ar/index.html" lang="ar" hreflang="ar"><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16" loading="lazy">العربية</a></li>
+      <li><a href="../hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="../img/bandeiras/in.svg" alt="" width="24" height="16" loading="lazy">हिन्दी</a></li>
+      <li><a href="../id/index.html" lang="id" hreflang="id"><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16" loading="lazy">Bahasa Indonesia</a></li>
+      <li><a href="../ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="../img/bandeiras/jp.svg" alt="" width="24" height="16" loading="lazy">日本語</a></li>
+      <li><a href="../ko/index.html" lang="ko" hreflang="ko"><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16" loading="lazy">한국어</a></li>
+      <li><a href="../zh/index.html" lang="zh-CN" hreflang="zh-CN"><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16" loading="lazy">简体中文</a></li>
     </ul>
   </details>
 </header>
@@ -69,16 +71,17 @@
 <main id="conteudo" tabindex="-1">
 
   <section class="hero" id="inicio" aria-labelledby="titulo">
-    <img class="ram" src="../img/ram-ativo.svg" alt="">
-    <p class="selo">Test sürümü yakında</p>
+    <img class="ram" src="../img/ram-ativo.svg?v=b1b22cec" alt="" width="240" height="200">
+    <p class="selo"><a href="#beta">Kapalı telefon betası: davetini iste</a></p>
+    <p class="selo-br"><img src="../img/bandeiras/br.svg" alt="" width="24" height="16">Brezilya’da, Brezilyalı bir geliştirici tarafından yapıldı</p>
     <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">Bilgisayarınızı Claude ve diğer yapay zekâlara bağlayan bir yapay zekâ.</span></h1>
-    <p class="sub">Yerel yapay zekâ ile yazıyla veya sesle konuşursunuz. Görev büyükse onu onayınızla Claude veya GPT&#x27;ye iletir, siz de her adımı telefondan bile takip edersiniz.</p>
+    <p class="sub">RAMS’in yapay zekâsı Hades ile yazarak ya da sesle konuşursun. Görev büyükse onayınla Claude’a veya GPT’ye aktarır, sen de her adımı, telefondan bile takip edersin.</p>
     <div class="acoes">
-      <a class="botao forte" href="#download">Test sürümünü indir</a>
+      <a class="botao forte" href="#beta">Önce ben denemek istiyorum</a>
       <a class="botao" href="#o-que-e">Nasıl çalışır</a>
     </div>
     <ul class="garantias" aria-label="Kısaca">
-      <li>Bilgisayarınızda başlar</li>
+      <li>Senin cihazında başlar</li>
       <li>Onayınız olmadan hiçbir şey çıkmaz</li>
       <li>Tek dokunuşla duraklatma</li>
       <li>Ekran okuyucu için tasarlandı</li>
@@ -90,7 +93,7 @@
     <p class="intro">Kendi bilgisayarınızda çalışan bir yapay zekâya sahip, bilgisayar ve telefon için bir uygulama. Yapabildiğini kendisi çözer. Daha fazla güç gerektireni Claude veya GPT&#x27;ye göndermeyi önerir, nedenini açıklar ve onayınızı bekler. AutoTask görevi teslim eder, işi izler ve sonucu geri getirir.</p>
     <ol class="fluxo" aria-label="Bir görev RAMS içinde nasıl ilerler">
       <li class="cartao"><span class="passo" aria-hidden="true">1</span><h3>Siz istersiniz</h3><p>Yazıyla veya sesle, bilgisayardan ya da telefondan.</p></li>
-      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>Yerel yapay zekâ yanıtlar</h3><p>Kendisinin çözdüğü iş bilgisayarınızda kalır.</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>Hades yanıtlar</h3><p>Kendisinin çözdüğü iş bilgisayarınızda kalır.</p></li>
       <li class="cartao"><span class="passo" aria-hidden="true">3</span><h3>AutoTask iletir</h3><p>Büyük görevler onayınızla Claude veya GPT&#x27;ye gider.</p></li>
       <li class="cartao"><span class="passo" aria-hidden="true">4</span><h3>Siz takip edersiniz</h3><p>İzleme ekranı, sonuç gelene kadar her adımı gösterir.</p></li>
     </ol>
@@ -98,8 +101,9 @@
 
   <section class="bloco" id="por-que" aria-labelledby="t-por-que">
     <h2 id="t-por-que">Neden kullanmalı</h2>
+    <p class="intro">Aynı konuşmayı bir yapay zekâdan diğerine kopyalayıp yapıştırmaya son. RAMS görevi doğru yapay zekâya götürür ve cevabı sana geri getirir.</p>
     <ul class="tres">
-      <li class="cartao"><h3>Yapay zekâları siz seçersiniz</h3><p>Zaten kullandığınız yapay zekâları bağlayın. Yerel yapay zekâ günlük işlere bakar, diğerlerini yalnızca görev gerektirdiğinde ve nedenini söyleyerek çağırır.</p></li>
+      <li class="cartao"><h3>Yapay zekâları siz seçersiniz</h3><p>Zaten kullandığın yapay zekâları bağla. RAMS’in yapay zekâsı Hades günlük işleri yapar, diğerlerini yalnızca görev gerektirdiğinde nedenini söyleyerek çağırır.</p></li>
       <li class="cartao"><h3>Kontrol sizde</h3><p>Onay olmadan hiçbir şey gönderilmez. Her ekranın üstündeki duraklatma düğmesi her şeyi anında durdurur.</p></li>
       <li class="cartao"><h3>Her yerden</h3><p>Telefonu bilgisayarla QR Code ile eşleştirin ve işi masadan uzakta takip edin.</p></li>
     </ul>
@@ -108,7 +112,7 @@
   <section class="bloco" id="recursos" aria-labelledby="t-recursos">
     <h2 id="t-recursos">Özellikler</h2>
     <ul class="grade">
-      <li class="cartao"><h3>Merkezde yerel yapay zekâ</h3><p>Metin alanı ve mikrofonlu sohbet. Konuşma bilgisayarınızda başlar.</p></li>
+      <li class="cartao"><h3>Merkezde Hades</h3><p>Metin alanı ve mikrofonlu sohbet. Konuşma bilgisayarınızda başlar.</p></li>
       <li class="cartao"><h3>Yapay zekâ hesapları</h3><p>İstediğiniz her yapay zekâyı bağlamak için bir sekme: Claude, ChatGPT, Gemini, Ollama ile yerel yapay zekâlar ve sohbet, görsel veya video için diğerleri.</p></li>
       <li class="cartao"><h3>AutoTask</h3><p>Görevleri Claude veya GPT&#x27;ye iletir ve her biri için seçim nedenini söyler. İzin verirseniz, görev ve gün sınırı içinde kendisi gönderir.</p></li>
       <li class="cartao"><h3>Canlı izleme</h3><p>Kısa cümlelerle zaman çizelgesi: gönderildi, çalışıyor, sonuç alındı.</p></li>
@@ -125,8 +129,8 @@
     <h2 id="t-perguntas">Sorular</h2>
     <div class="faq">
       <details class="cartao">
-        <summary><h3>Bilgisayarımda denemek güvenli mi?</h3></summary>
-        <p>Test sürümü, deneyenin bilgisayarını bozmayacak şekilde yapıldı: bilerek sınırlıdır, sistemden ayrı çalışır ve kendi klasörü dışında hiçbir şeye dokunmaz.</p>
+        <summary><h3>Verilerim bende mi kalıyor?</h3></summary>
+        <p>RAMS verilerini ve konuşmalarını kendi klasöründe tutar, sen istemedikçe buluta hiçbir şey göndermez. Telefonda Hades doğrudan cihazın üzerinde çalışır. Bilgisayarda ayrıca kurulan Ollama’yı kullanır.</p>
       </details>
       <details class="cartao">
         <summary><h3>Hangi yapay zekâları bağlayabilirim?</h3></summary>
@@ -146,7 +150,7 @@
       </details>
       <details class="cartao">
         <summary><h3>Test sürümü neyi yapmaz?</h3></summary>
-        <p>RAMS&#x27;i tanımanız için temel özellikleri sunar. Bazı özellikler tam sürüme kadar sınırlıdır. Görüşünüz, önce neyin geleceğine karar vermeye yardım eder.</p>
+        <p>Beta yalnızca telefonda, RAMS’i tanıman için gerekenlerle başlıyor. PC uygulaması daha sonra, önce GitHub Sponsors ile destek olanlara geliyor. Görüşün neyin önce geleceğine karar vermeye yardım eder.</p>
       </details>
       <details class="cartao">
         <summary><h3>Açık kaynak olacak mı?</h3></summary>
@@ -154,7 +158,7 @@
       </details>
       <details class="cartao">
         <summary><h3>Telefona ihtiyacım var mı?</h3></summary>
-        <p>Hayır. RAMS yalnızca bilgisayarda çalışır. Telefon, uzaktan takip etmek ve duraklatmak için bir ektir.</p>
+        <p>Zorunlu değil. RAMS hem PC’de hem telefonda çalışır: telefonun kendi yapay zekâsı vardır, PC’n varsa ikisini QR kodla eşleyip uzaktan takip edebilir ve duraklatabilirsin.</p>
       </details>
     </div>
   </section>
@@ -162,19 +166,90 @@
   <section class="bloco" id="download" aria-labelledby="t-download">
     <h2 id="t-download">İndir</h2>
     <div class="cartao baixar">
-      <img class="ram-p" src="../img/ram-ativo.svg" alt="">
+      <img class="ram-p" src="../img/ram-ativo.svg?v=b1b22cec" alt="" width="240" height="200" loading="lazy">
       <div>
-        <p class="destaque">RAMS&#x27;i herkesten önce deneyin.</p>
-        <p>İlk sürüm bir test sürümüdür: sınırlıdır ve deneyenin bilgisayarını bozmayacak şekilde yapılmıştır.</p>
-        <p>Sonra tamamen değiştirilebilir bir açık kaynak sürümü gelecek.</p>
-        <p class="em-breve">İndirme yakında</p>
+        <p class="destaque">RAMS’i telefonda herkesten önce dene.</p>
+        <p>Telefon: beta davetini iste. Davetler aşağıdaki form üzerinden dalgalar halinde gönderilir.</p>
+        <p>PC: yakında, önce GitHub Sponsors ile destek olanlara. Ardından tamamen değiştirilebilir açık kaynak bir sürüm gelecek.</p>
+        <p class="em-breve">PC uygulaması yakında</p>
       </div>
     </div>
+    <form class="cartao beta" id="beta" novalidate aria-labelledby="t-beta" data-url="https://rams-oficial.pages.dev/v1/pedido-beta" data-idioma="tr" data-beta-e-nome="Adını yaz." data-beta-e-email="Geçerli bir e-posta yaz." data-beta-e-motivo="En fazla 500 karakter kullan." data-beta-e-aceite="Devam etmek için onay kutusunu işaretle." data-beta-e-dados="Adını ve e-postanı kontrol edip tekrar dene." data-beta-e-limite="Bugün bu ağdan çok fazla istek geldi. Yarın tekrar dene." data-beta-e-falha="Şu anda gönderilemedi. Birkaç dakika sonra tekrar dene." data-beta-e-resumo="İşaretli alanları düzelt." data-beta-enviando="Gönderiliyor…">
+      <h3 id="t-beta">Beta test kullanıcısı olmak istiyorum</h3>
+      <p>Telefon betası listesine katıl. Davetler dalgalar halinde gönderilir. Geri bildirimin RAMS’i şekillendirir: anlattıkların neyin önce iyileşeceğine karar verir.</p>
+      <p class="vagas">Gruplar küçük, bu yüzden her grubun kontenjanı sınırlı.</p>
+      <div class="campo">
+        <label for="beta-nome">Adın</label>
+        <input id="beta-nome" name="nome" type="text" maxlength="60" autocomplete="name" required aria-describedby="beta-nome-erro">
+        <p class="erro" id="beta-nome-erro" hidden></p>
+      </div>
+      <div class="campo">
+        <label for="beta-email">E-postan</label>
+        <input id="beta-email" name="email" type="email" maxlength="254" autocomplete="email" inputmode="email" required aria-describedby="beta-email-erro">
+        <p class="erro" id="beta-email-erro" hidden></p>
+      </div>
+      <div class="campo">
+        <label for="beta-aparelho">Cihazın <span class="opcional">(isteğe bağlı)</span></label>
+        <input id="beta-aparelho" name="aparelho" type="text" maxlength="80" aria-describedby="beta-aparelho-dica">
+        <p class="dica" id="beta-aparelho-dica">Örneğin: Android 14, 6 GB</p>
+      </div>
+      <div class="campo">
+        <label for="beta-motivo">RAMS’in senin için ne yapmasını istersin? <span class="opcional">(isteğe bağlı)</span></label>
+        <textarea id="beta-motivo" name="motivo" rows="3" maxlength="500" aria-describedby="beta-motivo-dica beta-motivo-erro"></textarea>
+        <p class="dica" id="beta-motivo-dica">En fazla 500 karakter.</p>
+        <p class="erro" id="beta-motivo-erro" hidden></p>
+      </div>
+      <div class="armadilha" aria-hidden="true">
+        <label for="beta-site">Bu alanı boş bırak</label>
+        <input id="beta-site" name="site" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="campo aceite">
+        <input id="beta-aceite" name="aceite" type="checkbox" required aria-describedby="beta-leia beta-aceite-erro">
+        <label for="beta-aceite">Ram’s Studio’nun bu bilgileri yalnızca beni betaya davet etmek ve RAMS’i geliştirmek için saklamasını kabul ediyorum. İstediğim zaman silinmesini isteyebilirim.</label>
+        <p class="leia" id="beta-leia"><a href="../privacidade/index.html" hreflang="pt-BR">Gizlilik politikası <span class="so-pt">(Portekizce, geçerli olan sürüm)</span></a> ve <a href="../termos/index.html" hreflang="pt-BR">Beta koşulları <span class="so-pt">(Portekizce, geçerli olan sürüm)</span></a> metinlerini oku.</p>
+        <p class="erro" id="beta-aceite-erro" hidden></p>
+      </div>
+      <button class="botao forte" type="submit">Ben de varım</button>
+      <p class="estado" role="status" aria-live="polite"></p>
+      <div class="sucesso" hidden>
+        <h3 tabindex="-1">Tamam, listedesin!</h3>
+        <p>RAMS’i birlikte geliştirdiğin için teşekkürler. Sonraki grup açıldığında e-postayla davet alacaksın.</p>
+      </div>
+    </form>
+  </section>
+
+  <section class="bloco" id="apoie" aria-labelledby="t-apoie">
+    <h2 id="t-apoie">RAMS’i destekle</h2>
+    <div class="cartao apoio">
+        <p class="destaque">Ücretsiz ve açık kaynak olacak bağımsız bir proje.</p>
+        <p class="apoio-br"><img src="../img/bandeiras/br.svg" alt="" width="24" height="16">RAMS’i desteklemek, bağımsız bir Brezilyalı geliştiriciyi desteklemektir.</p>
+        <p>RAMS işine yarıyorsa, her tutardaki destek gerçek bir emeğe dönüşür:</p>
+        <ul class="paga" aria-label="Desteğin neye harcanır">
+          <li>Daha fazla bilgisayar ve telefonda test</li>
+          <li>Ekran okuyucu kullananlar için daha fazla erişilebilirlik</li>
+          <li>Yeni sürümler daha hızlı</li>
+        </ul>
+        <ul class="caminhos" aria-label="Destek yolları">
+        <li class="caminho">
+          <h3>Bana bir kahve ısmarla</h3>
+          <p>Bir kerelik bir kahve ya da istediğin tutarda aylık destek. Ko-fi üzerinden kartla ödeme.</p>
+          <p class="botoes"><a class="botao forte" href="https://ko-fi.com/ramsoficial/tiers" target="_blank" rel="noopener">Bir kahve, bir kez<span class="so-leitor"> (Ko-fi’yi açar)</span></a><a class="botao" href="https://ko-fi.com/ramsoficial/tiers" target="_blank" rel="noopener">Aylık destek<span class="so-leitor"> (Ko-fi’yi açar)</span></a></p>
+        </li>
+        <li class="caminho dev">
+          <h3>GitHub Sponsors</h3>
+          <p class="selo-dev">Koda erken erişim</p>
+          <p>Geliştiriciler için: destek ol, herkese açılmadan önce RAMS’in özel deposuna eriş ve PC uygulamasını herkesten önce al. Kodu oku, çalıştır, issue aç ve mimariyi etkile. Erişimi GitHub otomatik verir.</p>
+          <p class="em-breve">Destek yakında</p>
+        </li>
+        </ul>
+        <p class="livre">RAMS, destekle ya da desteksiz ücretsiz kalır.</p>
+      </div>
   </section>
 
 </main>
 
 <footer class="rodape">
+  <nav class="rodape-links" aria-label="Belgeler"><a href="../privacidade/index.html" hreflang="pt-BR">Gizlilik politikası <span class="so-pt">(Portekizce, geçerli olan sürüm)</span></a><a href="../termos/index.html" hreflang="pt-BR">Beta koşulları <span class="so-pt">(Portekizce, geçerli olan sürüm)</span></a></nav>
   <p>RAMS, Ram’s Studio&#x27;dan. Test sürümü, geliştirme aşamasında.</p>
 </footer>
 </body>

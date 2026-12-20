@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RAMS：把你的电脑连接到 Claude 和其他 AI 的 AI</title>
-<meta name="description" content="RAMS 是一款电脑和手机应用，内置本地 AI。它与你对话，并把你的电脑连接到 Claude、GPT 和其他 AI。它带有实时监视器、监督器、暂停功能，还支持用 QR Code 配对手机。">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="RAMS 是一款电脑和手机应用，内置 AI 助手 Hades。它与你对话，并把你的电脑连接到 Claude、GPT 和其他 AI。它带有实时监视器、监督器、暂停功能，还支持用 QR Code 配对手机。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src https://rams-oficial.pages.dev">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1E0E38">
 <meta property="og:title" content="RAMS：把你的电脑连接到 Claude 和其他 AI 的 AI">
@@ -25,16 +25,17 @@
 <link rel="alternate" hreflang="ja" href="../ja/index.html">
 <link rel="alternate" hreflang="ko" href="../ko/index.html">
 <link rel="alternate" hreflang="zh-CN" href="../zh/index.html">
-<link rel="icon" href="../img/ram-ativo-pequeno.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/site.css">
-<script src="../js/idioma.js" defer></script>
+<link rel="icon" href="../img/ram-ativo-pequeno.svg?v=9419c639" type="image/svg+xml">
+<link rel="stylesheet" href="../css/site.css?v=86ad8453">
+<script src="../js/idioma.js?v=ebb538a6" defer></script>
+<script src="../js/beta.js?v=eabf33e6" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">跳到正文</a>
 
 <header class="topo">
   <a class="marca" href="#inicio" aria-label="RAMS，页面开头">
-    <img src="../img/ram-ativo-pequeno.svg" alt="" width="36" height="30">
+    <img src="../img/ram-ativo-pequeno.svg?v=9419c639" alt="" width="36" height="30">
     <span>RAMS</span>
   </a>
   <nav aria-label="栏目">
@@ -42,26 +43,27 @@
       <li><a href="#o-que-e">它是什么</a></li>
       <li><a href="#recursos">功能</a></li>
       <li><a href="#perguntas">常见问题</a></li>
+      <li><a href="#apoie">支持</a></li>
       <li><a class="nav-baixar" href="#download">下载</a></li>
     </ul>
   </nav>
   <details class="idioma">
     <summary><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16"><span class="so-leitor">语言: 简体中文</span><span aria-hidden="true">ZH</span></summary>
     <ul aria-label="语言">
-      <li><a href="../index.html" lang="pt-BR" hreflang="pt-BR"><img class="bandeira" src="../img/bandeiras/br.svg" alt="" width="24" height="16">Português (Brasil)</a></li>
-      <li><a href="../en/index.html" lang="en" hreflang="en"><img class="bandeira" src="../img/bandeiras/us.svg" alt="" width="24" height="16">English</a></li>
-      <li><a href="../es/index.html" lang="es" hreflang="es"><img class="bandeira" src="../img/bandeiras/es.svg" alt="" width="24" height="16">Español</a></li>
-      <li><a href="../fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="../img/bandeiras/fr.svg" alt="" width="24" height="16">Français</a></li>
-      <li><a href="../de/index.html" lang="de" hreflang="de"><img class="bandeira" src="../img/bandeiras/de.svg" alt="" width="24" height="16">Deutsch</a></li>
-      <li><a href="../it/index.html" lang="it" hreflang="it"><img class="bandeira" src="../img/bandeiras/it.svg" alt="" width="24" height="16">Italiano</a></li>
-      <li><a href="../ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="../img/bandeiras/ru.svg" alt="" width="24" height="16">Русский</a></li>
-      <li><a href="../tr/index.html" lang="tr" hreflang="tr"><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16">Türkçe</a></li>
-      <li><a href="../ar/index.html" lang="ar" hreflang="ar"><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16">العربية</a></li>
-      <li><a href="../hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="../img/bandeiras/in.svg" alt="" width="24" height="16">हिन्दी</a></li>
-      <li><a href="../id/index.html" lang="id" hreflang="id"><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16">Bahasa Indonesia</a></li>
-      <li><a href="../ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="../img/bandeiras/jp.svg" alt="" width="24" height="16">日本語</a></li>
-      <li><a href="../ko/index.html" lang="ko" hreflang="ko"><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16">한국어</a></li>
-      <li><a href="../zh/index.html" lang="zh-CN" hreflang="zh-CN" aria-current="page"><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16">简体中文</a></li>
+      <li><a href="../index.html" lang="pt-BR" hreflang="pt-BR"><img class="bandeira" src="../img/bandeiras/br.svg" alt="" width="24" height="16" loading="lazy">Português (Brasil)</a></li>
+      <li><a href="../en/index.html" lang="en" hreflang="en"><img class="bandeira" src="../img/bandeiras/us.svg" alt="" width="24" height="16" loading="lazy">English</a></li>
+      <li><a href="../es/index.html" lang="es" hreflang="es"><img class="bandeira" src="../img/bandeiras/es.svg" alt="" width="24" height="16" loading="lazy">Español</a></li>
+      <li><a href="../fr/index.html" lang="fr" hreflang="fr"><img class="bandeira" src="../img/bandeiras/fr.svg" alt="" width="24" height="16" loading="lazy">Français</a></li>
+      <li><a href="../de/index.html" lang="de" hreflang="de"><img class="bandeira" src="../img/bandeiras/de.svg" alt="" width="24" height="16" loading="lazy">Deutsch</a></li>
+      <li><a href="../it/index.html" lang="it" hreflang="it"><img class="bandeira" src="../img/bandeiras/it.svg" alt="" width="24" height="16" loading="lazy">Italiano</a></li>
+      <li><a href="../ru/index.html" lang="ru" hreflang="ru"><img class="bandeira" src="../img/bandeiras/ru.svg" alt="" width="24" height="16" loading="lazy">Русский</a></li>
+      <li><a href="../tr/index.html" lang="tr" hreflang="tr"><img class="bandeira" src="../img/bandeiras/tr.svg" alt="" width="24" height="16" loading="lazy">Türkçe</a></li>
+      <li><a href="../ar/index.html" lang="ar" hreflang="ar"><img class="bandeira" src="../img/bandeiras/sa.svg" alt="" width="24" height="16" loading="lazy">العربية</a></li>
+      <li><a href="../hi/index.html" lang="hi" hreflang="hi"><img class="bandeira" src="../img/bandeiras/in.svg" alt="" width="24" height="16" loading="lazy">हिन्दी</a></li>
+      <li><a href="../id/index.html" lang="id" hreflang="id"><img class="bandeira" src="../img/bandeiras/id.svg" alt="" width="24" height="16" loading="lazy">Bahasa Indonesia</a></li>
+      <li><a href="../ja/index.html" lang="ja" hreflang="ja"><img class="bandeira" src="../img/bandeiras/jp.svg" alt="" width="24" height="16" loading="lazy">日本語</a></li>
+      <li><a href="../ko/index.html" lang="ko" hreflang="ko"><img class="bandeira" src="../img/bandeiras/kr.svg" alt="" width="24" height="16" loading="lazy">한국어</a></li>
+      <li><a href="../zh/index.html" lang="zh-CN" hreflang="zh-CN" aria-current="page"><img class="bandeira" src="../img/bandeiras/cn.svg" alt="" width="24" height="16" loading="lazy">简体中文</a></li>
     </ul>
   </details>
 </header>
@@ -69,16 +71,17 @@
 <main id="conteudo" tabindex="-1">
 
   <section class="hero" id="inicio" aria-labelledby="titulo">
-    <img class="ram" src="../img/ram-ativo.svg" alt="">
-    <p class="selo">测试版即将推出</p>
+    <img class="ram" src="../img/ram-ativo.svg?v=b1b22cec" alt="" width="240" height="200">
+    <p class="selo"><a href="#beta">手机版封闭测试：申请邀请</a></p>
+    <p class="selo-br"><img src="../img/bandeiras/br.svg" alt="" width="24" height="16">巴西制造，由巴西开发者打造</p>
     <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">一个把你的电脑连接到 Claude 和其他 AI 的 AI。</span></h1>
-    <p class="sub">你可以用文字或语音与本地 AI 对话。任务太大时，它会经你同意转交给 Claude 或 GPT，你还可以用手机查看每一步。</p>
+    <p class="sub">你可以用文字或语音和 RAMS 的 AI，Hades 对话。任务较大时，它会在你同意后交给 Claude 或 GPT，你还能在手机上跟进每一步。</p>
     <div class="acoes">
-      <a class="botao forte" href="#download">下载测试版</a>
+      <a class="botao forte" href="#beta">我想先试用</a>
       <a class="botao" href="#o-que-e">它如何工作</a>
     </div>
     <ul class="garantias" aria-label="简单来说">
-      <li>从你的电脑开始</li>
+      <li>从你的设备开始</li>
       <li>未经你同意，什么都不会发出</li>
       <li>一键暂停</li>
       <li>专为读屏软件设计</li>
@@ -90,7 +93,7 @@
     <p class="intro">这是一款电脑和手机应用，其中的 AI 运行在你自己的电脑上。能自己完成的事，它自己做。需要更强能力时，它会建议发送给 Claude 或 GPT，说明原因，并等你批准。AutoTask 负责交付任务、跟进工作，并把结果带回来。</p>
     <ol class="fluxo" aria-label="一项任务在 RAMS 里如何流转">
       <li class="cartao"><span class="passo" aria-hidden="true">1</span><h3>你提出请求</h3><p>用文字或语音，在电脑或手机上都行。</p></li>
-      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>本地 AI 回答</h3><p>它能自己解决的事，都留在你的电脑上。</p></li>
+      <li class="cartao"><span class="passo" aria-hidden="true">2</span><h3>Hades 回答</h3><p>它能自己解决的事，都留在你的电脑上。</p></li>
       <li class="cartao"><span class="passo" aria-hidden="true">3</span><h3>AutoTask 转交</h3><p>较大的任务经你同意后交给 Claude 或 GPT。</p></li>
       <li class="cartao"><span class="passo" aria-hidden="true">4</span><h3>你随时查看</h3><p>监视器会显示每个阶段，直到结果送达。</p></li>
     </ol>
@@ -98,8 +101,9 @@
 
   <section class="bloco" id="por-que" aria-labelledby="t-por-que">
     <h2 id="t-por-que">为什么使用</h2>
+    <p class="intro">不用再把同一段对话从一个 AI 复制粘贴到另一个 AI。RAMS 把任务交给合适的 AI，再把答案带回给你。</p>
     <ul class="tres">
-      <li class="cartao"><h3>AI 由你选择</h3><p>连接你已经在用的 AI。本地 AI 负责日常事务，只有任务需要时才会叫上其他 AI，并告诉你原因。</p></li>
+      <li class="cartao"><h3>AI 由你选择</h3><p>连接你已经在用的 AI。RAMS 的 AI，Hades，负责日常事务，只在任务需要时才调用其他 AI，并说明原因。</p></li>
       <li class="cartao"><h3>由你掌控</h3><p>未经批准，什么都不会发送。每个界面顶部都有暂停按钮，一按就立刻停下所有操作。</p></li>
       <li class="cartao"><h3>随时随地</h3><p>用 QR Code 把手机和电脑配对，离开桌子也能跟进工作。</p></li>
     </ul>
@@ -108,7 +112,7 @@
   <section class="bloco" id="recursos" aria-labelledby="t-recursos">
     <h2 id="t-recursos">功能</h2>
     <ul class="grade">
-      <li class="cartao"><h3>以本地 AI 为核心</h3><p>带文字输入框和麦克风的聊天。对话从你的电脑开始。</p></li>
+      <li class="cartao"><h3>以 Hades 为核心</h3><p>带文字输入框和麦克风的聊天。对话从你的电脑开始。</p></li>
       <li class="cartao"><h3>AI 账号</h3><p>一个用来连接任意 AI 的标签页：Claude、ChatGPT、Gemini、通过 Ollama 运行的本地 AI，以及其他用于聊天、图片或视频的 AI。</p></li>
       <li class="cartao"><h3>AutoTask</h3><p>把任务转交给 Claude 或 GPT，并附上每次选择的原因。如果你允许，它会在任务数量和天数的限额内自动发送。</p></li>
       <li class="cartao"><h3>实时监视器</h3><p>用短句显示的时间线：已发送、处理中、已收到结果。</p></li>
@@ -125,8 +129,8 @@
     <h2 id="t-perguntas">常见问题</h2>
     <div class="faq">
       <details class="cartao">
-        <summary><h3>在我的电脑上测试安全吗？</h3></summary>
-        <p>测试版的设计目标是不弄坏测试者的电脑：它被有意限制了功能，与系统隔离运行，也不会改动自己文件夹以外的任何内容。</p>
+        <summary><h3>我的数据会留在我这里吗？</h3></summary>
+        <p>RAMS 把你的数据和对话保存在自己的文件夹里，未经你要求不会向云端发送任何内容。在手机上，Hades 直接在设备上运行。在电脑上，它使用单独安装的 Ollama。</p>
       </details>
       <details class="cartao">
         <summary><h3>我可以连接哪些 AI？</h3></summary>
@@ -146,7 +150,7 @@
       </details>
       <details class="cartao">
         <summary><h3>测试版有哪些功能做不到？</h3></summary>
-        <p>它提供了让你了解 RAMS 所需的基本功能。有些功能在完整版之前会受到限制。你的意见会帮助我们决定先做什么。</p>
+        <p>测试版先只在手机上推出，包含认识 RAMS 所需的核心功能。电脑版稍后推出，优先提供给通过 GitHub Sponsors 赞助的用户。你的意见会帮助决定先做什么。</p>
       </details>
       <details class="cartao">
         <summary><h3>会开源吗？</h3></summary>
@@ -154,7 +158,7 @@
       </details>
       <details class="cartao">
         <summary><h3>我需要手机吗？</h3></summary>
-        <p>不需要。RAMS 只用电脑也能运行。手机是额外的功能，用来远程查看和暂停。</p>
+        <p>不是必需的。RAMS 可在电脑和手机上运行：手机有自己的 AI，如果你有电脑，可以通过二维码配对，远程跟进和暂停。</p>
       </details>
     </div>
   </section>
@@ -162,19 +166,90 @@
   <section class="bloco" id="download" aria-labelledby="t-download">
     <h2 id="t-download">下载</h2>
     <div class="cartao baixar">
-      <img class="ram-p" src="../img/ram-ativo.svg" alt="">
+      <img class="ram-p" src="../img/ram-ativo.svg?v=b1b22cec" alt="" width="240" height="200" loading="lazy">
       <div>
-        <p class="destaque">抢先体验 RAMS。</p>
-        <p>第一个版本是测试版：功能有限，并且设计为不会弄坏测试者的电脑。</p>
-        <p>之后会推出可以完全修改的开源版本。</p>
-        <p class="em-breve">即将开放下载</p>
+        <p class="destaque">抢先在手机上试用 RAMS。</p>
+        <p>手机：申请测试邀请。邀请会通过下方表单分批发出。</p>
+        <p>电脑：即将推出，优先提供给通过 GitHub Sponsors 赞助的用户。之后会推出可完全修改的开源版本。</p>
+        <p class="em-breve">电脑版即将推出</p>
       </div>
     </div>
+    <form class="cartao beta" id="beta" novalidate aria-labelledby="t-beta" data-url="https://rams-oficial.pages.dev/v1/pedido-beta" data-idioma="zh" data-beta-e-nome="请填写你的名字。" data-beta-e-email="请填写有效的邮箱。" data-beta-e-motivo="最多使用 500 个字符。" data-beta-e-aceite="请勾选同意框后继续。" data-beta-e-dados="请检查名字和邮箱后重试。" data-beta-e-limite="今天来自这个网络的申请太多了，请明天再试。" data-beta-e-falha="暂时无法发送，请几分钟后再试。" data-beta-e-resumo="请修改标出的字段。" data-beta-enviando="正在发送…">
+      <h3 id="t-beta">我想成为内测用户</h3>
+      <p>加入手机测试名单。邀请会分批发出。你的反馈塑造 RAMS：你分享的内容决定先改进什么。</p>
+      <p class="vagas">每批人数很少，所以名额有限。</p>
+      <div class="campo">
+        <label for="beta-nome">你的名字</label>
+        <input id="beta-nome" name="nome" type="text" maxlength="60" autocomplete="name" required aria-describedby="beta-nome-erro">
+        <p class="erro" id="beta-nome-erro" hidden></p>
+      </div>
+      <div class="campo">
+        <label for="beta-email">你的邮箱</label>
+        <input id="beta-email" name="email" type="email" maxlength="254" autocomplete="email" inputmode="email" required aria-describedby="beta-email-erro">
+        <p class="erro" id="beta-email-erro" hidden></p>
+      </div>
+      <div class="campo">
+        <label for="beta-aparelho">你的设备 <span class="opcional">（可选）</span></label>
+        <input id="beta-aparelho" name="aparelho" type="text" maxlength="80" aria-describedby="beta-aparelho-dica">
+        <p class="dica" id="beta-aparelho-dica">例如：Android 14，6 GB</p>
+      </div>
+      <div class="campo">
+        <label for="beta-motivo">你希望 RAMS 为你做什么？ <span class="opcional">（可选）</span></label>
+        <textarea id="beta-motivo" name="motivo" rows="3" maxlength="500" aria-describedby="beta-motivo-dica beta-motivo-erro"></textarea>
+        <p class="dica" id="beta-motivo-dica">最多 500 个字符。</p>
+        <p class="erro" id="beta-motivo-erro" hidden></p>
+      </div>
+      <div class="armadilha" aria-hidden="true">
+        <label for="beta-site">请保持此栏为空</label>
+        <input id="beta-site" name="site" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="campo aceite">
+        <input id="beta-aceite" name="aceite" type="checkbox" required aria-describedby="beta-leia beta-aceite-erro">
+        <label for="beta-aceite">我同意 Ram’s Studio 保存这些信息，仅用于邀请我参加内测和改进 RAMS。我可以随时要求删除。</label>
+        <p class="leia" id="beta-leia">请阅读<a href="../privacidade/index.html" hreflang="pt-BR">隐私政策 <span class="so-pt">（葡萄牙语，以此版本为准）</span></a>和<a href="../termos/index.html" hreflang="pt-BR">测试版条款 <span class="so-pt">（葡萄牙语，以此版本为准）</span></a>。</p>
+        <p class="erro" id="beta-aceite-erro" hidden></p>
+      </div>
+      <button class="botao forte" type="submit">我要参加</button>
+      <p class="estado" role="status" aria-live="polite"></p>
+      <div class="sucesso" hidden>
+        <h3 tabindex="-1">好了，你已在名单中！</h3>
+        <p>感谢你帮助打造 RAMS。下一批开放时，你会收到邮件邀请。</p>
+      </div>
+    </form>
+  </section>
+
+  <section class="bloco" id="apoie" aria-labelledby="t-apoie">
+    <h2 id="t-apoie">支持 RAMS</h2>
+    <div class="cartao apoio">
+        <p class="destaque">一个独立项目，将免费并开源。</p>
+        <p class="apoio-br"><img src="../img/bandeiras/br.svg" alt="" width="24" height="16">支持 RAMS，就是支持一位独立的巴西开发者。</p>
+        <p>如果 RAMS 对你有帮助，任何金额的支持都会变成实实在在的工作：</p>
+        <ul class="paga" aria-label="你的支持用于">
+          <li>在更多电脑和手机上测试</li>
+          <li>为读屏软件用户提供更好的无障碍体验</li>
+          <li>更快推出新版本</li>
+        </ul>
+        <ul class="caminhos" aria-label="支持方式">
+        <li class="caminho">
+          <h3>请我喝杯咖啡</h3>
+          <p>一次请一杯咖啡，或按月支持，金额随意。可通过 Ko-fi 用银行卡支付。</p>
+          <p class="botoes"><a class="botao forte" href="https://ko-fi.com/ramsoficial/tiers" target="_blank" rel="noopener">请一杯，一次<span class="so-leitor"> （打开 Ko-fi）</span></a><a class="botao" href="https://ko-fi.com/ramsoficial/tiers" target="_blank" rel="noopener">每月支持<span class="so-leitor"> （打开 Ko-fi）</span></a></p>
+        </li>
+        <li class="caminho dev">
+          <h3>GitHub Sponsors</h3>
+          <p class="selo-dev">抢先访问源代码</p>
+          <p>写给开发者：赞助即可在公开发布前访问 RAMS 的私有仓库，并抢先获得电脑版。阅读代码、运行、提交 issue，并影响架构设计。GitHub 会自动授予访问权限。</p>
+          <p class="em-breve">支持即将开放</p>
+        </li>
+        </ul>
+        <p class="livre">无论是否支持，RAMS 都可以免费使用。</p>
+      </div>
   </section>
 
 </main>
 
 <footer class="rodape">
+  <nav class="rodape-links" aria-label="文件"><a href="../privacidade/index.html" hreflang="pt-BR">隐私政策 <span class="so-pt">（葡萄牙语，以此版本为准）</span></a><a href="../termos/index.html" hreflang="pt-BR">测试版条款 <span class="so-pt">（葡萄牙语，以此版本为准）</span></a></nav>
   <p>RAMS，来自 Ram’s Studio。测试版，开发中。</p>
 </footer>
 </body>
