@@ -176,9 +176,9 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem); }
 @media (max-width: 40rem) { .caverna-p .hades { width: 6rem; } }
 .hades-calmo { --ritmo: 1.2s; } .hades-feito { --ritmo: 0.9s; } /* 10 quadros: ~120 ms cada no calmo */
 /* hades-ancoras:inicio (gerado por _fonte/hades_quadros.py) */
-.chama { position: absolute; width: 21.333%; aspect-ratio: 64 / 76; overflow: hidden; }
-.chama-e { left: 19.353%; top: 15.279%; }
-.chama-d { left: 59.313%; top: 15.279%; }
+.chama { position: absolute; width: 32.000%; aspect-ratio: 96 / 114; overflow: hidden; }
+.chama-e { left: 14.020%; top: 6.570%; }
+.chama-d { left: 53.980%; top: 6.570%; }
 .chama img { position: absolute; top: 0; left: 0; width: 1000%; max-width: none; height: 100%; }
 /* hades-ancoras:fim */
 @media (prefers-reduced-motion: reduce) { .chama { display: none; } .pausa { display: none !important; } }

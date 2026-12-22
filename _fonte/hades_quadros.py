@@ -22,7 +22,8 @@ SITE = AQUI.parent
 FONTE = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(r"D:\Rams\Saidas\Carneiro_Hades\pacote_v7\fonte")
 ANIM = SITE / "img" / "hades" / "anim"
 VIEW = (-30, -40, 300, 310)       # o mesmo viewBox dos SVG do pacote
-CAIXA = (-32, -54, 64, 76)        # caixa de um quadro da chama, com a base em (0, 0)
+ESCALA = 1.5                      # chama média no uso comum (decisão do Luiz, 22/12); a pequena (1.0) fica para dormir e descanso
+CAIXA = (-48, -81, 96, 114)       # caixa de um quadro da chama já na ESCALA, com a base em (0, 0)
 QUADROS = 10                      # 10 desenhos; o CSS passa um a cada ~120 ms
 PASSO = 0.12                      # segundos de "tempo do fogo" entre dois desenhos
 HUMORES = {"calmo": "calmo", "feito": "feito"}
@@ -74,9 +75,11 @@ def main():
     for humor, estado in HUMORES.items():
         corpo = g.tabua() + g.busto() + h.cabeca(estado, "obsidiana", RETA)
         escrever(f"{humor}_corpo.svg", doc(VIEW, corpo))
-        escrever(f"{humor}_parado.svg", doc(VIEW, corpo + h.chamas_nas_pontas(estado, RETA, 0.0, "p")))
+        paradas = "".join(f'<g transform="translate({x:.2f},{y:.2f}) scale({ESCALA * sx},{ESCALA})">{h.chama_do_estado(estado, 0.0, sem, f"p{l}")}</g>'
+                          for l, (x, y), sem, sx in (("e", (xe, ye), 0.0, 1), ("d", (xd, yd), 0.43, -1)))
+        escrever(f"{humor}_parado.svg", doc(VIEW, corpo + paradas))
         cx, cy, cw, ch = CAIXA
-        for lado, semente, espelho in (("e", 0.0, ""), ("d", 0.43, " scale(-1,1)")):
+        for lado, semente, espelho in (("e", 0.0, f" scale({ESCALA})"), ("d", 0.43, f" scale({-ESCALA},{ESCALA})")):
             quadros = []
             for k in range(QUADROS):
                 fogo = h.chama_do_estado(estado, k * PASSO, semente, f"q{lado}{k}")

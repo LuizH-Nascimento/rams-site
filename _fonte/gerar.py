@@ -68,7 +68,7 @@ def hades(r, humor, preguica=False):
     def u(rel):
         return f'{r}{rel}?v={versao(rel)}'
     chamas = "".join(
-        f'<div class="chama chama-{l}"><img src="{u(f"img/hades/anim/{humor}_chama_{l}.svg")}" alt="" width="640" height="76"{lz}></div>'
+        f'<div class="chama chama-{l}"><img src="{u(f"img/hades/anim/{humor}_chama_{l}.svg")}" alt="" width="960" height="114"{lz}></div>'
         for l in "ed")
     return (f'<div class="hades hades-{humor}"><picture>'
             f'<source media="(prefers-reduced-motion: no-preference)" srcset="{u(f"img/hades/anim/{humor}_corpo.svg")}">'
