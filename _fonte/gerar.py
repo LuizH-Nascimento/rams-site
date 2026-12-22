@@ -293,14 +293,23 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(t["titulo"])}</title>
 <meta name="description" content="{e(t["descricao"])}">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'{"; connect-src " + origem(BETA_URL) if BETA_URL else ""}">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; manifest-src 'self'{"; connect-src " + origem(BETA_URL) if BETA_URL else ""}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1E0E38">
 <meta property="og:title" content="{e(t["titulo"])}">
 <meta property="og:description" content="{e(t["og"])}">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://luizh-nascimento.github.io/rams-site/img/hades/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hades · RAMS">
+<meta name="twitter:card" content="summary_large_image">
 {alternativos}
-{AUTO.format(v=versao("js/auto-idioma.js")) if cod == "pt-BR" else ""}<link rel="icon" href="{r}img/ram-ativo-pequeno.svg?v={versao("img/ram-ativo-pequeno.svg")}" type="image/svg+xml">
+{AUTO.format(v=versao("js/auto-idioma.js")) if cod == "pt-BR" else ""}<link rel="icon" href="{r}img/hades/favicon.svg?v={versao("img/hades/favicon.svg")}" type="image/svg+xml">
+<link rel="icon" href="{r}img/hades/favicon-32.png?v={versao("img/hades/favicon-32.png")}" sizes="32x32" type="image/png">
+<link rel="icon" href="{r}img/hades/favicon-16.png?v={versao("img/hades/favicon-16.png")}" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="{r}img/hades/apple-touch-icon-180.png?v={versao("img/hades/apple-touch-icon-180.png")}">
+<link rel="manifest" href="{r}site.webmanifest?v={versao("site.webmanifest")}">
 <link rel="stylesheet" href="{r}css/site.css?v={versao("css/site.css")}">
 <script src="{r}js/idioma.js?v={versao("js/idioma.js")}" defer></script>
 <script src="{r}js/beta.js?v={versao("js/beta.js")}" defer></script>{PIXJS.format(v=versao("js/pix.js")) if cod == "pt-BR" and pix_ligado() else ""}
@@ -310,7 +319,7 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
 
 <header class="topo">
   <a class="marca" href="#inicio" aria-label="{e(t["marca"])}">
-    <img src="{r}img/ram-ativo-pequeno.svg?v={versao("img/ram-ativo-pequeno.svg")}" alt="" width="36" height="30">
+    <img src="{r}img/hades/favicon.svg?v={versao("img/hades/favicon.svg")}" alt="" width="40" height="28">
     <span>RAMS</span>
   </a>
   <nav aria-label="{e(t["nav"])}">
@@ -328,7 +337,7 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
 <main id="conteudo" tabindex="-1">
 
   <section class="hero" id="inicio" aria-labelledby="titulo">
-    <img class="ram" src="{r}img/ram-ativo.svg?v={versao("img/ram-ativo.svg")}" alt="" width="240" height="200">
+    <div class="caverna"><img class="ram" src="{r}img/hades/hades_calmo.svg?v={versao("img/hades/hades_calmo.svg")}" alt="" width="240" height="248"></div>
     {f'<p class="selo"><a href="#beta">{e(t["selo"])}</a></p>' if BETA_URL else f'<p class="selo">{e(t["selo"])}</p>'}
     <p class="selo-br"><img src="{r}img/bandeiras/br.svg" alt="" width="24" height="16">{e(t["selo_br"])}</p>
     <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">{e(t["lema"])}</span></h1>
@@ -375,7 +384,7 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
   <section class="bloco" id="download" aria-labelledby="t-download">
     <h2 id="t-download">{e(t["down_t"])}</h2>
     <div class="cartao baixar">
-      <img class="ram-p" src="{r}img/ram-ativo.svg?v={versao("img/ram-ativo.svg")}" alt="" width="240" height="200" loading="lazy">
+      <div class="caverna caverna-p"><img class="ram-p" src="{r}img/hades/hades_feito.svg?v={versao("img/hades/hades_feito.svg")}" alt="" width="240" height="248" loading="lazy"></div>
       <div>
         <p class="destaque">{e(t["down_dest"])}</p>
         <p>{e(t["down_p1"])}</p>

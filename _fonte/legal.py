@@ -140,7 +140,10 @@ def _pagina(e, versao, titulo, descricao, intro, secoes):
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1E0E38">
-<link rel="icon" href="../img/ram-ativo-pequeno.svg?v={versao("img/ram-ativo-pequeno.svg")}" type="image/svg+xml">
+<link rel="icon" href="../img/hades/favicon.svg?v={versao("img/hades/favicon.svg")}" type="image/svg+xml">
+<link rel="icon" href="../img/hades/favicon-32.png?v={versao("img/hades/favicon-32.png")}" sizes="32x32" type="image/png">
+<link rel="icon" href="../img/hades/favicon-16.png?v={versao("img/hades/favicon-16.png")}" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../img/hades/apple-touch-icon-180.png?v={versao("img/hades/apple-touch-icon-180.png")}">
 <link rel="stylesheet" href="../css/site.css?v={versao("css/site.css")}">
 </head>
 <body class="guia">
@@ -148,7 +151,7 @@ def _pagina(e, versao, titulo, descricao, intro, secoes):
 
 <header class="topo">
   <a class="marca" href="../index.html" aria-label="RAMS, página inicial">
-    <img src="../img/ram-ativo-pequeno.svg?v={versao("img/ram-ativo-pequeno.svg")}" alt="" width="36" height="30">
+    <img src="../img/hades/favicon.svg?v={versao("img/hades/favicon.svg")}" alt="" width="40" height="28">
     <span>RAMS</span>
   </a>
 </header>
