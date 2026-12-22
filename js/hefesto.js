@@ -64,7 +64,7 @@
   // A tira do toque (18 desenhos) só é baixada depois que a página carregou; até lá o toque só dá o tranco.
   var tira = bolha.querySelector(".hef-quadros img");
   function baixaTira() {
-    if (!tira || tira.src || reduz.matches) return;
+    if (!tira || tira.src) return;
     tira.addEventListener("load", function () { bolha.classList.add("pronto"); }, { once: true });
     tira.src = tira.getAttribute("data-src");
   }

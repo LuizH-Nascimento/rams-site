@@ -6,7 +6,6 @@ python -I -B _fonte/hades_quadros.py [pasta fonte do pacote_v7]
 
 Saída em img/hades/anim/:
 - <humor>_corpo.svg: tábua, busto e cabeça reta (sem a inclinação de 6 graus do pacote), sem chamas e sem fundo.
-- <humor>_parado.svg: o mesmo com as chamas do quadro 0 (para quem pede menos movimento).
 - <humor>_chama_<e|d>.svg: tira com QUADROS desenhos da chama lado a lado, um por instante t. O CSS troca de
   quadro em degraus (steps), como stop motion, só com transform: o navegador não redesenha nada.
 E atualiza em css/site.css o bloco entre "hades-ancoras:inicio" e "hades-ancoras:fim" (onde cada chama fica).
@@ -75,9 +74,6 @@ def main():
     for humor, estado in HUMORES.items():
         corpo = g.tabua() + g.busto() + h.cabeca(estado, "obsidiana", RETA)
         escrever(f"{humor}_corpo.svg", doc(VIEW, corpo))
-        paradas = "".join(f'<g transform="translate({x:.2f},{y:.2f}) scale({ESCALA * sx},{ESCALA})">{h.chama_do_estado(estado, 0.0, sem, f"p{l}")}</g>'
-                          for l, (x, y), sem, sx in (("e", (xe, ye), 0.0, 1), ("d", (xd, yd), 0.43, -1)))
-        escrever(f"{humor}_parado.svg", doc(VIEW, corpo + paradas))
         cx, cy, cw, ch = CAIXA
         for lado, semente, espelho in (("e", 0.0, f" scale({ESCALA})"), ("d", 0.43, f" scale({-ESCALA},{ESCALA})")):
             quadros = []

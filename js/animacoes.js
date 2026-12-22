@@ -15,7 +15,7 @@
   }
 
   // Fora da tela o Hades para (CPU de graça); volta a animar quando aparece.
-  if ("IntersectionObserver" in window && !reduz.matches) {
+  if ("IntersectionObserver" in window) {
     var vista = new IntersectionObserver(function (itens) {
       itens.forEach(function (it) { it.target.classList.toggle("fora", !it.isIntersecting); });
     });
@@ -25,7 +25,8 @@
   var salvo = false;
   try { salvo = localStorage.getItem(CHAVE) === "pausada"; } catch (e) { /* armazenamento bloqueado */ }
 
-  if (botao && !reduz.matches) {
+  // o fogo anima também com menos movimento, então o botão aparece sempre
+  if (botao) {
     botao.hidden = false;
     botao.addEventListener("click", function () {
       var pausado = botao.getAttribute("aria-pressed") !== "true";

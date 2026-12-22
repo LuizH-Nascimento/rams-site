@@ -62,8 +62,8 @@ def e(s):
 
 def hades(r, humor, preguica=False):
     """Hades v7 reto e sem fundo: corpo parado + cada chama numa tira de 10 quadros que o CSS troca em degraus
-    (stop motion; ver hades_quadros.py). Com 'reduzir movimento', o <picture> mostra o desenho parado com as chamas
-    e o CSS esconde as tiras."""
+    (stop motion; ver hades_quadros.py). O fogo anima também com 'reduzir movimento' (decisão do Luiz, 22/12);
+    o botão de pausa para tudo."""
     lz = ' loading="lazy"' if preguica else ""
     def u(rel):
         return f'{r}{rel}?v={versao(rel)}'
@@ -71,8 +71,7 @@ def hades(r, humor, preguica=False):
         f'<div class="chama chama-{l}"><img src="{u(f"img/hades/anim/{humor}_chama_{l}.svg")}" alt="" width="960" height="114"{lz}></div>'
         for l in "ed")
     return (f'<div class="hades hades-{humor}"><picture>'
-            f'<source media="(prefers-reduced-motion: no-preference)" srcset="{u(f"img/hades/anim/{humor}_corpo.svg")}">'
-            f'<img class="ram" src="{u(f"img/hades/anim/{humor}_parado.svg")}" alt="" width="300" height="310"{lz}></picture>{chamas}</div>')
+            f'<img class="ram" src="{u(f"img/hades/anim/{humor}_corpo.svg")}" alt="" width="300" height="310"{lz}></picture>{chamas}</div>')
 
 
 def botao_download(t):
@@ -105,13 +104,13 @@ def hefesto(t, r):
     return f"""<div class="hefesto" hidden>
   <div class="hef-painel" id="hef-painel" role="dialog" aria-labelledby="hef-ola" hidden>
     <button class="hef-fechar" type="button"><span class="so-leitor">{e(t["hef_fechar"])}</span></button>
-    <p class="hef-ola" id="hef-ola"><img src="{bolha}" alt="" width="40" height="40">{e(t["hef_ola"])}</p>
+    <p class="hef-ola" id="hef-ola"><img src="{bolha}" alt="" width="64" height="64">{e(t["hef_ola"])}</p>
     <ul class="hef-lista">
       {lista}
     </ul>
   </div>
   <button class="hef-bolha" type="button" aria-expanded="false" aria-controls="hef-painel">
-    <img class="hef-base" src="{bolha}" alt="" width="64" height="64">{quadros}<span class="so-leitor">{e(t["hef_abrir"])}</span>
+    <img class="hef-base" src="{bolha}" alt="" width="112" height="112">{quadros}<span class="so-leitor">{e(t["hef_abrir"])}</span>
   </button>
 </div>"""
 
