@@ -61,6 +61,18 @@
     if (aberto() && !caixa.contains(ev.target)) fecha(false);
   });
 
+  // A tira do toque (18 desenhos) só é baixada depois que a página carregou; até lá o toque só dá o tranco.
+  var tira = bolha.querySelector(".hef-quadros img");
+  function baixaTira() {
+    if (!tira || tira.src || reduz.matches) return;
+    tira.addEventListener("load", function () { bolha.classList.add("pronto"); }, { once: true });
+    tira.src = tira.getAttribute("data-src");
+  }
+  if (document.readyState === "complete") setTimeout(baixaTira, 1500);
+  else window.addEventListener("load", function () { setTimeout(baixaTira, 1500); }, { once: true });
+  bolha.addEventListener("pointerenter", baixaTira);
+  bolha.addEventListener("focus", baixaTira);
+
   // Aparece depois que a página assenta e acena uma vez, sem repetir.
   caixa.hidden = false;
   if (!reduz.matches) {

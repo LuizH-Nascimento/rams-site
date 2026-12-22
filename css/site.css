@@ -367,8 +367,9 @@ html.pausado .hades, html.pausado .hades img, html.pausado .chama { animation: n
   filter: drop-shadow(0 6px 14px rgb(0 0 0 / 0.55)); transform-origin: 50% 85%; }
 .hef-bolha { position: relative; }
 .hef-bolha img { display: block; width: 100%; height: 100%; }
-/* quadros do toque: viewBox 280 contra 220 da bolha, então ficam maiores e centrados para o disco coincidir */
-.hef-bolha .hef-q { position: absolute; inset: -13.636%; width: 127.273%; height: 127.273%; max-width: none; opacity: 0; pointer-events: none; }
+/* quadros do toque: cada quadro tem viewBox 280 contra 220 da bolha, então a janela é maior e centrada para o disco coincidir */
+.hef-quadros { position: absolute; inset: -13.636%; overflow: hidden; opacity: 0; pointer-events: none; }
+.hef-quadros img { position: absolute; top: 0; left: 0; width: 1800%; max-width: none; height: 100%; }
 .hef-bolha:focus-visible, .hef-painel :focus-visible { outline: 3px solid var(--hef-bronze); outline-offset: 3px; }
 .hefesto.aberto .hef-bolha { filter: drop-shadow(0 0 12px color-mix(in srgb, var(--hef-brasa) 70%, transparent)) drop-shadow(0 6px 14px rgb(0 0 0 / 0.55)); }
 
@@ -404,13 +405,11 @@ html.pausado .hades, html.pausado .hades img, html.pausado .chama { animation: n
   .hef-bolha { transition: transform var(--dur-curta) var(--curva-entrar), filter var(--dur-media) ease; }
   .hef-bolha:hover { transform: translateY(-3px) scale(1.04); }
   .hef-bolha:active { transform: scale(0.94); }
-  /* toque em stop motion (1,5 s): martelo erguido, martelada com clarão, faíscas e o sorriso de boas-vindas */
+  /* toque em stop motion (1,5 s, 18 desenhos): ergue o martelo, bate com clarão e faíscas, sorri e volta */
   .hef-bolha.bate { animation: hef-golpe 1500ms linear; }
-  .hef-bolha.bate .hef-base { animation: hef-base 1500ms step-end; }
-  .hef-bolha.bate .hef-q1 { animation: hef-q1 1500ms step-end; }
-  .hef-bolha.bate .hef-q2 { animation: hef-q2 1500ms step-end; }
-  .hef-bolha.bate .hef-q3 { animation: hef-q3 1500ms step-end; }
-  .hef-bolha.bate .hef-q4 { animation: hef-q4 1500ms step-end; }
+  .hef-bolha.bate.pronto .hef-base { animation: hef-some 1500ms step-end; }
+  .hef-bolha.bate.pronto .hef-quadros { animation: hef-mostra 1500ms step-end; }
+  .hef-bolha.bate.pronto .hef-quadros img { animation: hef-tira 1500ms steps(18); }
   .hef-bolha.acena { animation: hef-acena 900ms var(--curva-padrao); }
   .hefesto.aberto .hef-painel { animation: hef-abre 320ms var(--curva-entrar); }
   .hefesto.aberto .hef-lista li { animation: entra 360ms var(--curva-entrar) backwards; }
@@ -420,13 +419,11 @@ html.pausado .hades, html.pausado .hades img, html.pausado .chama { animation: n
   .hefesto.aberto .hef-lista li:nth-child(5) { animation-delay: 160ms; }
 }
 @keyframes hef-chega { from { opacity: 0; transform: translateY(24px) scale(0.6); } }
-@keyframes hef-golpe { 0%, 12% { transform: none; } 15% { transform: translateY(2px) scale(1.06, 0.92); }
-  22% { transform: translateY(-1px) scale(0.99, 1.02); } 28%, 100% { transform: none; } }
-@keyframes hef-base { 0% { opacity: 0; } 92% { opacity: 1; } }
-@keyframes hef-q1 { 0% { opacity: 1; } 14% { opacity: 0; } }
-@keyframes hef-q2 { 0% { opacity: 0; } 14% { opacity: 1; } 24% { opacity: 0; } }
-@keyframes hef-q3 { 0% { opacity: 0; } 24% { opacity: 1; } 40% { opacity: 0; } }
-@keyframes hef-q4 { 0% { opacity: 0; } 40% { opacity: 1; } 92% { opacity: 0; } }
+@keyframes hef-golpe { 0%, 21% { transform: none; } 23% { transform: translateY(2px) scale(1.06, 0.92); }
+  30% { transform: translateY(-1px) scale(0.99, 1.02); } 36%, 100% { transform: none; } }
+@keyframes hef-some { from, to { opacity: 0; } }
+@keyframes hef-mostra { from, to { opacity: 1; } }
+@keyframes hef-tira { to { transform: translateX(-100%); } }
 @keyframes hef-acena { 0%, 100% { transform: none; } 20% { transform: translateY(-8px) rotate(-6deg); } 40% { transform: translateY(0) rotate(4deg); } 60% { transform: translateY(-4px) rotate(-3deg); } 80% { transform: none; } }
 @keyframes hef-abre { from { opacity: 0; transform: translateY(10px) scale(0.92); } }
 /* o rodapé ganha folga para o balão não cobrir o texto final */

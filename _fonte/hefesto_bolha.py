@@ -5,9 +5,9 @@ então o site não depende dessa pasta para ser montado. Rodar de novo só se o 
 python -I -B _fonte/hefesto_bolha.py [pasta do Hefesto v1]
 
 - bolha.svg: parado, calmo (viewBox -110..110, o disco com o aro).
-- toque_1..4.svg: stop motion do toque, em viewBox maior (-140..140) para caber as faíscas; o CSS sobrepõe
-  com a mesma escala do disco. 1 martelo erguido (foco), 2 a martelada com clarão, 3 as faíscas voando,
-  4 o sorriso de boas-vindas.
+- toque.svg: tira com QUADROS desenhos do toque (stop motion de 1,5 s), em viewBox maior (-140..140 cada) para
+  caber as faíscas; o CSS troca em degraus. Ergue o martelo (foco), bate com clarão e faíscas, quica, sorri de
+  boas-vindas, pisca e volta ao calmo (o último quadro é igual à bolha parada).
 """
 import importlib.util
 import pathlib
@@ -29,8 +29,8 @@ DEFS = hf.defs()
 IMPACTO = (59, 63)  # onde a face do martelo bate na bigorna (gerador)
 
 
-def salvar(nome, corpo, meia):
-    corpo = SOMBRA.sub("", corpo, count=1)
+def salvar(nome, corpo, meia, largura=None):
+    corpo = SOMBRA.sub("", corpo)
     usados = set(re.findall(r'url\(#([^)]+)\)', corpo))
     mudou = True
     while mudou:
@@ -43,7 +43,8 @@ def salvar(nome, corpo, meia):
                         mudou = True
     pedacos = [m.group(0) for m in PADRAO.finditer(DEFS) if m.group(2) in usados]
     lado = 2 * meia
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-meia} {-meia} {lado} {lado}" width="{lado}" height="{lado}">'
+    larg = largura or lado
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-meia} {-meia} {larg} {lado}" width="{larg}" height="{lado}">'
            f'<defs>{"".join(pedacos)}</defs>{corpo}</svg>\n')
     (PASTA / nome).write_text(svg, encoding="utf-8", newline="\n")
     faltam = [i for i in set(re.findall(r'url\(#([^)]+)\)', svg)) if f'id="{i}"' not in svg]
@@ -56,15 +57,54 @@ def faiscas(u):
     return hf.faiscas_golpe(hf.GOLPES[0] + u, *IMPACTO)
 
 
+QUADROS = 18
+DURACAO = 1.5
+IMPACTO_T = 0.33
+
+
+def suave(x):
+    x = max(0.0, min(1.0, x))
+    return x * x * (3 - 2 * x)
+
+
+def quadro(t, uid):
+    """Um instante do toque: martelo, expressão, faíscas e o tranco do golpe."""
+    R, S = hf.T_RESTO, hf.T_SOBE
+    if t < 0.25:
+        theta = R + (S - R) * suave(t / 0.25)
+    elif t < IMPACTO_T:
+        f = (t - 0.25) / (IMPACTO_T - 0.25)
+        theta = S + (R - S) * f * f          # o golpe acelera
+    elif t < 0.5:
+        theta = R + 16 * suave(1 - abs((t - 0.42) / 0.08))  # quica
+    else:
+        theta = R
+    if t < 0.06 or t >= 1.36:
+        exp = "calmo"
+    elif t < 0.45:
+        exp = "foco"
+    elif 1.1 <= t < 1.2:
+        exp = "fechado"                       # piscada antes de voltar
+    else:
+        exp = "feliz"
+    u = t - IMPACTO_T
+    dy = 2.5 * (1 - u / 0.18) if 0 <= u < 0.18 else 0.0
+    quente = 1.0 if 0 <= u < 0.25 else 0.8
+    fora = faiscas(u) if 0 <= u < 0.62 else ""
+    return hf.bolha_a(exp, t=0.4 + t, uid=uid, theta=theta, quente=quente, dy=dy, fora=fora)
+
+
 def main():
     PASTA.mkdir(parents=True, exist_ok=True)
     for velho in PASTA.glob("*.svg"):
         velho.unlink()
     salvar("bolha.svg", hf.bolha_a("calmo", t=0.4, uid="hs"), 110)
-    salvar("toque_1.svg", hf.bolha_a("foco", t=0.5, uid="t1", theta=hf.T_SOBE, quente=0.8), 140)
-    salvar("toque_2.svg", hf.bolha_a("foco", t=0.6, uid="t2", theta=hf.T_RESTO, quente=1.0, dy=2.5, fora=faiscas(0.02)), 140)
-    salvar("toque_3.svg", hf.bolha_a("feliz", t=0.7, uid="t3", theta=hf.T_RESTO + 16, quente=0.95, fora=faiscas(0.16)), 140)
-    salvar("toque_4.svg", hf.bolha_a("feliz", t=0.8, uid="t4", theta=hf.T_RESTO, quente=0.8), 140)
+    # cada quadro recortado na sua caixa, para faísca de um não vazar no vizinho da tira
+    tira = ['<clipPath id="caixa-q"><rect x="-140" y="-140" width="280" height="280"/></clipPath>']
+    for k in range(QUADROS):
+        t = k * DURACAO / QUADROS if k < QUADROS - 1 else DURACAO
+        tira.append(f'<g transform="translate({k * 280},0)"><g clip-path="url(#caixa-q)">{quadro(t, f"t{k}")}</g></g>')
+    salvar("toque.svg", "".join(tira), 140, largura=280 * QUADROS)
 
 
 if __name__ == "__main__":

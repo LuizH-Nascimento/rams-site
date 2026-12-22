@@ -98,9 +98,10 @@ def hefesto(t, r):
     itens.append(item("#perguntas", t["hef_perg"], "perg"))
     bolha = f'{r}img/hefesto/bolha.svg?v={versao("img/hefesto/bolha.svg")}'
     lista = "\n      ".join(itens)
-    # quadros do toque (stop motion: martelo erguido, martelada, faíscas, sorriso), por cima da bolha parada
-    quadros = "".join(f'<img class="hef-q hef-q{k}" src="{r}img/hefesto/toque_{k}.svg?v={versao(f"img/hefesto/toque_{k}.svg")}" alt="" width="64" height="64">'
-                      for k in range(1, 5))
+    # quadros do toque (stop motion: tira de 18 desenhos), por cima da bolha parada; o js/hefesto.js só baixa a tira
+    # depois que a página carrega, para não pesar a primeira visita
+    quadros = (f'<span class="hef-quadros"><img data-src="{r}img/hefesto/toque.svg?v={versao("img/hefesto/toque.svg")}" '
+               f'alt="" width="5040" height="280"></span>')
     return f"""<div class="hefesto" hidden>
   <div class="hef-painel" id="hef-painel" role="dialog" aria-labelledby="hef-ola" hidden>
     <button class="hef-fechar" type="button"><span class="so-leitor">{e(t["hef_fechar"])}</span></button>
