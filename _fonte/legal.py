@@ -22,10 +22,10 @@ PRIVACIDADE = [
     ]),
     ("quem", "Quem cuida dos seus dados", [
         "<p>O RAMS é um projeto independente da Ram’s Studio, feito por um desenvolvedor brasileiro, que é o responsável (controlador) pelos dados descritos aqui, nos termos da Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>",
-        "<p>Contato para assuntos de privacidade: <strong>Em breve teremos um e-mail de contato para pedidos sobre seus dados.</strong> Ele vai aparecer aqui assim que estiver pronto.</p>",
+        "<p>Contato para assuntos de privacidade: <strong><a href='mailto:lh24nascimento@gmail.com'>lh24nascimento@gmail.com</a></strong>.</p>",
     ]),
     ("site", "No site", [
-        "<p>O site não usa rastreador, ferramenta de estatística, anúncio nem cookies. Ele guarda no seu próprio navegador apenas o idioma que você escolheu, para abrir sempre nele. Isso não é enviado a ninguém e você apaga limpando os dados do site no navegador.</p>",
+        "<p>O site não usa rastreador, ferramenta de estatística, anúncio nem cookies. Ele guarda no seu próprio navegador apenas o idioma que você escolheu, para abrir sempre nele, e se você pausou a animação. Isso não é enviado a ninguém e você apaga limpando os dados do site no navegador.</p>",
         "<p>Como em qualquer site, o serviço que hospeda as páginas recebe dados técnicos da conexão, como o endereço IP, para conseguir entregá-las.</p>",
     ]),
     ("formulario", "Formulário de testador", [
@@ -82,7 +82,7 @@ PRIVACIDADE = [
           <li>Informação sobre com quem os dados são compartilhados</li>
           <li>Retirada do consentimento, sem prejuízo do que foi feito antes</li>
         </ul>""",
-        "<p><strong>Em breve teremos um e-mail de contato para pedidos sobre seus dados.</strong> Quando ele estiver pronto, o endereço vai aparecer aqui. No caso do formulário, informe o e-mail que você usou. No caso do relatório, informe o seu apelido ou o identificador que aparece no assunto do relatório. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>",
+        "<p>Para pedir qualquer um desses direitos, escreva para <strong><a href='mailto:lh24nascimento@gmail.com'>lh24nascimento@gmail.com</a></strong>. No caso do formulário, informe o e-mail que você usou. No caso do relatório, informe o seu apelido ou o identificador que aparece no assunto do relatório. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>",
     ]),
     ("seguranca", "Segurança", [
         "<p>O site e o recebedor só aceitam conexões seguras (HTTPS). O recebedor confere cada envio, recusa campos desconhecidos e limita a quantidade de envios. Nenhum sistema é perfeito; se acontecer um incidente que possa afetar você, isso será comunicado como a LGPD manda.</p>",
@@ -112,7 +112,7 @@ TERMOS = [
         '<p>O que é coletado e como você exerce os seus direitos está na <a href="../privacidade/index.html">Política de privacidade</a>.</p>',
     ]),
     ("lei", "Lei aplicável", [
-        f"<p>Estes termos seguem a lei brasileira. Em breve teremos um e-mail de contato para dúvidas. Versão de {ATUALIZADA}.</p>",
+        f"<p>Estes termos seguem a lei brasileira. Dúvidas: <a href='mailto:lh24nascimento@gmail.com'>lh24nascimento@gmail.com</a>. Versão de {ATUALIZADA}.</p>",
     ]),
 ]
 

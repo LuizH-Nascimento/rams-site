@@ -47,8 +47,8 @@ PIX_CIDADE = ""      # cidade de quem recebe (até 15 letras, sem acento)
 PIX_VALORES = ("5", "10", "25")  # valores sugeridos em reais, além de "outro valor"
 # Recebedor dos pedidos de beta (Cloudflare Pages do projeto). Vazio = formulário não aparece.
 BETA_URL = "https://rams-oficial.pages.dev/v1/pedido-beta"
-# E-mail de contato do balão do Hefesto. Vazio = o balão mostra "em breve" (o mesmo vale para os textos legais).
-CONTATO_EMAIL = ""
+# E-mail de contato do balão do Hefesto. Vazio = o balão mostra "em breve". Os textos legais (legal.py) citam o mesmo endereço.
+CONTATO_EMAIL = "lh24nascimento@gmail.com"
 
 
 def versao(rel):
