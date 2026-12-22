@@ -135,5 +135,6 @@
   "doc_priv": "개인정보 처리방침",
   "doc_termos": "베타 이용 약관",
   "doc_pt": "(포르투갈어, 효력 있는 버전)",
-  "beta_leia": "{priv}과 {termos}을 읽어 주세요."
+  "beta_leia": "{priv}과 {termos}을 읽어 주세요.",
+  "anim_pausa": "애니메이션 일시 정지"
 }

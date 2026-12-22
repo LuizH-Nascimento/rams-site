@@ -135,5 +135,6 @@
   "doc_priv": "Política de privacidade",
   "doc_termos": "Termos do beta",
   "doc_pt": "",
-  "beta_leia": "Leia a {priv} e os {termos}."
+  "beta_leia": "Leia a {priv} e os {termos}.",
+  "anim_pausa": "Pausar animação"
 }

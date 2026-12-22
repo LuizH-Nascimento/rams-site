@@ -135,5 +135,6 @@
   "doc_priv": "Gizlilik politikası",
   "doc_termos": "Beta koşulları",
   "doc_pt": "(Portekizce, geçerli olan sürüm)",
-  "beta_leia": "{priv} ve {termos} metinlerini oku."
+  "beta_leia": "{priv} ve {termos} metinlerini oku.",
+  "anim_pausa": "Animasyonu duraklat"
 }

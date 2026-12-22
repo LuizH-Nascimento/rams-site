@@ -135,5 +135,6 @@
   "doc_priv": "Kebijakan privasi",
   "doc_termos": "Ketentuan beta",
   "doc_pt": "(dalam bahasa Portugis, versi yang berlaku)",
-  "beta_leia": "Baca {priv} dan {termos}."
+  "beta_leia": "Baca {priv} dan {termos}.",
+  "anim_pausa": "Jeda animasi"
 }

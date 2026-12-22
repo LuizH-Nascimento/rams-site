@@ -58,6 +58,22 @@ def e(s):
     return html.escape(s, quote=True)
 
 
+def hades(r, humor, preguica=False):
+    """Hades v7 animado: corpo parado + cada chama em 6 camadas paradas que o CSS move (ver hades_anim.py).
+    Com 'reduzir movimento', o <picture> mostra o desenho original inteiro e o CSS esconde as chamas."""
+    lz = ' loading="lazy"' if preguica else ""
+    def u(rel):
+        return f'{r}{rel}?v={versao(rel)}'
+    chamas = "".join(
+        f'<div class="chama chama-{l}">' + "".join(
+            f'<img class="p-{k}" src="{u(f"img/hades/anim/{humor}_chama_{l}_{k}.svg")}" alt="" width="64" height="76"{lz}>'
+            for k in ("halo", "l1", "l2", "l3", "l4", "brasas")) + "</div>"
+        for l in "ed")
+    return (f'<div class="hades hades-{humor}"><picture>'
+            f'<source media="(prefers-reduced-motion: no-preference)" srcset="{u(f"img/hades/anim/{humor}_corpo.svg")}">'
+            f'<img class="ram" src="{u(f"img/hades/hades_{humor}.svg")}" alt="" width="240" height="248"{lz}></picture>{chamas}</div>')
+
+
 def botao_download(t):
     if not RELEASES:
         return f'<p class="em-breve">{e(t["down_breve"])}</p>'
@@ -312,7 +328,8 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
 <link rel="manifest" href="{r}site.webmanifest?v={versao("site.webmanifest")}">
 <link rel="stylesheet" href="{r}css/site.css?v={versao("css/site.css")}">
 <script src="{r}js/idioma.js?v={versao("js/idioma.js")}" defer></script>
-<script src="{r}js/beta.js?v={versao("js/beta.js")}" defer></script>{PIXJS.format(v=versao("js/pix.js")) if cod == "pt-BR" and pix_ligado() else ""}
+<script src="{r}js/beta.js?v={versao("js/beta.js")}" defer></script>
+<script src="{r}js/animacoes.js?v={versao("js/animacoes.js")}" defer></script>{PIXJS.format(v=versao("js/pix.js")) if cod == "pt-BR" and pix_ligado() else ""}
 </head>
 <body>
 <a class="pular" href="#conteudo">{e(t["pular"])}</a>
@@ -337,7 +354,10 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
 <main id="conteudo" tabindex="-1">
 
   <section class="hero" id="inicio" aria-labelledby="titulo">
-    <div class="caverna"><img class="ram" src="{r}img/hades/hades_calmo.svg?v={versao("img/hades/hades_calmo.svg")}" alt="" width="240" height="248"></div>
+    <div class="caverna">
+      {hades(r, "calmo")}
+      <button class="pausa" type="button" aria-pressed="false" hidden><span class="so-leitor">{e(t["anim_pausa"])}</span></button>
+    </div>
     {f'<p class="selo"><a href="#beta">{e(t["selo"])}</a></p>' if BETA_URL else f'<p class="selo">{e(t["selo"])}</p>'}
     <p class="selo-br"><img src="{r}img/bandeiras/br.svg" alt="" width="24" height="16">{e(t["selo_br"])}</p>
     <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">{e(t["lema"])}</span></h1>
@@ -384,7 +404,7 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
   <section class="bloco" id="download" aria-labelledby="t-download">
     <h2 id="t-download">{e(t["down_t"])}</h2>
     <div class="cartao baixar">
-      <div class="caverna caverna-p"><img class="ram-p" src="{r}img/hades/hades_feito.svg?v={versao("img/hades/hades_feito.svg")}" alt="" width="240" height="248" loading="lazy"></div>
+      <div class="caverna caverna-p">{hades(r, "feito", preguica=True)}</div>
       <div>
         <p class="destaque">{e(t["down_dest"])}</p>
         <p>{e(t["down_p1"])}</p>
@@ -452,6 +472,9 @@ def main():
     base = json.loads((AQUI / "textos" / "pt-BR.json").read_text(encoding="utf-8"))
     (SITE / "js" / "auto-idioma.js").write_text(script_auto_idioma(), encoding="utf-8", newline="\n")
     print("ok js/auto-idioma.js")
+    import importlib.util  # corpo e chamas do Hades antes dos carimbos ?v=
+    spec = importlib.util.spec_from_file_location("hades_anim", AQUI / "hades_anim.py")
+    anim = importlib.util.module_from_spec(spec); spec.loader.exec_module(anim); anim.main()
     for cod, pasta, nome, sigla, bandeira in IDIOMAS:
         t = json.loads((AQUI / "textos" / f"{cod}.json").read_text(encoding="utf-8"))
         faltam = sorted(set(base) - set(t))

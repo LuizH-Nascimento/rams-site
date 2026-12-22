@@ -135,5 +135,6 @@
   "doc_priv": "गोपनीयता नीति",
   "doc_termos": "बीटा की शर्तें",
   "doc_pt": "(पुर्तगाली में, यही मान्य संस्करण है)",
-  "beta_leia": "{priv} और {termos} पढ़ें।"
+  "beta_leia": "{priv} और {termos} पढ़ें।",
+  "anim_pausa": "एनिमेशन रोकें"
 }

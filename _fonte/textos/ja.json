@@ -135,5 +135,6 @@
   "doc_priv": "プライバシーポリシー",
   "doc_termos": "ベータ版の規約",
   "doc_pt": "（ポルトガル語。こちらが正式版です）",
-  "beta_leia": "{priv}と{termos}をお読みください。"
+  "beta_leia": "{priv}と{termos}をお読みください。",
+  "anim_pausa": "アニメーションを一時停止"
 }

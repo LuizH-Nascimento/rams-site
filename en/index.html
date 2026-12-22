@@ -35,9 +35,10 @@
 <link rel="icon" href="../img/hades/favicon-16.png?v=79403af0" sizes="16x16" type="image/png">
 <link rel="apple-touch-icon" href="../img/hades/apple-touch-icon-180.png?v=842c77ba">
 <link rel="manifest" href="../site.webmanifest?v=0d55e2da">
-<link rel="stylesheet" href="../css/site.css?v=246af9e0">
+<link rel="stylesheet" href="../css/site.css?v=654ec79f">
 <script src="../js/idioma.js?v=ebb538a6" defer></script>
 <script src="../js/beta.js?v=eabf33e6" defer></script>
+<script src="../js/animacoes.js?v=c32d6730" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Skip to content</a>
@@ -80,7 +81,10 @@
 <main id="conteudo" tabindex="-1">
 
   <section class="hero" id="inicio" aria-labelledby="titulo">
-    <div class="caverna"><img class="ram" src="../img/hades/hades_calmo.svg?v=3db4b6bb" alt="" width="240" height="248"></div>
+    <div class="caverna">
+      <div class="hades hades-calmo"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="../img/hades/anim/calmo_corpo.svg?v=b21d5311"><img class="ram" src="../img/hades/hades_calmo.svg?v=3db4b6bb" alt="" width="240" height="248"></picture><div class="chama chama-e"><img class="p-halo" src="../img/hades/anim/calmo_chama_e_halo.svg?v=15bb8e95" alt="" width="64" height="76"><img class="p-l1" src="../img/hades/anim/calmo_chama_e_l1.svg?v=4e195f2a" alt="" width="64" height="76"><img class="p-l2" src="../img/hades/anim/calmo_chama_e_l2.svg?v=c65b3fab" alt="" width="64" height="76"><img class="p-l3" src="../img/hades/anim/calmo_chama_e_l3.svg?v=1e20c509" alt="" width="64" height="76"><img class="p-l4" src="../img/hades/anim/calmo_chama_e_l4.svg?v=300c23ba" alt="" width="64" height="76"><img class="p-brasas" src="../img/hades/anim/calmo_chama_e_brasas.svg?v=c8c2b2b4" alt="" width="64" height="76"></div><div class="chama chama-d"><img class="p-halo" src="../img/hades/anim/calmo_chama_d_halo.svg?v=86262930" alt="" width="64" height="76"><img class="p-l1" src="../img/hades/anim/calmo_chama_d_l1.svg?v=3a614e69" alt="" width="64" height="76"><img class="p-l2" src="../img/hades/anim/calmo_chama_d_l2.svg?v=13ee560e" alt="" width="64" height="76"><img class="p-l3" src="../img/hades/anim/calmo_chama_d_l3.svg?v=b6aae9f1" alt="" width="64" height="76"><img class="p-l4" src="../img/hades/anim/calmo_chama_d_l4.svg?v=17973e20" alt="" width="64" height="76"><img class="p-brasas" src="../img/hades/anim/calmo_chama_d_brasas.svg?v=ba44c7e1" alt="" width="64" height="76"></div></div>
+      <button class="pausa" type="button" aria-pressed="false" hidden><span class="so-leitor">Pause animation</span></button>
+    </div>
     <p class="selo"><a href="#beta">Closed phone beta: ask for your invite</a></p>
     <p class="selo-br"><img src="../img/bandeiras/br.svg" alt="" width="24" height="16">Made in Brazil, by a Brazilian developer</p>
     <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">An AI that connects your PC to Claude and other AIs.</span></h1>
@@ -175,7 +179,7 @@
   <section class="bloco" id="download" aria-labelledby="t-download">
     <h2 id="t-download">Download</h2>
     <div class="cartao baixar">
-      <div class="caverna caverna-p"><img class="ram-p" src="../img/hades/hades_feito.svg?v=18a22695" alt="" width="240" height="248" loading="lazy"></div>
+      <div class="caverna caverna-p"><div class="hades hades-feito"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="../img/hades/anim/feito_corpo.svg?v=1b2ba41b"><img class="ram" src="../img/hades/hades_feito.svg?v=18a22695" alt="" width="240" height="248" loading="lazy"></picture><div class="chama chama-e"><img class="p-halo" src="../img/hades/anim/feito_chama_e_halo.svg?v=bf785191" alt="" width="64" height="76" loading="lazy"><img class="p-l1" src="../img/hades/anim/feito_chama_e_l1.svg?v=31e1509e" alt="" width="64" height="76" loading="lazy"><img class="p-l2" src="../img/hades/anim/feito_chama_e_l2.svg?v=6bd85537" alt="" width="64" height="76" loading="lazy"><img class="p-l3" src="../img/hades/anim/feito_chama_e_l3.svg?v=18a8b1df" alt="" width="64" height="76" loading="lazy"><img class="p-l4" src="../img/hades/anim/feito_chama_e_l4.svg?v=0d71d667" alt="" width="64" height="76" loading="lazy"><img class="p-brasas" src="../img/hades/anim/feito_chama_e_brasas.svg?v=79596035" alt="" width="64" height="76" loading="lazy"></div><div class="chama chama-d"><img class="p-halo" src="../img/hades/anim/feito_chama_d_halo.svg?v=7192a97d" alt="" width="64" height="76" loading="lazy"><img class="p-l1" src="../img/hades/anim/feito_chama_d_l1.svg?v=dcb33180" alt="" width="64" height="76" loading="lazy"><img class="p-l2" src="../img/hades/anim/feito_chama_d_l2.svg?v=1c794e4d" alt="" width="64" height="76" loading="lazy"><img class="p-l3" src="../img/hades/anim/feito_chama_d_l3.svg?v=eccc21ab" alt="" width="64" height="76" loading="lazy"><img class="p-l4" src="../img/hades/anim/feito_chama_d_l4.svg?v=225e500f" alt="" width="64" height="76" loading="lazy"><img class="p-brasas" src="../img/hades/anim/feito_chama_d_brasas.svg?v=e6005862" alt="" width="64" height="76" loading="lazy"></div></div></div>
       <div>
         <p class="destaque">Try RAMS on your phone before anyone else.</p>
         <p>Phone: ask for your beta invite. Invites go out in waves, through the form below.</p>

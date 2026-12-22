@@ -135,5 +135,6 @@
   "doc_priv": "Datenschutzerklärung",
   "doc_termos": "Beta-Bedingungen",
   "doc_pt": "(auf Portugiesisch, maßgebliche Fassung)",
-  "beta_leia": "Lesen Sie die {priv} und die {termos}."
+  "beta_leia": "Lesen Sie die {priv} und die {termos}.",
+  "anim_pausa": "Animation anhalten"
 }

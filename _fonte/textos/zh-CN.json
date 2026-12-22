@@ -135,5 +135,6 @@
   "doc_priv": "隐私政策",
   "doc_termos": "测试版条款",
   "doc_pt": "（葡萄牙语，以此版本为准）",
-  "beta_leia": "请阅读{priv}和{termos}。"
+  "beta_leia": "请阅读{priv}和{termos}。",
+  "anim_pausa": "暂停动画"
 }

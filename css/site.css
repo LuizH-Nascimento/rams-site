@@ -108,9 +108,6 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem); }
 
 .hero { min-height: min(calc(100vh - 4rem), 52rem); display: flex; flex-direction: column; align-items: center; justify-content: center;
   text-align: center; gap: 1.1rem; padding: 3rem 0 4rem; }
-.hero .ram { width: min(17rem, 50vw); height: auto; filter: drop-shadow(0 0 2.5rem var(--halo));
-  animation: pulso 6s ease-in-out infinite; }
-@keyframes pulso { 50% { filter: drop-shadow(0 0 3.6rem var(--halo)); } }
 .hero h1 { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; font-weight: 300; }
 .hero .nome { font-size: clamp(2.6rem, 7vw, 4.2rem); letter-spacing: 0.35em; margin-inline-end: -0.35em; }
 .hero .lema { font-size: clamp(1.35rem, 2.8vw, 1.9rem); max-width: 40rem; line-height: 1.3; }
@@ -162,13 +159,104 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem); }
   padding: 0.6rem 1.3rem; border: 2px dashed var(--forte-a); border-radius: 0.6rem;
   font-weight: 600; color: var(--fg);
 }
-.ram-p { display: block; width: 9rem; height: auto; filter: drop-shadow(0 0 1.6rem var(--halo)); }
-@media (max-width: 40rem) { .baixar { flex-direction: column; align-items: flex-start; } .ram-p { width: 6rem; } }
-/* bloco do mascote: a caverna do Hades (#0E0A16), só aqui; o resto do site segue o Ametista */
-.caverna { padding: 1.4rem 1.8rem 1rem; border-radius: 1.6rem; flex: none;
+@media (max-width: 40rem) { .baixar { flex-direction: column; align-items: flex-start; } }
+
+/* ---------- Hades v7 ----------
+   O bloco do mascote usa as cores da caverna (#0E0A16); o resto do site segue o Ametista.
+   O corpo fica parado; cada chama são 6 imagens paradas por cima (halo, 4 camadas e brasas; img/hades/anim,
+   gerado por hades_anim.py). O CSS move só transform e opacity, então o navegador recompõe e não redesenha.
+   O brilho da caverna fica parado: o halo das chamas já pulsa. Fora da tela ou pausado, nada anima (animacoes.js).
+   Âncoras no viewBox -30 -40 300 310: 50.96,68.28 e 170.19,55.75; caixa da chama 64 x 76 com a base em 32,54. */
+.caverna { position: relative; isolation: isolate; flex: none; padding: 1.4rem 1.8rem 1rem; border-radius: 1.6rem;
   background: radial-gradient(closest-side at 50% 42%, #2B1F47, #0E0A16);
   box-shadow: inset 0 1px 0 var(--fio), 0 1.2rem 3rem -1.5rem #0E0A16; }
+.caverna::before { content: ""; position: absolute; inset: 8% 14% 28%; z-index: -1; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(closest-side, color-mix(in srgb, #6C5CE8 30%, transparent), transparent); opacity: 0.6; }
 .caverna-p { padding: 1rem 1.2rem 0.7rem; border-radius: 1.2rem; }
+.hades { position: relative; width: min(17rem, 50vw); }
+.hades picture { display: block; }
+.hades .ram { display: block; width: 100%; height: auto; filter: drop-shadow(0 0 2.5rem var(--halo)); }
+.caverna-p .hades { width: 9rem; }
+.caverna-p .hades .ram { filter: drop-shadow(0 0 1.6rem var(--halo)); }
+@media (max-width: 40rem) { .caverna-p .hades { width: 6rem; } }
+.hades-calmo { --ritmo: 3.2s; } .hades-feito { --ritmo: 2.2s; } /* LEIAME v7: calmo respira em 3200 ms */
+.chama { position: absolute; width: 21.333%; aspect-ratio: 64 / 76; transform-origin: 50% 71.05%; }
+.chama img { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: 50% 71.05%; }
+.chama-e { left: 16.32%; top: 17.51%; }
+.chama-d { left: 56.063%; top: 13.468%; }
+@media (prefers-reduced-motion: reduce) { .chama { display: none; } .pausa { display: none !important; } }
+
+.pausa { position: absolute; inset-inline-end: 0.5rem; bottom: 0.5rem; display: grid; place-items: center;
+  width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: 50%; cursor: pointer; color: var(--fg);
+  background: color-mix(in srgb, #0E0A16 72%, transparent); box-shadow: inset 0 0 0 1px var(--fio); }
+.pausa[hidden] { display: none; }
+.pausa::before { content: ""; width: 0.75rem; height: 0.85rem;
+  background: linear-gradient(90deg, currentColor 0 35%, transparent 35% 65%, currentColor 65%); }
+.pausa[aria-pressed="true"]::before { width: 0; height: 0; margin-inline-start: 0.2rem; background: none;
+  border-style: solid; border-width: 0.45rem 0 0.45rem 0.75rem; border-color: transparent transparent transparent currentColor; }
+.pausa:hover { background: color-mix(in srgb, #2B1F47 85%, transparent); }
+
+/* ---------- movimento ----------
+   Tudo só com transform e opacity. Entrar desacelerando, sair acelerando; a mola só onde algo "acende".
+   Quem pede menos movimento não recebe nada disto (consulta no-preference), e o botão de pausa para o resto. */
+:root { --curva-entrar: cubic-bezier(0.16, 1, 0.3, 1); --curva-sair: cubic-bezier(0.7, 0, 0.84, 0);
+  --curva-padrao: cubic-bezier(0.45, 0, 0.55, 1); --curva-mola: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-curta: 140ms; --dur-media: 240ms; --dur-longa: 560ms; }
+@media (prefers-reduced-motion: no-preference) {
+  /* entrada: o Hades sobe, assenta, abaixa um pouco (antecipação) e as chamas acendem com mola */
+  .hero .hades { animation: surge 1100ms var(--curva-entrar) backwards; }
+  .hero .chama { animation: acende 760ms var(--curva-mola) 780ms backwards; }
+  /* respiração em cada imagem (propriedade translate, que soma com o transform do fogo): animar a caixa
+     inteira custava ~35 ms de CPU por segundo sem placa de vídeo; assim fica perto de zero.
+     As chamas respiram 180 ms depois do corpo (follow-through). */
+  .hades .ram { will-change: translate; animation: respira 4.5s var(--curva-padrao) infinite; }
+  /* fogo em camadas: a de fora puxa o movimento, as de dentro vêm atrasadas e menores (follow-through);
+     períodos que não se alinham para o padrão não se repetir à vista */
+  .chama img { will-change: transform, opacity, translate; animation: c1 var(--ritmo) var(--curva-padrao) infinite,
+    respira 4.5s var(--curva-padrao) 180ms infinite; }
+  .chama .p-l2 { animation-name: c2, respira; animation-duration: calc(var(--ritmo) * 0.71), 4.5s; animation-delay: -0.18s, 180ms; }
+  .chama .p-l3 { animation-name: c3, respira; animation-duration: calc(var(--ritmo) * 0.53), 4.5s; animation-delay: -0.31s, 180ms; }
+  .chama .p-l4 { animation-name: c4, respira; animation-duration: calc(var(--ritmo) * 0.37), 4.5s; animation-delay: -0.12s, 180ms; }
+  .chama .p-halo { animation-name: halo, respira; animation-timing-function: ease-in-out, var(--curva-padrao); }
+  .chama .p-brasas { animation: brasa calc(var(--ritmo) * 0.8) cubic-bezier(0.15, 0.6, 0.35, 1) infinite, respira 4.5s var(--curva-padrao) 180ms infinite; }
+  .chama-d img { animation-delay: -0.9s, 180ms; } /* os dois chifres não tremem juntos */
+  .chama-d .p-l2 { animation-delay: -1.1s, 180ms; } .chama-d .p-l3 { animation-delay: -0.7s, 180ms; } .chama-d .p-l4 { animation-delay: -0.5s, 180ms; }
+  .chama-d .p-brasas { animation-delay: -1.2s, 180ms; }
+  .hero > :not(.caverna) { animation: entra 620ms var(--curva-entrar) backwards; }
+  .hero > :nth-child(2) { animation-delay: 380ms; } .hero > :nth-child(3) { animation-delay: 440ms; }
+  .hero > :nth-child(4) { animation-delay: 500ms; } .hero > :nth-child(5) { animation-delay: 560ms; }
+  .hero > :nth-child(6) { animation-delay: 620ms; } .hero > :nth-child(7) { animation-delay: 680ms; }
+  .hero .caverna { animation: entra 520ms var(--curva-entrar) backwards; }
+
+  .botao { transition: background-color var(--dur-media) ease, box-shadow var(--dur-media) ease, transform var(--dur-curta) var(--curva-entrar); }
+  .botao:hover { transform: translateY(-2px); }
+  .botao:active { transform: translateY(0) scale(0.97); transition-duration: 60ms; }
+  .pausa { transition: background-color var(--dur-media) ease, transform var(--dur-curta) var(--curva-entrar); }
+  .pausa:active { transform: scale(0.92); }
+  .faq summary::after { transition: transform var(--dur-media) var(--curva-entrar); }
+  .faq details[open] summary::after { transform: rotate(180deg); }
+
+  /* revelar ao rolar: só o que começa fora da tela (animacoes.js marca), então nada pisca no carregamento */
+  .revela { opacity: 0; transform: translateY(16px); }
+  .revela.visto { opacity: 1; transform: none;
+    transition: opacity var(--dur-longa) var(--curva-entrar), transform var(--dur-longa) var(--curva-entrar); }
+}
+@keyframes surge { 0% { opacity: 0; transform: translateY(20px) scale(0.94); } 55% { opacity: 1; transform: translateY(-4px) scale(1.012); }
+  74% { transform: translateY(2.5px) scale(0.994); } 100% { opacity: 1; transform: none; } }
+@keyframes acende { 0% { opacity: 0; transform: scale(0.15, 0.3); } 45% { opacity: 1; } 100% { opacity: 1; transform: none; } }
+@keyframes respira { 0%, 100% { translate: 0 0; } 50% { translate: 0 -3px; } }
+@keyframes entra { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes c1 { 0%, 100% { transform: none; } 27% { transform: scale(1.035, 0.955) skewX(1.5deg); }
+  58% { transform: scale(0.975, 1.07) skewX(-2deg); } 81% { transform: scale(1.01, 0.99); } }
+@keyframes c2 { 0%, 100% { transform: none; } 33% { transform: scale(0.97, 1.08) skewX(-2.5deg); } 66% { transform: scale(1.03, 0.95) skewX(1.5deg); } }
+@keyframes c3 { 0%, 100% { transform: none; } 40% { transform: scale(0.96, 1.1) skewX(3deg); } 72% { transform: scale(1.02, 0.94); } }
+@keyframes c4 { 0%, 100% { transform: none; } 50% { transform: scale(0.94, 1.12) skewX(-3deg); } }
+@keyframes halo { 0%, 100% { opacity: 0.8; transform: scale(0.96); } 50% { opacity: 1; transform: scale(1.04); } }
+@keyframes brasa { 0% { opacity: 0; transform: translateY(5%); } 15% { opacity: 1; } 70% { opacity: 0.7; }
+  100% { opacity: 0; transform: translate(2%, -17%) scale(0.85); } }
+html.pausado .hades, html.pausado .hades img, html.pausado .chama { animation: none !important; }
+.hades.fora, .hades.fora img, .hades.fora .chama { animation-play-state: paused !important; }
+
 
 .rodape { text-align: center; color: var(--muted); font-size: 0.9rem; padding: 2.5rem 1rem 3rem; border-top: 1px solid var(--fio); }
 

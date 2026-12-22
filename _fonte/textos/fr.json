@@ -135,5 +135,6 @@
   "doc_priv": "Politique de confidentialité",
   "doc_termos": "Conditions de la bêta",
   "doc_pt": "(en portugais, la version qui fait foi)",
-  "beta_leia": "Lisez la {priv} et les {termos}."
+  "beta_leia": "Lisez la {priv} et les {termos}.",
+  "anim_pausa": "Mettre l’animation en pause"
 }
