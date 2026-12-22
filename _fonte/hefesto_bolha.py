@@ -6,7 +6,7 @@ python -I -B _fonte/hefesto_bolha.py [pasta do Hefesto v1]
 
 - bolha.svg: parado, calmo (viewBox -110..110, o disco com o aro).
 - toque.svg: tira com QUADROS desenhos do toque (stop motion de 1,5 s), em viewBox maior (-140..140 cada) para
-  caber as faíscas; o CSS troca em degraus. Ergue o martelo (foco), bate com clarão e faíscas, quica, sorri de
+  caber as faíscas; o CSS troca em degraus. Ergue o martelo (foco), bate com clarão e faíscas, quica, abre o olho de
   boas-vindas, pisca e volta ao calmo (o último quadro é igual à bolha parada).
 """
 import importlib.util
@@ -86,11 +86,11 @@ def quadro(t, uid):
     elif 1.1 <= t < 1.2:
         exp = "fechado"                       # piscada antes de voltar
     else:
-        exp = "feliz"
+        exp = "atento"                        # olho aberto e simpático (Luiz, 22/12; o arco "feliz" foi rejeitado)
     u = t - IMPACTO_T
     dy = 2.5 * (1 - u / 0.18) if 0 <= u < 0.18 else 0.0
     quente = 1.0 if 0 <= u < 0.25 else 0.8
-    fora = faiscas(u) if 0 <= u < 0.62 else ""
+    fora = faiscas(u) if 0 <= u < 0.56 else ""  # em 0.57 o gerador já solta as do segundo golpe
     return hf.bolha_a(exp, t=0.4 + t, uid=uid, theta=theta, quente=quente, dy=dy, fora=fora)
 
 
