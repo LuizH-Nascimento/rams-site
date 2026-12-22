@@ -136,5 +136,14 @@
   "doc_termos": "ベータ版の規約",
   "doc_pt": "（ポルトガル語。こちらが正式版です）",
   "beta_leia": "{priv}と{termos}をお読みください。",
-  "anim_pausa": "アニメーションを一時停止"
+  "anim_pausa": "アニメーションを一時停止",
+  "hef_abrir": "Hefestoと話す",
+  "hef_fechar": "閉じる",
+  "hef_ola": "こんにちは！Hadesの助手、Hefestoです。行きたい場所へご案内します：",
+  "hef_baixar": "RAMSをダウンロード",
+  "hef_beta": "ベータ版への参加を申し込む",
+  "hef_email": "メールを送る",
+  "hef_email_breve": "連絡用メール：近日公開",
+  "hef_apoiar": "プロジェクトを支援",
+  "hef_perg": "よくある質問を見る"
 }

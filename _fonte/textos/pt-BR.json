@@ -136,5 +136,14 @@
   "doc_termos": "Termos do beta",
   "doc_pt": "",
   "beta_leia": "Leia a {priv} e os {termos}.",
-  "anim_pausa": "Pausar animação"
+  "anim_pausa": "Pausar animação",
+  "hef_abrir": "Falar com o Hefesto",
+  "hef_fechar": "Fechar",
+  "hef_ola": "Oi! Eu sou o Hefesto, o ajudante do Hades. Te levo aonde você precisar:",
+  "hef_baixar": "Baixar o RAMS",
+  "hef_beta": "Pedir acesso ao beta",
+  "hef_email": "Enviar um e-mail",
+  "hef_email_breve": "E-mail de contato: em breve",
+  "hef_apoiar": "Apoiar o projeto",
+  "hef_perg": "Ver as perguntas"
 }

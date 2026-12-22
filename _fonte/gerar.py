@@ -47,6 +47,8 @@ PIX_CIDADE = ""      # cidade de quem recebe (até 15 letras, sem acento)
 PIX_VALORES = ("5", "10", "25")  # valores sugeridos em reais, além de "outro valor"
 # Recebedor dos pedidos de beta (Cloudflare Pages do projeto). Vazio = formulário não aparece.
 BETA_URL = "https://rams-oficial.pages.dev/v1/pedido-beta"
+# E-mail de contato do balão do Hefesto. Vazio = o balão mostra "em breve" (o mesmo vale para os textos legais).
+CONTATO_EMAIL = ""
 
 
 def versao(rel):
@@ -79,6 +81,36 @@ def botao_download(t):
         return f'<p class="em-breve">{e(t["down_breve"])}</p>'
     return (f'<a class="botao forte" href="{e(RELEASES)}">{e(t["down_btn"])}'
             f'<span class="so-leitor"> {e(t["down_sr"])}</span></a>')
+
+
+def hefesto(t, r):
+    """Balão flutuante do Hefesto: só leva a pessoa ao download, ao beta, ao e-mail, ao apoio e às perguntas.
+    Sem IA e sem rede: são links da própria página. Fica escondido até o js/hefesto.js ligar (sem JS, nada some)."""
+    def item(href, rotulo, icone):
+        return f'<li><a href="{e(href)}" data-icone="{icone}">{e(rotulo)}</a></li>'
+    itens = [item("#download", t["hef_baixar"], "baixar")]
+    if BETA_URL:
+        itens.append(item("#beta", t["hef_beta"], "beta"))
+    if CONTATO_EMAIL:
+        itens.append(item("mailto:" + CONTATO_EMAIL, t["hef_email"], "email"))
+    else:
+        itens.append(f'<li><span class="breve" data-icone="email">{e(t["hef_email_breve"])}</span></li>')
+    itens.append(item("#apoie", t["hef_apoiar"], "apoiar"))
+    itens.append(item("#perguntas", t["hef_perg"], "perg"))
+    bolha = f'{r}img/hefesto/bolha.svg?v={versao("img/hefesto/bolha.svg")}'
+    lista = "\n      ".join(itens)
+    return f"""<div class="hefesto" hidden>
+  <div class="hef-painel" id="hef-painel" role="dialog" aria-labelledby="hef-ola" hidden>
+    <button class="hef-fechar" type="button"><span class="so-leitor">{e(t["hef_fechar"])}</span></button>
+    <p class="hef-ola" id="hef-ola"><img src="{bolha}" alt="" width="40" height="40">{e(t["hef_ola"])}</p>
+    <ul class="hef-lista">
+      {lista}
+    </ul>
+  </div>
+  <button class="hef-bolha" type="button" aria-expanded="false" aria-controls="hef-painel">
+    <img src="{bolha}" alt="" width="64" height="64"><span class="so-leitor">{e(t["hef_abrir"])}</span>
+  </button>
+</div>"""
 
 
 SEP_CAMINHO = "\n          "
@@ -329,7 +361,8 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
 <link rel="stylesheet" href="{r}css/site.css?v={versao("css/site.css")}">
 <script src="{r}js/idioma.js?v={versao("js/idioma.js")}" defer></script>
 <script src="{r}js/beta.js?v={versao("js/beta.js")}" defer></script>
-<script src="{r}js/animacoes.js?v={versao("js/animacoes.js")}" defer></script>{PIXJS.format(v=versao("js/pix.js")) if cod == "pt-BR" and pix_ligado() else ""}
+<script src="{r}js/animacoes.js?v={versao("js/animacoes.js")}" defer></script>
+<script src="{r}js/hefesto.js?v={versao("js/hefesto.js")}" defer></script>{PIXJS.format(v=versao("js/pix.js")) if cod == "pt-BR" and pix_ligado() else ""}
 </head>
 <body>
 <a class="pular" href="#conteudo">{e(t["pular"])}</a>
@@ -426,6 +459,7 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
   {rodape_docs(t, r)}
   <p>{e(t["rodape"])}</p>
 </footer>
+{hefesto(t, r)}
 </body>
 </html>
 """

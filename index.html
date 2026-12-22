@@ -36,10 +36,11 @@
 <link rel="icon" href="img/hades/favicon-16.png?v=79403af0" sizes="16x16" type="image/png">
 <link rel="apple-touch-icon" href="img/hades/apple-touch-icon-180.png?v=842c77ba">
 <link rel="manifest" href="site.webmanifest?v=0d55e2da">
-<link rel="stylesheet" href="css/site.css?v=654ec79f">
+<link rel="stylesheet" href="css/site.css?v=2f99f88f">
 <script src="js/idioma.js?v=ebb538a6" defer></script>
 <script src="js/beta.js?v=eabf33e6" defer></script>
 <script src="js/animacoes.js?v=c32d6730" defer></script>
+<script src="js/hefesto.js?v=eb7253ab" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -271,5 +272,21 @@
   <nav class="rodape-links" aria-label="Documentos"><a href="privacidade/index.html" hreflang="pt-BR">Política de privacidade</a><a href="termos/index.html" hreflang="pt-BR">Termos do beta</a></nav>
   <p>RAMS, da Ram’s Studio. Versão de testes, em desenvolvimento.</p>
 </footer>
+<div class="hefesto" hidden>
+  <div class="hef-painel" id="hef-painel" role="dialog" aria-labelledby="hef-ola" hidden>
+    <button class="hef-fechar" type="button"><span class="so-leitor">Fechar</span></button>
+    <p class="hef-ola" id="hef-ola"><img src="img/hefesto/bolha.svg?v=fe84e891" alt="" width="40" height="40">Oi! Eu sou o Hefesto, o ajudante do Hades. Te levo aonde você precisar:</p>
+    <ul class="hef-lista">
+      <li><a href="#download" data-icone="baixar">Baixar o RAMS</a></li>
+      <li><a href="#beta" data-icone="beta">Pedir acesso ao beta</a></li>
+      <li><span class="breve" data-icone="email">E-mail de contato: em breve</span></li>
+      <li><a href="#apoie" data-icone="apoiar">Apoiar o projeto</a></li>
+      <li><a href="#perguntas" data-icone="perg">Ver as perguntas</a></li>
+    </ul>
+  </div>
+  <button class="hef-bolha" type="button" aria-expanded="false" aria-controls="hef-painel">
+    <img src="img/hefesto/bolha.svg?v=fe84e891" alt="" width="64" height="64"><span class="so-leitor">Falar com o Hefesto</span>
+  </button>
+</div>
 </body>
 </html>

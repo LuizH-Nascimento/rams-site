@@ -375,3 +375,64 @@ html.pausado .hades, html.pausado .hades img, html.pausado .chama { animation: n
 .lista li::marker { color: var(--accent-light); }
 
 .guia .bloco > h3 { margin: 1.6rem 0 0.5rem; }
+
+/* ---------- Hefesto: balão flutuante que guia aos caminhos da página ----------
+   O ajudante do Hades (ferreiro de pilos, aprovado em 22/12). Bronze e brasa só nele, para não brigar com o Ametista. */
+.hefesto { --hef-bronze: #E2AE70; --hef-brasa: #EE6B1F;
+  position: fixed; z-index: 40; inset-inline-end: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: flex-end; gap: 0.75rem; }
+.hefesto[hidden], .hef-painel[hidden] { display: none; }
+.hef-bolha { width: 4rem; height: 4rem; padding: 0; border: 0; border-radius: 50%; cursor: pointer; background: none;
+  filter: drop-shadow(0 6px 14px rgb(0 0 0 / 0.55)); transform-origin: 50% 85%; }
+.hef-bolha img { display: block; width: 100%; height: 100%; }
+.hef-bolha:focus-visible, .hef-painel :focus-visible { outline: 3px solid var(--hef-bronze); outline-offset: 3px; }
+.hefesto.aberto .hef-bolha { filter: drop-shadow(0 0 12px color-mix(in srgb, var(--hef-brasa) 70%, transparent)) drop-shadow(0 6px 14px rgb(0 0 0 / 0.55)); }
+
+.hef-painel { position: relative; width: min(20rem, calc(100vw - 2rem)); padding: 1rem 1rem 0.75rem;
+  border-radius: 1.25rem; border: 1px solid color-mix(in srgb, var(--hef-bronze) 45%, transparent);
+  background: linear-gradient(165deg, color-mix(in srgb, #3A2215 55%, var(--bg)), color-mix(in srgb, var(--bg) 92%, #000));
+  box-shadow: 0 18px 40px rgb(0 0 0 / 0.5), inset 0 1px 0 var(--luz2); transform-origin: 100% 100%; }
+[dir="rtl"] .hef-painel { transform-origin: 0 100%; }
+.hef-ola { display: flex; gap: 0.6rem; align-items: flex-start; padding-inline-end: 2rem; margin-bottom: 0.75rem; font-size: 0.95rem; }
+.hef-ola img { flex: none; width: 2.5rem; height: 2.5rem; }
+.hef-fechar { position: absolute; inset-inline-end: 0.5rem; top: 0.5rem; width: 2.75rem; height: 2.75rem; border: 0;
+  border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; }
+.hef-fechar::before, .hef-fechar::after { content: ""; position: absolute; left: 50%; top: 50%; width: 1rem; height: 2px;
+  background: currentColor; border-radius: 1px; transform: translate(-50%, -50%) rotate(45deg); }
+.hef-fechar::after { transform: translate(-50%, -50%) rotate(-45deg); }
+.hef-fechar:hover { background: var(--luz1); color: var(--fg); }
+.hef-lista { display: grid; gap: 0.35rem; }
+.hef-lista a, .hef-lista .breve { display: flex; align-items: center; gap: 0.7rem; min-height: 2.75rem; padding: 0.4rem 0.7rem;
+  border-radius: 0.8rem; text-decoration: none; background: var(--vidro); border: 1px solid var(--fio); }
+.hef-lista a:hover { background: color-mix(in srgb, var(--hef-brasa) 16%, transparent); border-color: color-mix(in srgb, var(--hef-bronze) 40%, transparent); }
+.hef-lista .breve { color: var(--muted); border-style: dashed; }
+.hef-lista [data-icone]::before { flex: none; display: grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: 50%;
+  font-size: 0.95rem; line-height: 1; color: #1C0F09; background: linear-gradient(160deg, #F6D49E, var(--hef-bronze) 60%, #A86A34); }
+.hef-lista [data-icone="baixar"]::before { content: "↓"; font-weight: 700; }
+.hef-lista [data-icone="beta"]::before { content: "✦"; }
+.hef-lista [data-icone="email"]::before { content: "✉"; }
+.hef-lista [data-icone="apoiar"]::before { content: "♥"; }
+.hef-lista [data-icone="perg"]::before { content: "?"; font-weight: 700; }
+.hef-lista .breve::before { filter: grayscale(1); opacity: 0.7; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hefesto.chega .hef-bolha { animation: hef-chega 700ms var(--curva-mola) 900ms backwards; }
+  .hef-bolha { transition: transform var(--dur-curta) var(--curva-entrar), filter var(--dur-media) ease; }
+  .hef-bolha:hover { transform: translateY(-3px) scale(1.04); }
+  .hef-bolha:active { transform: scale(0.94); }
+  .hef-bolha.bate { animation: hef-bate 420ms var(--curva-padrao); }
+  .hef-bolha.acena { animation: hef-acena 900ms var(--curva-padrao); }
+  .hefesto.aberto .hef-painel { animation: hef-abre 320ms var(--curva-entrar); }
+  .hefesto.aberto .hef-lista li { animation: entra 360ms var(--curva-entrar) backwards; }
+  .hefesto.aberto .hef-lista li:nth-child(2) { animation-delay: 40ms; }
+  .hefesto.aberto .hef-lista li:nth-child(3) { animation-delay: 80ms; }
+  .hefesto.aberto .hef-lista li:nth-child(4) { animation-delay: 120ms; }
+  .hefesto.aberto .hef-lista li:nth-child(5) { animation-delay: 160ms; }
+}
+@keyframes hef-chega { from { opacity: 0; transform: translateY(24px) scale(0.6); } }
+@keyframes hef-bate { 0% { transform: none; } 30% { transform: translateY(2px) scale(1.06, 0.92); } 60% { transform: translateY(-2px) scale(0.98, 1.03); } 100% { transform: none; } }
+@keyframes hef-acena { 0%, 100% { transform: none; } 20% { transform: translateY(-8px) rotate(-6deg); } 40% { transform: translateY(0) rotate(4deg); } 60% { transform: translateY(-4px) rotate(-3deg); } 80% { transform: none; } }
+@keyframes hef-abre { from { opacity: 0; transform: translateY(10px) scale(0.92); } }
+/* o rodapé ganha folga para o balão não cobrir o texto final */
+body:has(.hefesto:not([hidden])) .rodape { padding-bottom: 6rem; }
+@media print { .hefesto { display: none !important; } }

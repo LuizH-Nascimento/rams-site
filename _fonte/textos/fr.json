@@ -136,5 +136,14 @@
   "doc_termos": "Conditions de la bêta",
   "doc_pt": "(en portugais, la version qui fait foi)",
   "beta_leia": "Lisez la {priv} et les {termos}.",
-  "anim_pausa": "Mettre l’animation en pause"
+  "anim_pausa": "Mettre l’animation en pause",
+  "hef_abrir": "Parler à Hefesto",
+  "hef_fechar": "Fermer",
+  "hef_ola": "Bonjour ! Je suis Hefesto, l’assistant de Hades. Je vous emmène où vous voulez :",
+  "hef_baixar": "Télécharger RAMS",
+  "hef_beta": "Demander l’accès à la bêta",
+  "hef_email": "Envoyer un e-mail",
+  "hef_email_breve": "E-mail de contact : bientôt",
+  "hef_apoiar": "Soutenir le projet",
+  "hef_perg": "Voir les questions"
 }

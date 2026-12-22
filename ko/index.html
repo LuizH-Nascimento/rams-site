@@ -35,10 +35,11 @@
 <link rel="icon" href="../img/hades/favicon-16.png?v=79403af0" sizes="16x16" type="image/png">
 <link rel="apple-touch-icon" href="../img/hades/apple-touch-icon-180.png?v=842c77ba">
 <link rel="manifest" href="../site.webmanifest?v=0d55e2da">
-<link rel="stylesheet" href="../css/site.css?v=654ec79f">
+<link rel="stylesheet" href="../css/site.css?v=2f99f88f">
 <script src="../js/idioma.js?v=ebb538a6" defer></script>
 <script src="../js/beta.js?v=eabf33e6" defer></script>
 <script src="../js/animacoes.js?v=c32d6730" defer></script>
+<script src="../js/hefesto.js?v=eb7253ab" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">본문으로 건너뛰기</a>
@@ -265,5 +266,21 @@
   <nav class="rodape-links" aria-label="문서"><a href="../privacidade/index.html" hreflang="pt-BR">개인정보 처리방침 <span class="so-pt">(포르투갈어, 효력 있는 버전)</span></a><a href="../termos/index.html" hreflang="pt-BR">베타 이용 약관 <span class="so-pt">(포르투갈어, 효력 있는 버전)</span></a></nav>
   <p>RAMS, Ram’s Studio 제작. 테스트 버전, 개발 중입니다.</p>
 </footer>
+<div class="hefesto" hidden>
+  <div class="hef-painel" id="hef-painel" role="dialog" aria-labelledby="hef-ola" hidden>
+    <button class="hef-fechar" type="button"><span class="so-leitor">닫기</span></button>
+    <p class="hef-ola" id="hef-ola"><img src="../img/hefesto/bolha.svg?v=fe84e891" alt="" width="40" height="40">안녕하세요! 저는 Hades의 조수 Hefesto예요. 원하는 곳으로 안내할게요:</p>
+    <ul class="hef-lista">
+      <li><a href="#download" data-icone="baixar">RAMS 다운로드</a></li>
+      <li><a href="#beta" data-icone="beta">베타 참여 신청</a></li>
+      <li><span class="breve" data-icone="email">문의 이메일: 곧 공개</span></li>
+      <li><a href="#apoie" data-icone="apoiar">프로젝트 후원하기</a></li>
+      <li><a href="#perguntas" data-icone="perg">자주 묻는 질문 보기</a></li>
+    </ul>
+  </div>
+  <button class="hef-bolha" type="button" aria-expanded="false" aria-controls="hef-painel">
+    <img src="../img/hefesto/bolha.svg?v=fe84e891" alt="" width="64" height="64"><span class="so-leitor">Hefesto와 대화하기</span>
+  </button>
+</div>
 </body>
 </html>
