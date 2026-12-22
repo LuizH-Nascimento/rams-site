@@ -61,19 +61,18 @@ def e(s):
 
 
 def hades(r, humor, preguica=False):
-    """Hades v7 animado: corpo parado + cada chama em 6 camadas paradas que o CSS move (ver hades_anim.py).
-    Com 'reduzir movimento', o <picture> mostra o desenho original inteiro e o CSS esconde as chamas."""
+    """Hades v7 reto e sem fundo: corpo parado + cada chama numa tira de 10 quadros que o CSS troca em degraus
+    (stop motion; ver hades_quadros.py). Com 'reduzir movimento', o <picture> mostra o desenho parado com as chamas
+    e o CSS esconde as tiras."""
     lz = ' loading="lazy"' if preguica else ""
     def u(rel):
         return f'{r}{rel}?v={versao(rel)}'
     chamas = "".join(
-        f'<div class="chama chama-{l}">' + "".join(
-            f'<img class="p-{k}" src="{u(f"img/hades/anim/{humor}_chama_{l}_{k}.svg")}" alt="" width="64" height="76"{lz}>'
-            for k in ("halo", "l1", "l2", "l3", "l4", "brasas")) + "</div>"
+        f'<div class="chama chama-{l}"><img src="{u(f"img/hades/anim/{humor}_chama_{l}.svg")}" alt="" width="640" height="76"{lz}></div>'
         for l in "ed")
     return (f'<div class="hades hades-{humor}"><picture>'
             f'<source media="(prefers-reduced-motion: no-preference)" srcset="{u(f"img/hades/anim/{humor}_corpo.svg")}">'
-            f'<img class="ram" src="{u(f"img/hades/hades_{humor}.svg")}" alt="" width="240" height="248"{lz}></picture>{chamas}</div>')
+            f'<img class="ram" src="{u(f"img/hades/anim/{humor}_parado.svg")}" alt="" width="300" height="310"{lz}></picture>{chamas}</div>')
 
 
 def botao_download(t):
@@ -99,6 +98,9 @@ def hefesto(t, r):
     itens.append(item("#perguntas", t["hef_perg"], "perg"))
     bolha = f'{r}img/hefesto/bolha.svg?v={versao("img/hefesto/bolha.svg")}'
     lista = "\n      ".join(itens)
+    # quadros do toque (stop motion: martelo erguido, martelada, faíscas, sorriso), por cima da bolha parada
+    quadros = "".join(f'<img class="hef-q hef-q{k}" src="{r}img/hefesto/toque_{k}.svg?v={versao(f"img/hefesto/toque_{k}.svg")}" alt="" width="64" height="64">'
+                      for k in range(1, 5))
     return f"""<div class="hefesto" hidden>
   <div class="hef-painel" id="hef-painel" role="dialog" aria-labelledby="hef-ola" hidden>
     <button class="hef-fechar" type="button"><span class="so-leitor">{e(t["hef_fechar"])}</span></button>
@@ -108,7 +110,7 @@ def hefesto(t, r):
     </ul>
   </div>
   <button class="hef-bolha" type="button" aria-expanded="false" aria-controls="hef-painel">
-    <img src="{bolha}" alt="" width="64" height="64"><span class="so-leitor">{e(t["hef_abrir"])}</span>
+    <img class="hef-base" src="{bolha}" alt="" width="64" height="64">{quadros}<span class="so-leitor">{e(t["hef_abrir"])}</span>
   </button>
 </div>"""
 
@@ -506,9 +508,6 @@ def main():
     base = json.loads((AQUI / "textos" / "pt-BR.json").read_text(encoding="utf-8"))
     (SITE / "js" / "auto-idioma.js").write_text(script_auto_idioma(), encoding="utf-8", newline="\n")
     print("ok js/auto-idioma.js")
-    import importlib.util  # corpo e chamas do Hades antes dos carimbos ?v=
-    spec = importlib.util.spec_from_file_location("hades_anim", AQUI / "hades_anim.py")
-    anim = importlib.util.module_from_spec(spec); spec.loader.exec_module(anim); anim.main()
     for cod, pasta, nome, sigla, bandeira in IDIOMAS:
         t = json.loads((AQUI / "textos" / f"{cod}.json").read_text(encoding="utf-8"))
         faltam = sorted(set(base) - set(t))

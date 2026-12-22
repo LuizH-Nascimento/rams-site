@@ -16,7 +16,7 @@
     painel.hidden = false;
     bolha.setAttribute("aria-expanded", "true");
     caixa.classList.add("aberto");
-    // martelada curta no toque (o CSS só anima quando a pessoa aceita movimento)
+    // martelada e sorriso de boas-vindas no toque (o CSS só anima quando a pessoa aceita movimento)
     bolha.classList.remove("bate");
     void bolha.offsetWidth;
     bolha.classList.add("bate");
@@ -34,7 +34,9 @@
 
   bolha.addEventListener("click", function () { aberto() ? fecha(true) : abre(); });
   fechar.addEventListener("click", function () { fecha(true); });
-  bolha.addEventListener("animationend", function () { bolha.classList.remove("bate", "acena"); });
+  bolha.addEventListener("animationend", function (ev) {
+    if (ev.target === bolha) bolha.classList.remove("bate", "acena");
+  });
 
   // Escolheu um caminho: fecha e deixa o link levar (a rolagem suave vem do CSS).
   painel.addEventListener("click", function (ev) {
