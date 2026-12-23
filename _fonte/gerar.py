@@ -47,6 +47,8 @@ PIX_CIDADE = ""      # cidade de quem recebe (até 15 letras, sem acento)
 PIX_VALORES = ("5", "10", "25")  # valores sugeridos em reais, além de "outro valor"
 # Recebedor dos pedidos de beta (Cloudflare Pages do projeto). Vazio = formulário não aparece.
 BETA_URL = "https://rams-oficial.pages.dev/v1/pedido-beta"
+# E-mail de contato do balão do Hefesto. Vazio = o balão mostra "em breve". Os textos legais (legal.py) citam o mesmo endereço.
+CONTATO_EMAIL = "lh24nascimento@gmail.com"
 
 
 def versao(rel):
@@ -58,11 +60,58 @@ def e(s):
     return html.escape(s, quote=True)
 
 
+def hades(r, humor, preguica=False):
+    """Hades v7 reto e sem fundo: corpo parado + cada chama numa tira de 10 quadros que o CSS troca em degraus
+    (stop motion; ver hades_quadros.py). O fogo anima também com 'reduzir movimento' (decisão do Luiz, 22/12); sem botão de pausa (decisão do Luiz, 23/12)."""
+    lz = ' loading="lazy"' if preguica else ""
+    def u(rel):
+        return f'{r}{rel}?v={versao(rel)}'
+    chamas = "".join(
+        f'<div class="chama chama-{l}"><img src="{u(f"img/hades/anim/{humor}_chama_{l}.svg")}" alt="" width="960" height="114"{lz}></div>'
+        for l in "ed")
+    return (f'<div class="hades hades-{humor}"><picture>'
+            f'<img class="ram" src="{u(f"img/hades/anim/{humor}_corpo.svg")}" alt="" width="300" height="310"{lz}></picture>{chamas}</div>')
+
+
 def botao_download(t):
     if not RELEASES:
         return f'<p class="em-breve">{e(t["down_breve"])}</p>'
     return (f'<a class="botao forte" href="{e(RELEASES)}">{e(t["down_btn"])}'
             f'<span class="so-leitor"> {e(t["down_sr"])}</span></a>')
+
+
+def hefesto(t, r):
+    """Balão flutuante do Hefesto: só leva a pessoa ao download, ao beta, ao e-mail, ao apoio e às perguntas.
+    Sem IA e sem rede: são links da própria página. Fica escondido até o js/hefesto.js ligar (sem JS, nada some)."""
+    def item(href, rotulo, icone):
+        return f'<li><a href="{e(href)}" data-icone="{icone}">{e(rotulo)}</a></li>'
+    itens = [item("#download", t["hef_baixar"], "baixar")]
+    if BETA_URL:
+        itens.append(item("#beta", t["hef_beta"], "beta"))
+    if CONTATO_EMAIL:
+        itens.append(item("mailto:" + CONTATO_EMAIL, t["hef_email"], "email"))
+    else:
+        itens.append(f'<li><span class="breve" data-icone="email">{e(t["hef_email_breve"])}</span></li>')
+    itens.append(item("#apoie", t["hef_apoiar"], "apoiar"))
+    itens.append(item("#perguntas", t["hef_perg"], "perg"))
+    bolha = f'{r}img/hefesto/bolha.svg?v={versao("img/hefesto/bolha.svg")}'
+    lista = "\n      ".join(itens)
+    # quadros do toque (stop motion: tira de 18 desenhos), por cima da bolha parada; o js/hefesto.js só baixa a tira
+    # depois que a página carrega, para não pesar a primeira visita
+    quadros = (f'<span class="hef-quadros"><img data-src="{r}img/hefesto/toque.svg?v={versao("img/hefesto/toque.svg")}" '
+               f'alt="" width="5040" height="280"></span>')
+    return f"""<div class="hefesto" hidden>
+  <div class="hef-painel" id="hef-painel" role="dialog" aria-labelledby="hef-ola" hidden>
+    <button class="hef-fechar" type="button"><span class="so-leitor">{e(t["hef_fechar"])}</span></button>
+    <p class="hef-ola" id="hef-ola"><img src="{bolha}" alt="" width="64" height="64">{e(t["hef_ola"])}</p>
+    <ul class="hef-lista">
+      {lista}
+    </ul>
+  </div>
+  <button class="hef-bolha" type="button" aria-expanded="false" aria-controls="hef-painel">
+    <img class="hef-base" src="{bolha}" alt="" width="112" height="112">{quadros}<span class="so-leitor">{e(t["hef_abrir"])}</span>
+  </button>
+</div>"""
 
 
 SEP_CAMINHO = "\n          "
@@ -293,24 +342,35 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(t["titulo"])}</title>
 <meta name="description" content="{e(t["descricao"])}">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'{"; connect-src " + origem(BETA_URL) if BETA_URL else ""}">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; manifest-src 'self'{"; connect-src " + origem(BETA_URL) if BETA_URL else ""}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1E0E38">
 <meta property="og:title" content="{e(t["titulo"])}">
 <meta property="og:description" content="{e(t["og"])}">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://luizh-nascimento.github.io/rams-site/img/hades/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hades · RAMS">
+<meta name="twitter:card" content="summary_large_image">
 {alternativos}
-{AUTO.format(v=versao("js/auto-idioma.js")) if cod == "pt-BR" else ""}<link rel="icon" href="{r}img/ram-ativo-pequeno.svg?v={versao("img/ram-ativo-pequeno.svg")}" type="image/svg+xml">
+{AUTO.format(v=versao("js/auto-idioma.js")) if cod == "pt-BR" else ""}<link rel="icon" href="{r}img/hades/favicon.svg?v={versao("img/hades/favicon.svg")}" type="image/svg+xml">
+<link rel="icon" href="{r}img/hades/favicon-32.png?v={versao("img/hades/favicon-32.png")}" sizes="32x32" type="image/png">
+<link rel="icon" href="{r}img/hades/favicon-16.png?v={versao("img/hades/favicon-16.png")}" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="{r}img/hades/apple-touch-icon-180.png?v={versao("img/hades/apple-touch-icon-180.png")}">
+<link rel="manifest" href="{r}site.webmanifest?v={versao("site.webmanifest")}">
 <link rel="stylesheet" href="{r}css/site.css?v={versao("css/site.css")}">
 <script src="{r}js/idioma.js?v={versao("js/idioma.js")}" defer></script>
-<script src="{r}js/beta.js?v={versao("js/beta.js")}" defer></script>{PIXJS.format(v=versao("js/pix.js")) if cod == "pt-BR" and pix_ligado() else ""}
+<script src="{r}js/beta.js?v={versao("js/beta.js")}" defer></script>
+<script src="{r}js/animacoes.js?v={versao("js/animacoes.js")}" defer></script>
+<script src="{r}js/hefesto.js?v={versao("js/hefesto.js")}" defer></script>{PIXJS.format(v=versao("js/pix.js")) if cod == "pt-BR" and pix_ligado() else ""}
 </head>
 <body>
 <a class="pular" href="#conteudo">{e(t["pular"])}</a>
 
 <header class="topo">
   <a class="marca" href="#inicio" aria-label="{e(t["marca"])}">
-    <img src="{r}img/ram-ativo-pequeno.svg?v={versao("img/ram-ativo-pequeno.svg")}" alt="" width="36" height="30">
+    <img src="{r}img/hades/favicon.svg?v={versao("img/hades/favicon.svg")}" alt="" width="40" height="28">
     <span>RAMS</span>
   </a>
   <nav aria-label="{e(t["nav"])}">
@@ -328,7 +388,9 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
 <main id="conteudo" tabindex="-1">
 
   <section class="hero" id="inicio" aria-labelledby="titulo">
-    <img class="ram" src="{r}img/ram-ativo.svg?v={versao("img/ram-ativo.svg")}" alt="" width="240" height="200">
+    <div class="caverna">
+      {hades(r, "calmo")}
+    </div>
     {f'<p class="selo"><a href="#beta">{e(t["selo"])}</a></p>' if BETA_URL else f'<p class="selo">{e(t["selo"])}</p>'}
     <p class="selo-br"><img src="{r}img/bandeiras/br.svg" alt="" width="24" height="16">{e(t["selo_br"])}</p>
     <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">{e(t["lema"])}</span></h1>
@@ -375,7 +437,7 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
   <section class="bloco" id="download" aria-labelledby="t-download">
     <h2 id="t-download">{e(t["down_t"])}</h2>
     <div class="cartao baixar">
-      <img class="ram-p" src="{r}img/ram-ativo.svg?v={versao("img/ram-ativo.svg")}" alt="" width="240" height="200" loading="lazy">
+      <div class="caverna caverna-p">{hades(r, "feito", preguica=True)}</div>
       <div>
         <p class="destaque">{e(t["down_dest"])}</p>
         <p>{e(t["down_p1"])}</p>
@@ -397,6 +459,7 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
   {rodape_docs(t, r)}
   <p>{e(t["rodape"])}</p>
 </footer>
+{hefesto(t, r)}
 </body>
 </html>
 """

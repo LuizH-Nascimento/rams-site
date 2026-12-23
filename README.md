@@ -6,8 +6,9 @@ Página estática, sem build para servir, no tema Ametista fixo, em 14 idiomas.
 - `en/`, `es/`, `fr/`, `de/`, `it/`, `ru/`, `tr/`, `ar/` (da direita para a esquerda), `hi/`, `id/`, `ja/`, `ko/`, `zh/`: a mesma página em cada idioma.
 - `css/site.css`: visual do app (degradê, botões sem borda, cartões de vidro). Contraste medido acima de 4,5:1.
 - `js/idioma.js`: só melhora o seletor de idioma (Esc e clique fora fecham). Sem ele o seletor funciona igual.
-- `img/ram-ativo.svg`: carneiro oficial ativo, olho afiado (opção B).
-- `img/ram-ativo-pequeno.svg`: versão para tamanhos pequenos (favicon e logo do topo), olhos maiores e contorno grosso (opção C).
+- `img/hades/`: o mascote Hades v7 (pacote de D:\Rams\Saidas\Carneiro_Hades\pacote_v7\site). `hades_calmo.svg` no topo, `hades_feito.svg` no download, `favicon.svg` na marca e na aba, PNG dos ícones e `og-1200x630.png` para compartilhamento.
+- `site.webmanifest`: ícones 192 e 512 (também maskable).
+- `img/hades/anim/`: gerado por `_fonte/hades_quadros.py` (rodar à mão só se o desenho mudar; lê o pacote v7 em `D:\Rams\Saidas`). Hades reto e sem fundo; cada chama é uma tira de 10 desenhos trocados em degraus pelo CSS, como stop motion. `img/hefesto/`: gerado por `_fonte/hefesto_bolha.py`, bolha parada e os quadros da martelada. `js/animacoes.js`: para o Hades fora da tela e revela ao rolar. `js/hefesto.js`: balão do Hefesto. Com "reduzir movimento" só o fogo em quadros e o toque do Hefesto animam (trocas de desenho no lugar); entrada, respiração e revelar ao rolar ficam parados.
 
 ## Textos e idiomas
 

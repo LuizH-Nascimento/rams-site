@@ -22,7 +22,7 @@ PRIVACIDADE = [
     ]),
     ("quem", "Quem cuida dos seus dados", [
         "<p>O RAMS é um projeto independente da Ram’s Studio, feito por um desenvolvedor brasileiro, que é o responsável (controlador) pelos dados descritos aqui, nos termos da Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>",
-        "<p>Contato para assuntos de privacidade: <strong>Em breve teremos um e-mail de contato para pedidos sobre seus dados.</strong> Ele vai aparecer aqui assim que estiver pronto.</p>",
+        "<p>Contato para assuntos de privacidade: <strong><a href='mailto:lh24nascimento@gmail.com'>lh24nascimento@gmail.com</a></strong>.</p>",
     ]),
     ("site", "No site", [
         "<p>O site não usa rastreador, ferramenta de estatística, anúncio nem cookies. Ele guarda no seu próprio navegador apenas o idioma que você escolheu, para abrir sempre nele. Isso não é enviado a ninguém e você apaga limpando os dados do site no navegador.</p>",
@@ -82,7 +82,7 @@ PRIVACIDADE = [
           <li>Informação sobre com quem os dados são compartilhados</li>
           <li>Retirada do consentimento, sem prejuízo do que foi feito antes</li>
         </ul>""",
-        "<p><strong>Em breve teremos um e-mail de contato para pedidos sobre seus dados.</strong> Quando ele estiver pronto, o endereço vai aparecer aqui. No caso do formulário, informe o e-mail que você usou. No caso do relatório, informe o seu apelido ou o identificador que aparece no assunto do relatório. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>",
+        "<p>Para pedir qualquer um desses direitos, escreva para <strong><a href='mailto:lh24nascimento@gmail.com'>lh24nascimento@gmail.com</a></strong>. No caso do formulário, informe o e-mail que você usou. No caso do relatório, informe o seu apelido ou o identificador que aparece no assunto do relatório. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>",
     ]),
     ("seguranca", "Segurança", [
         "<p>O site e o recebedor só aceitam conexões seguras (HTTPS). O recebedor confere cada envio, recusa campos desconhecidos e limita a quantidade de envios. Nenhum sistema é perfeito; se acontecer um incidente que possa afetar você, isso será comunicado como a LGPD manda.</p>",
@@ -112,7 +112,7 @@ TERMOS = [
         '<p>O que é coletado e como você exerce os seus direitos está na <a href="../privacidade/index.html">Política de privacidade</a>.</p>',
     ]),
     ("lei", "Lei aplicável", [
-        f"<p>Estes termos seguem a lei brasileira. Em breve teremos um e-mail de contato para dúvidas. Versão de {ATUALIZADA}.</p>",
+        f"<p>Estes termos seguem a lei brasileira. Dúvidas: <a href='mailto:lh24nascimento@gmail.com'>lh24nascimento@gmail.com</a>. Versão de {ATUALIZADA}.</p>",
     ]),
 ]
 
@@ -140,7 +140,10 @@ def _pagina(e, versao, titulo, descricao, intro, secoes):
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1E0E38">
-<link rel="icon" href="../img/ram-ativo-pequeno.svg?v={versao("img/ram-ativo-pequeno.svg")}" type="image/svg+xml">
+<link rel="icon" href="../img/hades/favicon.svg?v={versao("img/hades/favicon.svg")}" type="image/svg+xml">
+<link rel="icon" href="../img/hades/favicon-32.png?v={versao("img/hades/favicon-32.png")}" sizes="32x32" type="image/png">
+<link rel="icon" href="../img/hades/favicon-16.png?v={versao("img/hades/favicon-16.png")}" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../img/hades/apple-touch-icon-180.png?v={versao("img/hades/apple-touch-icon-180.png")}">
 <link rel="stylesheet" href="../css/site.css?v={versao("css/site.css")}">
 </head>
 <body class="guia">
@@ -148,7 +151,7 @@ def _pagina(e, versao, titulo, descricao, intro, secoes):
 
 <header class="topo">
   <a class="marca" href="../index.html" aria-label="RAMS, página inicial">
-    <img src="../img/ram-ativo-pequeno.svg?v={versao("img/ram-ativo-pequeno.svg")}" alt="" width="36" height="30">
+    <img src="../img/hades/favicon.svg?v={versao("img/hades/favicon.svg")}" alt="" width="40" height="28">
     <span>RAMS</span>
   </a>
 </header>

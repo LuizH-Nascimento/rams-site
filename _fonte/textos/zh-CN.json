@@ -135,5 +135,14 @@
   "doc_priv": "隐私政策",
   "doc_termos": "测试版条款",
   "doc_pt": "（葡萄牙语，以此版本为准）",
-  "beta_leia": "请阅读{priv}和{termos}。"
+  "beta_leia": "请阅读{priv}和{termos}。",
+  "hef_abrir": "和 Hefesto 聊聊",
+  "hef_fechar": "关闭",
+  "hef_ola": "你好！我是 Hefesto，Hades 的助手。你想去哪儿，我带你去：",
+  "hef_baixar": "下载 RAMS",
+  "hef_beta": "申请参加测试版",
+  "hef_email": "发送邮件",
+  "hef_email_breve": "联系邮箱：即将推出",
+  "hef_apoiar": "支持这个项目",
+  "hef_perg": "查看常见问题"
 }

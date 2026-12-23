@@ -135,5 +135,14 @@
   "doc_priv": "سياسة الخصوصية",
   "doc_termos": "شروط النسخة التجريبية",
   "doc_pt": "(بالبرتغالية، وهي النسخة المعتمدة)",
-  "beta_leia": "اقرأ {priv} و{termos}."
+  "beta_leia": "اقرأ {priv} و{termos}.",
+  "hef_abrir": "تحدّث مع Hefesto",
+  "hef_fechar": "إغلاق",
+  "hef_ola": "مرحبًا! أنا Hefesto، مساعد Hades. سآخذك إلى حيث تريد:",
+  "hef_baixar": "تنزيل RAMS",
+  "hef_beta": "طلب الانضمام إلى النسخة التجريبية",
+  "hef_email": "إرسال بريد إلكتروني",
+  "hef_email_breve": "بريد التواصل: قريبًا",
+  "hef_apoiar": "ادعم المشروع",
+  "hef_perg": "عرض الأسئلة"
 }

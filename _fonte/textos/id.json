@@ -135,5 +135,14 @@
   "doc_priv": "Kebijakan privasi",
   "doc_termos": "Ketentuan beta",
   "doc_pt": "(dalam bahasa Portugis, versi yang berlaku)",
-  "beta_leia": "Baca {priv} dan {termos}."
+  "beta_leia": "Baca {priv} dan {termos}.",
+  "hef_abrir": "Bicara dengan Hefesto",
+  "hef_fechar": "Tutup",
+  "hef_ola": "Hai! Aku Hefesto, pembantu Hades. Aku antar ke mana pun kamu perlu:",
+  "hef_baixar": "Unduh RAMS",
+  "hef_beta": "Minta akses beta",
+  "hef_email": "Kirim email",
+  "hef_email_breve": "Email kontak: segera",
+  "hef_apoiar": "Dukung proyek ini",
+  "hef_perg": "Lihat pertanyaan"
 }

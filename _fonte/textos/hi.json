@@ -135,5 +135,14 @@
   "doc_priv": "गोपनीयता नीति",
   "doc_termos": "बीटा की शर्तें",
   "doc_pt": "(पुर्तगाली में, यही मान्य संस्करण है)",
-  "beta_leia": "{priv} और {termos} पढ़ें।"
+  "beta_leia": "{priv} और {termos} पढ़ें।",
+  "hef_abrir": "Hefesto से बात करें",
+  "hef_fechar": "बंद करें",
+  "hef_ola": "नमस्ते! मैं Hefesto हूँ, Hades का सहायक। आपको जहाँ जाना है, ले चलता हूँ:",
+  "hef_baixar": "RAMS डाउनलोड करें",
+  "hef_beta": "बीटा एक्सेस माँगें",
+  "hef_email": "ईमेल भेजें",
+  "hef_email_breve": "संपर्क ईमेल: जल्द",
+  "hef_apoiar": "प्रोजेक्ट का साथ दें",
+  "hef_perg": "सवाल देखें"
 }

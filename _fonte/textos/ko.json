@@ -135,5 +135,14 @@
   "doc_priv": "개인정보 처리방침",
   "doc_termos": "베타 이용 약관",
   "doc_pt": "(포르투갈어, 효력 있는 버전)",
-  "beta_leia": "{priv}과 {termos}을 읽어 주세요."
+  "beta_leia": "{priv}과 {termos}을 읽어 주세요.",
+  "hef_abrir": "Hefesto와 대화하기",
+  "hef_fechar": "닫기",
+  "hef_ola": "안녕하세요! 저는 Hades의 조수 Hefesto예요. 원하는 곳으로 안내할게요:",
+  "hef_baixar": "RAMS 다운로드",
+  "hef_beta": "베타 참여 신청",
+  "hef_email": "이메일 보내기",
+  "hef_email_breve": "문의 이메일: 곧 공개",
+  "hef_apoiar": "프로젝트 후원하기",
+  "hef_perg": "자주 묻는 질문 보기"
 }

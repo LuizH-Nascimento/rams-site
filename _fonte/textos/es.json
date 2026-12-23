@@ -135,5 +135,14 @@
   "doc_priv": "Política de privacidad",
   "doc_termos": "Términos de la beta",
   "doc_pt": "(en portugués, la versión que vale)",
-  "beta_leia": "Lee la {priv} y los {termos}."
+  "beta_leia": "Lee la {priv} y los {termos}.",
+  "hef_abrir": "Hablar con Hefesto",
+  "hef_fechar": "Cerrar",
+  "hef_ola": "¡Hola! Soy Hefesto, el ayudante de Hades. Te llevo adonde necesites:",
+  "hef_baixar": "Descargar RAMS",
+  "hef_beta": "Pedir acceso a la beta",
+  "hef_email": "Enviar un correo",
+  "hef_email_breve": "Correo de contacto: pronto",
+  "hef_apoiar": "Apoyar el proyecto",
+  "hef_perg": "Ver las preguntas"
 }

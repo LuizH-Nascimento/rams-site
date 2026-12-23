@@ -135,5 +135,14 @@
   "doc_priv": "Datenschutzerklärung",
   "doc_termos": "Beta-Bedingungen",
   "doc_pt": "(auf Portugiesisch, maßgebliche Fassung)",
-  "beta_leia": "Lesen Sie die {priv} und die {termos}."
+  "beta_leia": "Lesen Sie die {priv} und die {termos}.",
+  "hef_abrir": "Mit Hefesto sprechen",
+  "hef_fechar": "Schließen",
+  "hef_ola": "Hallo! Ich bin Hefesto, der Helfer von Hades. Ich bringe dich, wohin du willst:",
+  "hef_baixar": "RAMS herunterladen",
+  "hef_beta": "Beta-Zugang anfragen",
+  "hef_email": "E-Mail senden",
+  "hef_email_breve": "Kontakt-E-Mail: bald",
+  "hef_apoiar": "Projekt unterstützen",
+  "hef_perg": "Fragen ansehen"
 }
