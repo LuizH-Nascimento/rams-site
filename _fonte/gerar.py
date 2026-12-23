@@ -62,8 +62,7 @@ def e(s):
 
 def hades(r, humor, preguica=False):
     """Hades v7 reto e sem fundo: corpo parado + cada chama numa tira de 10 quadros que o CSS troca em degraus
-    (stop motion; ver hades_quadros.py). O fogo anima também com 'reduzir movimento' (decisão do Luiz, 22/12);
-    o botão de pausa para tudo."""
+    (stop motion; ver hades_quadros.py). O fogo anima também com 'reduzir movimento' (decisão do Luiz, 22/12); sem botão de pausa (decisão do Luiz, 23/12)."""
     lz = ' loading="lazy"' if preguica else ""
     def u(rel):
         return f'{r}{rel}?v={versao(rel)}'
@@ -391,7 +390,6 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
   <section class="hero" id="inicio" aria-labelledby="titulo">
     <div class="caverna">
       {hades(r, "calmo")}
-      <button class="pausa" type="button" aria-pressed="false" hidden><span class="so-leitor">{e(t["anim_pausa"])}</span></button>
     </div>
     {f'<p class="selo"><a href="#beta">{e(t["selo"])}</a></p>' if BETA_URL else f'<p class="selo">{e(t["selo"])}</p>'}
     <p class="selo-br"><img src="{r}img/bandeiras/br.svg" alt="" width="24" height="16">{e(t["selo_br"])}</p>

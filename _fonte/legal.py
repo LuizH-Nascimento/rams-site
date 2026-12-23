@@ -25,7 +25,7 @@ PRIVACIDADE = [
         "<p>Contato para assuntos de privacidade: <strong><a href='mailto:lh24nascimento@gmail.com'>lh24nascimento@gmail.com</a></strong>.</p>",
     ]),
     ("site", "No site", [
-        "<p>O site não usa rastreador, ferramenta de estatística, anúncio nem cookies. Ele guarda no seu próprio navegador apenas o idioma que você escolheu, para abrir sempre nele, e se você pausou a animação. Isso não é enviado a ninguém e você apaga limpando os dados do site no navegador.</p>",
+        "<p>O site não usa rastreador, ferramenta de estatística, anúncio nem cookies. Ele guarda no seu próprio navegador apenas o idioma que você escolheu, para abrir sempre nele. Isso não é enviado a ninguém e você apaga limpando os dados do site no navegador.</p>",
         "<p>Como em qualquer site, o serviço que hospeda as páginas recebe dados técnicos da conexão, como o endereço IP, para conseguir entregá-las.</p>",
     ]),
     ("formulario", "Formulário de testador", [
