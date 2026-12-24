@@ -1,0 +1,2 @@
+# Os carimbos ?v= das páginas e a assinatura da trava dependem dos bytes: texto sempre com fim de linha LF, também no Windows.
+* text=auto eol=lf

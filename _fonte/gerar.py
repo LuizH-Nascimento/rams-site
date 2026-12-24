@@ -531,6 +531,14 @@ def main():
         alvo.parent.mkdir(exist_ok=True)
         alvo.write_text(fn(e, versao), encoding="utf-8", newline="\n")
         print(f"ok {pasta}/index.html")
+    # páginas da beta: só pt-BR, por convite, sem link no menu e fora da busca (noindex)
+    spec = importlib.util.spec_from_file_location("beta", AQUI / "beta.py")
+    beta = importlib.util.module_from_spec(spec); spec.loader.exec_module(beta)
+    for pasta, conteudo in beta.paginas(e, versao):
+        alvo = SITE / pasta / "index.html"
+        alvo.parent.mkdir(exist_ok=True)
+        alvo.write_text(conteudo, encoding="utf-8", newline="\n")
+        print(f"ok {pasta}/index.html")
 
 
 if __name__ == "__main__":

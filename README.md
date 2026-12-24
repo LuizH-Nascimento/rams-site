@@ -32,3 +32,20 @@ No topo do `gerar.py`, preencha e rode o gerador de novo. Cada item vazio aparec
 ## Idioma automático
 
 Só a página inicial (português) escolhe o idioma: primeiro a escolha que a pessoa fez no seletor (guardada no navegador), senão o idioma do navegador, e inglês se não for um dos 14. Não usa IP nem rastreador. As páginas de cada idioma nunca redirecionam, então os links continuam compartilháveis. O `js/auto-idioma.js` é gerado pelo `gerar.py`.
+
+## Páginas da beta
+
+`beta-condicoes/`, `beta-privacidade/`, `beta-instalar/` e `beta-perguntas/`: só em português, por convite, fora do menu e da busca (`noindex`), sem JavaScript.
+
+- O texto fica em `_fonte/textos/beta/*.md` e sai igual na página. Quem cuida dele mexe em `D:\Rams\Saidas\Beta\textos`. Para trazer uma mudança e gerar tudo de novo: `python -I _fonte/beta.py`.
+- O que ainda diz `[a preencher: ...]` aparece marcado na página. Preencha no texto de origem: e-mail e endereço `https://` viram link sozinhos, e `[nome do link](https://...)` também funciona.
+- `css/beta.css` vale só nessas páginas. A letra acompanha o tamanho escolhido no navegador.
+
+## Conferir antes de publicar
+
+- `python -I _fonte/conferir_beta.py` confere o texto, os títulos, os links, o arquivo da trava e procura chaves na pasta e em toda a história da branch. **Rode antes de cada envio**: o repositório é público, e uma chave enviada já vazou.
+- `python -I _fonte/conferir_beta.py publicar` faz o mesmo e falha enquanto sobrar algo a preencher. O GitHub roda isso em todo pedido de junção para a `main` (`.github/workflows/conferir.yml`). Para impedir a junção de verdade, a conferência `pode-publicar` precisa estar marcada como obrigatória na proteção da `main`.
+
+## Trava remota da beta
+
+`trava/beta.txt` é a cópia assinada de "nada parado", número 1. **Publicar este site não liga a trava**: o app lê `https://rams-oficial.pages.dev/trava/beta.txt`, que sai de outro projeto. O passo a passo está em `docs/app/mobile/TRAVA_REMOTA.md`, no projeto do app. Não edite o arquivo à mão: uma letra diferente e os celulares o ignoram. Nenhuma chave entra neste repositório.

@@ -1,0 +1,22 @@
+/* Páginas da beta (condições, privacidade, instalar, perguntas). Entra depois do site.css e só vale nelas. */
+
+/* os mesmos 17 px do site, mas em porcentagem: respeita o tamanho de letra escolhido no navegador */
+html { font-size: 106.25%; }
+
+/* margem em px, para sobrar largura para o texto quando a letra dobra de tamanho no celular */
+.beta-doc main { padding-inline: clamp(16px, 4vw, 48px); overflow-wrap: anywhere; }
+/* menos vazio entre as partes: com a tela ampliada, um vazio grande parece fim de página */
+.beta-doc .bloco { padding: 1.75rem 0; }
+.beta-doc .guia-topo { padding-top: 3rem; }
+.beta-doc .bloco h2 { font-size: clamp(1.35rem, 3vw, 1.75rem); font-weight: 600; }
+.beta-doc .bloco h3 { font-size: 1.15rem; }
+.beta-doc .passos { gap: 0.9rem; }
+.beta-doc .lista { gap: 0.7rem; }
+.beta-doc .indice { margin-top: 1.5rem; }
+.beta-doc main a, .beta-doc .rodape-links a { color: var(--accent-light); text-decoration: underline; text-underline-offset: 0.2em; }
+.beta-doc .rodape-links a { min-height: 2.75rem; }
+.beta-doc .rodape-links a[aria-current="page"] { color: var(--fg); font-weight: 600; text-decoration-thickness: 3px; }
+
+/* o que ainda falta preencher: chama atenção pela cor e também pelo texto entre colchetes */
+.preencher { padding: 0.1em 0.35em; border-radius: 0.3rem; background: #FFE08A; color: #1E0E38; font-weight: 600;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; }

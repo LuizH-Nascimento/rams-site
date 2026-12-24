@@ -1,0 +1,6 @@
+RAMS-TRAVA-1
+canal: beta
+numero: 1
+minima: 1
+aviso: Nenhuma versão está parada.
+assinatura: MEYCIQDuDL0iBnULWHaEWVIafjLtQyiU4lTXhJpFhB9mOT3ekgIhAJujK88iaw92RPsONmJXQpTLKwvGbSgH+90ksyZp0JiY
