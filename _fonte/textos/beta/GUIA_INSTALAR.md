@@ -9,10 +9,10 @@ Os nomes dos menus mudam um pouco de uma marca de celular para outra. Se um nome
 - Você precisa de um celular Android 11 ou mais novo.
 - A beta é só para quem tem 18 anos ou mais.
 - Você precisa de uma conta Google para aceitar o convite.
-- O Hades é um arquivo grande. Em geral, tem 2,64 GB, ou seja, 2,64 gigabytes. Em celulares com 12 GB de memória ou mais, tem 3,49 GB.
+- O Hades é um arquivo grande. Em geral, tem 2,64 GB, ou seja, 2,64 gigabytes. Em celulares com 12 GB de memória RAM ou mais, tem 3,49 GB.
 - Baixe o Hades no Wi-Fi. Nos dados móveis, o download gasta o seu pacote.
-- Deixe uns 6 GB livres no celular. Se faltar espaço, o RAMS avisa antes de começar.
-- O Hades precisa de um celular com 4 GB de memória ou mais. Com menos, só os pedidos simples ao Hefesto funcionam, como criar um alarme, ligar a lanterna ou abrir um aplicativo.
+- Deixe uns 6 GB de espaço livre no celular. Se faltar espaço, o RAMS avisa antes de começar.
+- O Hades precisa de um celular com 6 GB de memória RAM ou mais. Com menos, o Hefesto funciona sem ele: cria alarme e timer, liga a lanterna, abre aplicativos e deixa mensagens prontas para você enviar.
 - Com o leitor de tela, você pode andar pelos títulos de cada página do RAMS.
 
 ## 1. O convite
@@ -38,7 +38,7 @@ Os nomes dos menus mudam um pouco de uma marca de celular para outra. Se um nome
 
 1. Abra o RAMS beta. Ele mostra três páginas, uma de cada vez.
 2. Nas duas primeiras, toque em Continuar.
-3. Se o celular tiver menos de 4 GB de memória, a segunda página se chama "O Hades não funciona neste celular". Os pedidos simples ao Hefesto continuam funcionando.
+3. Se o celular tiver menos de 6 GB de memória RAM, a segunda página se chama "O Hades não funciona neste celular". O Hefesto continua funcionando.
 4. A terceira traz as condições e a privacidade. Leia e, no fim, toque em "Tenho 18 anos ou mais e concordo".
 5. Se tocar em "Não concordo", o RAMS beta não abre. Nada é enviado nem apagado.
 6. Depois vem o aviso do Hefesto, que tem um aceite só dele.
@@ -64,7 +64,7 @@ O RAMS também pode abrir a tela do passo 2 para você. Procure o botão "Libera
 
 ## 5. Baixar o Hades
 
-Em celular com menos de 4 GB de memória, o RAMS não oferece o download, e o Hades não conversa. Pule para a parte 7, As primeiras tarefas.
+Em celular com menos de 6 GB de memória RAM, o RAMS não oferece o download, e o Hades não conversa. Pule para a parte 7, As primeiras tarefas.
 
 1. No Início, toque em "Baixar o Hades". O botão mostra o tamanho do arquivo.
 2. Use o Wi-Fi e deixe o download terminar.
