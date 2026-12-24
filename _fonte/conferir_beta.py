@@ -20,6 +20,7 @@ from html.parser import HTMLParser
 sys.dont_write_bytecode = True
 AQUI = pathlib.Path(__file__).resolve().parent
 SITE = AQUI.parent
+NO_AR = "https://luizh-nascimento.github.io/rams-site/"  # um link para o próprio site também tem de achar a página aqui
 
 
 def modulo(nome):
@@ -297,6 +298,8 @@ class Paginas(unittest.TestCase):
                 self.assertEqual(len(pag.ids), len(set(pag.ids)), "endereço repetido na página")
                 for destino, nome in pag.links:
                     self.assertTrue(nome.strip(), f"link sem nome: {destino}")
+                    if destino.startswith(NO_AR):
+                        destino = "../" + destino.removeprefix(NO_AR) + ("index.html" if destino.endswith("/") else "")
                     if destino.startswith("#"):
                         self.assertIn(destino[1:], pag.ids)
                     elif not re.match(r"(https://|mailto:)", destino):
