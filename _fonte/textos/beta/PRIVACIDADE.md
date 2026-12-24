@@ -2,6 +2,8 @@
 
 Versão 1, de 23 de dezembro de 2026. Vale para a beta do RAMS no celular.
 
+O formulário de testador, no site, tem uma página de privacidade própria: [Política de privacidade do site](https://luizh-nascimento.github.io/rams-site/privacidade/).
+
 As suas conversas, o que o Hades aprendeu sobre você e os seus ajustes ficam no seu celular.
 
 O RAMS usa a internet para baixar o Hades e para conferir se a versão ainda pode ser usada com segurança. Se você quiser, usa também para enviar um relatório.
