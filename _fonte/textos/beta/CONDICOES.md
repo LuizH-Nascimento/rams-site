@@ -21,7 +21,7 @@ No app, estas condições aparecem antes do primeiro uso. A sua escolha fica no 
 - O Hades é uma inteligência artificial que funciona dentro do seu celular. O RAMS não envia as suas conversas para a internet.
 - Ele pode errar, inventar ou entender mal. Confira antes de usar a resposta, ainda mais em saúde, dinheiro e leis.
 - Na primeira vez, você baixa o Hades, um arquivo grande que pede Wi-Fi.
-- O Hades precisa de um celular com 4 GB de memória ou mais. Com menos, só os pedidos simples ao Hefesto funcionam, como criar um alarme, ligar a lanterna ou abrir um aplicativo.
+- O Hades precisa de um celular com 6 GB de memória RAM ou mais. Com menos, o Hefesto funciona sem ele: cria alarme e timer, liga a lanterna, abre aplicativos e deixa mensagens prontas para você enviar.
 
 ## Quem responde pelo RAMS
 

@@ -12,7 +12,11 @@ A beta é gratuita. Ela ainda está em teste e pode mudar ou terminar. Quem cuid
 
 ## 3. Funciona no meu celular?
 
-Precisa ser um Android 11 ou mais novo. Não há versão para iPhone. O Hades precisa de um celular com 4 GB de memória ou mais. Com menos, só os pedidos simples ao Hefesto funcionam, como criar um alarme, ligar a lanterna ou abrir um aplicativo. Até agora, o RAMS foi testado em poucos celulares, e por isso a beta existe.
+Precisa ser um Android 11 ou mais novo. Não há versão para iPhone. Até agora, o RAMS foi testado em poucos celulares, e por isso a beta existe.
+
+O Hades precisa de um celular com 6 GB de memória RAM ou mais. A memória virtual, que alguns celulares somam, não conta. Com menos, o Hefesto funciona sem ele: cria alarme e timer, liga a lanterna, abre aplicativos e deixa mensagens prontas para você enviar.
+
+Na dúvida, instale: se o seu celular não servir para o Hades, o RAMS avisa na segunda página, antes de baixar o arquivo grande.
 
 ## 4. Precisa de internet?
 
@@ -20,7 +24,7 @@ Para baixar o Hades, sim, e de preferência no Wi-Fi. Depois disso, a conversa c
 
 ## 5. Quanto espaço ocupa?
 
-O Hades tem 2,64 GB na maioria dos celulares, ou 3,49 GB nos que têm 12 GB de memória ou mais. Deixe uns 6 GB livres. Se faltar espaço, o RAMS avisa antes de começar.
+O Hades tem 2,64 GB na maioria dos celulares, ou 3,49 GB nos que têm 12 GB de memória RAM ou mais. Deixe uns 6 GB de espaço livre. Se faltar espaço, o RAMS avisa antes de começar.
 
 ## 6. Alguém lê as minhas conversas?
 
@@ -51,7 +55,7 @@ Toque em PAUSA, no alto do RAMS. Tudo para na hora. Também dá para pausar pelo
 - Ligar o RAMS a um computador.
 - Ensinar tarefas novas, repetir receitas e o autoclique.
 - Agir em aplicativos de banco, pagamento e senhas, no navegador, na loja de aplicativos e nas configurações do celular.
-- O Hades em celulares com menos de 4 GB de memória.
+- O Hades em celulares com menos de 6 GB de memória RAM.
 - O Hades acertar sempre: ele pode errar, inventar ou entender mal.
 
 ## 13. Como conto um problema ou dou uma ideia?
