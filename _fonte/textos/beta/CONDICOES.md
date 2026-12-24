@@ -1,0 +1,97 @@
+# Condições de uso do RAMS beta
+
+Versão 1, de 23 de dezembro de 2026.
+
+Esta é uma beta: uma versão gratuita, ainda em teste, que pode falhar, mudar ou terminar.
+
+Ela é só para quem tem 18 anos ou mais.
+
+O que acontece com os seus dados está na página de Privacidade: [a preencher: link da página de Privacidade].
+
+No app, estas condições aparecem antes do primeiro uso. A sua escolha fica no fim delas: "Tenho 18 anos ou mais e concordo" ou "Não concordo".
+
+## O que é o RAMS
+
+- O RAMS é um ajudante que funciona dentro do seu celular, sem precisar de computador, de conta nem de cadastro.
+- O Hades conversa com você: responde perguntas, resume textos e ajuda a escrever.
+- O Hefesto faz tarefas quando você pede, como abrir um aplicativo, criar um alarme ou deixar uma mensagem pronta para você enviar.
+
+## O Hades pode errar
+
+- O Hades é uma inteligência artificial que funciona dentro do seu celular. O RAMS não envia as suas conversas para a internet.
+- Ele pode errar, inventar ou entender mal. Confira antes de usar a resposta, ainda mais em saúde, dinheiro e leis.
+- Na primeira vez, você baixa o Hades, um arquivo grande que pede Wi-Fi.
+- O Hades precisa de um celular com 4 GB de memória ou mais. Com menos, só os pedidos simples ao Hefesto funcionam, como criar um alarme, ligar a lanterna ou abrir um aplicativo.
+
+## Quem responde pelo RAMS
+
+- Responsável: [a preencher: nome completo].
+- Contato: [a preencher: e-mail do RAMS].
+
+## Como funciona o teste
+
+- O teste é gratuito e pode mudar ou terminar a qualquer momento. Uma versão nova pode tirar funções.
+- Se aparecer um problema sério, o app avisa e o Hefesto para até você atualizar. A conversa com o Hades continua.
+- Instale pelo link oficial e não repasse o arquivo de instalação. Assim todo mundo recebe os consertos.
+
+## Cuidado com o que você escreve e com as respostas
+
+- Não escreva senhas, códigos nem dados de banco. Em relatos e sugestões, também não escreva dados de saúde.
+- Não decida sobre remédio, tratamento, dinheiro ou justiça só com a resposta do Hades. Fale com quem entende do assunto.
+
+## Cuidado com golpes
+
+- Quem cuida do RAMS não liga para você, não pede senha nem código, não cobra nada e não pede para instalar outro aplicativo.
+- As versões novas chegam pelo Firebase, não por link no WhatsApp. Se alguém fizer diferente em nome do RAMS, é golpe.
+
+## O Hefesto em outros aplicativos
+
+No app, este aviso tem um aceite só dele, separado das condições.
+
+- Para abrir, tocar e escrever em outros aplicativos, o Hefesto precisa do serviço de acessibilidade do Android.
+- É opcional: sem ele, você conversa com o Hades do mesmo jeito.
+
+### O que ele lê, e quando
+
+- Com o serviço ligado, o RAMS sabe qual aplicativo está na frente. É assim que ele some em banco, pagamento e senhas.
+- O texto da tela ele só lê quando você pede, durante uma tarefa sua ou no modo só com fala.
+- Esse texto fica só na memória do celular e some no fim da tarefa ou em até 3 minutos. O RAMS não o envia para a internet.
+
+### O que ele faz
+
+- Antes de agir em outro aplicativo, ele mostra o que vai fazer e espera você tocar em Fazer. Alarme, timer e lanterna vão direto.
+- No Ditar, ele escreve no campo em que você está.
+- No modo só com fala, que só você liga, a sua voz vale como o toque.
+
+### O que fica com você
+
+- Ele para antes de Enviar, Pagar e Confirmar: esse toque é seu. Campos de senha ficam de fora.
+- O RAMS tenta reconhecer e bloquear aplicativos de banco, pagamento e senhas.
+- Nenhum bloqueio é perfeito, ainda mais com um aplicativo muito novo: não use o Hefesto com dinheiro.
+
+### O aviso do Android
+
+- Na hora de ligar, o Android mostra um aviso forte: diz que o RAMS poderá ver e controlar a tela.
+- O aviso é verdadeiro. Continue só se você confia no RAMS e instalou pelo link oficial.
+
+### Como parar e desligar
+
+- O botão PAUSA, no alto do RAMS, para tudo na hora.
+- Para desligar de vez, vá em Ajustes, Sobre o RAMS, e toque em Desligar o Hefesto.
+
+## Como sair
+
+- Desinstalar o RAMS apaga deste celular as conversas, os ajustes e o arquivo do Hades, e desliga o Hefesto.
+- O que já foi criado em outros aplicativos, como um alarme, continua lá.
+- Desinstalar não apaga os seus dados no Firebase. Para isso, escreva para o contato do RAMS. O Google apaga em até 180 dias.
+- Para apagar também a sua conta de testador no Firebase, veja "Como apagar" na página de Privacidade.
+
+## Seus direitos
+
+- Pela lei brasileira de proteção de dados, a LGPD, você pode pedir para ver, corrigir ou apagar o que enviou. Use o contato do RAMS.
+
+## Se algo der errado ou se o texto mudar
+
+- Nos Ajustes, toque em Relatar problema. Você vê o que vai junto, e é você quem envia.
+- Se estas condições mudarem, o app mostra o texto novo e pede o seu aceite outra vez.
+- Condições, versão 1, de 23 de dezembro de 2026.
