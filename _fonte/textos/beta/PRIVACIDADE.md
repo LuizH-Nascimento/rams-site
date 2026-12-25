@@ -79,7 +79,7 @@ Recusar todas não impede a conversa escrita com o Hades.
 
 - Uma conversa: no Início, toque em Conversas e apague a que quiser.
 - As notas: nos Ajustes, em "Notas guardadas no RAMS", toque em Ver as notas e em Apagar.
-- O que o Hades aprendeu: nos Ajustes, em "O que o Hades sabe sobre você", toque em Apagar em cada item. Para os exemplos do Gostei, toque em Apagar os exemplos.
+- O que o Hades aprendeu: nos Ajustes, em "O que o Hades sabe sobre você", toque em Apagar em cada item. Os exemplos do Gostei saem todos juntos, em Apagar os exemplos.
 - A lista do Hefesto: nos Ajustes, em "O que o Hefesto fez", toque em Ver a lista e em Apagar a lista.
 - Os dados de uso: nos Ajustes, desligue Ajudar a melhorar o RAMS. Isso apaga o que o app anotou e o que você escreveu para o relatório.
 - Um relatório que você já enviou: escreva para o contato do RAMS. Diga o apelido ou o identificador que aparece no começo do relatório.
