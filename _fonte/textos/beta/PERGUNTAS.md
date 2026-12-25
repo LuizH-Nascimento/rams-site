@@ -20,7 +20,7 @@ Na dúvida, instale: se o seu celular não servir para o Hades, o RAMS avisa na 
 
 ## 4. Precisa de internet?
 
-Para baixar o Hades, sim, e de preferência no Wi-Fi. Depois disso, a conversa com o Hades funciona dentro do celular. O RAMS também usa a internet uma vez por dia, no máximo, para saber se a versão ainda é segura. E usa para enviar um relatório, só se você quiser.
+Para baixar o Hades, sim, e de preferência no Wi-Fi. Sem Wi-Fi, o RAMS pergunta antes de usar os seus dados móveis. Depois disso, a conversa com o Hades funciona dentro do celular. O RAMS também usa a internet uma vez por dia, no máximo, para saber se a versão ainda é segura. E usa para enviar um relatório, só se você quiser.
 
 ## 5. Quanto espaço ocupa?
 

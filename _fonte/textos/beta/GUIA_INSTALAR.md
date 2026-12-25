@@ -67,10 +67,11 @@ O RAMS também pode abrir a tela do passo 2 para você. Procure o botão "Libera
 Em celular com menos de 6 GB de memória RAM, o RAMS não oferece o download, e o Hades não conversa. Pule para a parte 7, As primeiras tarefas.
 
 1. No Início, toque em "Baixar o Hades". O botão mostra o tamanho do arquivo.
-2. Use o Wi-Fi e deixe o download terminar.
-3. Se a internet cair, o que já veio fica guardado. Toque de novo para continuar.
-4. No fim, o RAMS confere se o arquivo veio inteiro.
-5. A primeira vez que o Hades abre pode demorar um pouco.
+2. Use o Wi-Fi e deixe o RAMS aberto até o download terminar. A tela fica acesa enquanto isso.
+3. Se o Wi-Fi cair, o RAMS para e guarda o que já veio. Com ele aberto, o download continua sozinho quando o Wi-Fi voltar. Se não continuar, toque em "Continuar download".
+4. Sem Wi-Fi, o RAMS pergunta antes de usar os seus dados móveis.
+5. No fim, o RAMS confere se o arquivo veio inteiro.
+6. A primeira vez que o Hades abre pode demorar um pouco.
 
 ## 6. A primeira conversa
 
