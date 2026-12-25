@@ -1,6 +1,6 @@
 # Condições de uso do RAMS beta
 
-Versão 1, de 23 de dezembro de 2026.
+Versão 1, de 24 de dezembro de 2026.
 
 Esta é uma beta: uma versão gratuita, ainda em teste, que pode falhar, mudar ou terminar.
 
@@ -94,4 +94,4 @@ No app, este aviso tem um aceite só dele, separado das condições.
 
 - Nos Ajustes, toque em Relatar problema. Você vê o que vai junto, e é você quem envia.
 - Se estas condições mudarem, o app mostra o texto novo e pede o seu aceite outra vez.
-- Condições, versão 1, de 23 de dezembro de 2026.
+- Condições, versão 1, de 24 de dezembro de 2026.

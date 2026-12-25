@@ -29,9 +29,9 @@
 <main id="conteudo" tabindex="-1">
   <div class="bloco guia-topo">
     <h1 id="titulo">Privacidade do RAMS beta</h1>
-    <p>Versão 1, de 23 de dezembro de 2026. Vale para a beta do RAMS no celular.</p>
+    <p>Versão 1, de 24 de dezembro de 2026. Vale para a beta do RAMS no celular.</p>
     <p>O formulário de testador, no site, tem uma página de privacidade própria: <a href="https://luizh-nascimento.github.io/rams-site/privacidade/">Política de privacidade do site</a>.</p>
-    <p>As suas conversas, o que o Hades aprendeu sobre você e os seus ajustes ficam no seu celular.</p>
+    <p>As suas conversas, as suas notas, o que o Hades aprendeu sobre você e os seus ajustes ficam no seu celular.</p>
     <p>O RAMS usa a internet para baixar o Hades e para conferir se a versão ainda pode ser usada com segurança. Se você quiser, usa também para enviar um relatório.</p>
     <p>O convite e a instalação passam pelo Firebase, do Google.</p>
     <nav aria-label="Partes desta página">
@@ -41,6 +41,7 @@
         <li><a href="#quando-o-rams-usa-a-internet">Quando o RAMS usa a internet</a></li>
         <li><a href="#a-sua-voz">A sua voz</a></li>
         <li><a href="#dados-de-uso-so-se-voce-quiser">Dados de uso, só se você quiser</a></li>
+        <li><a href="#quando-voce-relata-um-problema">Quando você relata um problema</a></li>
         <li><a href="#permissoes-todas-opcionais">Permissões, todas opcionais</a></li>
         <li><a href="#o-que-o-hefesto-le-e-quando">O que o Hefesto lê, e quando</a></li>
         <li><a href="#como-apagar">Como apagar</a></li>
@@ -61,9 +62,13 @@
   <section class="bloco">
     <h2 id="o-que-fica-no-seu-celular">O que fica no seu celular</h2>
     <ul class="lista">
-      <li>As conversas, o que o Hades aprendeu sobre você e os seus ajustes ficam neste celular. O RAMS não faz cópia deles na internet.</li>
-      <li>Você apaga uma conversa em Conversas, no Início, e o que o Hades aprendeu, nos Ajustes.</li>
+      <li>As conversas, as notas, o que o Hades aprendeu sobre você e os seus ajustes ficam neste celular. O RAMS não faz cópia deles na internet.</li>
+      <li>O RAMS não tem cópia de segurança. Se você desinstalar o app, trocar de celular ou perder o aparelho, não dá para recuperar o que estava no RAMS.</li>
+      <li>Você apaga uma conversa em Conversas, no Início. As notas e o que o Hades aprendeu, você apaga nos Ajustes.</li>
+      <li>Quando você toca em Gostei em uma resposta do Hades, a pergunta e a resposta ficam guardadas como exemplo. Apagar a conversa não apaga o exemplo.</li>
       <li>A lista do que o Hefesto fez também fica, por até 7 dias, sem o texto das mensagens nem nomes de contatos. Você apaga nos Ajustes.</li>
+      <li>Os nomes dos últimos erros do app ficam por até 7 dias, sem nada do que você escreveu. Eles só saem daqui em um relato que você mesmo manda.</li>
+      <li>Se você passar dias sem abrir o RAMS, o que venceu sai na próxima vez que ele abrir.</li>
     </ul>
   </section>
 
@@ -73,6 +78,7 @@
       <li>Para baixar o Hades, quando você toca em Baixar. O arquivo vem do GitHub ou do Hugging Face.</li>
       <li>Para enviar o relatório de uso, se você ligar essa opção e tocar em Enviar. Ele vai para o endereço do RAMS na Cloudflare.</li>
       <li>Para saber se esta versão ainda pode ser usada com segurança. No máximo uma vez por dia, o app lê um arquivo público no endereço do RAMS na Cloudflare. O pedido não leva nome, conta nem código deste celular.</li>
+      <li>Depois de instalado, o app só se conecta a esses três serviços: GitHub, Hugging Face e Cloudflare.</li>
       <li>O convite e a instalação passam pelo Firebase, do Google. Quem cuida do teste vê o e-mail do convite e o nome da conta Google que você usou para aceitar.</li>
       <li>O Firebase também guarda um código deste celular e a sua atividade no teste, como a data da última instalação.</li>
       <li>Como em qualquer site, esses serviços veem o endereço de internet da sua conexão. Eles são de empresas de fora do Brasil.</li>
@@ -85,6 +91,7 @@
       <li>O RAMS pede que a sua fala seja entendida no próprio celular e não guarda o áudio.</li>
       <li>Se você ligar Voz mais precisa, nos Ajustes, o serviço de voz do celular, em geral do Google, usa a internet.</li>
       <li>No modo só com fala, o microfone fica aberto, com um aviso na tela, até você encerrar ou passar um minuto sem falar.</li>
+      <li>Numa ligação, o RAMS fecha o microfone. No modo só com fala, ele volta a ouvir se a ligação acabar em menos de um minuto. Se ela durar mais, o modo termina.</li>
     </ul>
   </section>
 
@@ -92,9 +99,23 @@
     <h2 id="dados-de-uso-so-se-voce-quiser">Dados de uso, só se você quiser</h2>
     <ul class="lista">
       <li>Ajudar a melhorar o RAMS vem desligado.</li>
-      <li>Se você ligar, o app anota neste celular como ele está funcionando, sem conversas, voz, contatos nem telas.</li>
-      <li>Você vê tudo antes e decide se envia.</li>
+      <li>Se você ligar, o app anota neste celular como ele está funcionando, com um identificador sorteado, sem conversas, voz, contatos nem telas.</li>
+      <li>O relatório leva a versão do app e do Android, o modelo do celular e a faixa de memória.</li>
+      <li>Leva também o nível e a velocidade do Hades, os erros e quantas vezes você usou cada parte do app.</li>
+      <li>E leva o que você escreveu para ele: apelido, nota ao app, sugestões e pedido de treinamento. As notas que você guarda no RAMS não vão.</li>
+      <li>O app guarda só as anotações dos últimos 30 dias. O apelido e o pedido de treinamento ficam até você apagar.</li>
+      <li>Você pode ver tudo antes, e o relatório só sai quando você toca em Enviar.</li>
+      <li>Também dá para tocar em Compartilhar e escolher outro aplicativo para mandar.</li>
       <li>Para apagar um relatório que já enviou, escreva para o contato do RAMS.</li>
+    </ul>
+  </section>
+
+  <section class="bloco">
+    <h2 id="quando-voce-relata-um-problema">Quando você relata um problema</h2>
+    <ul class="lista">
+      <li>O relato leva o que você escreveu ou ditou. Vão junto a versão do RAMS, o modelo do celular e os nomes dos últimos erros, com dia e hora.</li>
+      <li>Você confere o texto inteiro antes. O seu aplicativo de e-mail abre com o relato pronto, e é você quem toca em Enviar.</li>
+      <li>Se preferir, copie o relato e mande por onde quiser.</li>
     </ul>
   </section>
 
@@ -122,9 +143,12 @@
     <h2 id="como-apagar">Como apagar</h2>
     <ul class="lista">
       <li>Uma conversa: no Início, toque em Conversas e apague a que quiser.</li>
-      <li>O que o Hades aprendeu: nos Ajustes, em &quot;O que o Hades sabe sobre você&quot;, toque em Apagar em cada item.</li>
-      <li>Um relatório que você já enviou: escreva para o contato do RAMS.</li>
-      <li>Tudo o que está no celular: desinstale o RAMS. Isso apaga as conversas, os ajustes e o arquivo do Hades, e desliga o Hefesto. O que já foi criado em outros aplicativos, como um alarme, continua lá.</li>
+      <li>As notas: nos Ajustes, em &quot;Notas guardadas no RAMS&quot;, toque em Ver as notas e em Apagar.</li>
+      <li>O que o Hades aprendeu: nos Ajustes, em &quot;O que o Hades sabe sobre você&quot;, toque em Apagar em cada item. Para os exemplos do Gostei, toque em Apagar os exemplos.</li>
+      <li>A lista do Hefesto: nos Ajustes, em &quot;O que o Hefesto fez&quot;, toque em Ver a lista e em Apagar a lista.</li>
+      <li>Os dados de uso: nos Ajustes, desligue Ajudar a melhorar o RAMS. Isso apaga o que o app anotou e o que você escreveu para o relatório.</li>
+      <li>Um relatório que você já enviou: escreva para o contato do RAMS. Diga o apelido ou o identificador que aparece no começo do relatório.</li>
+      <li>Tudo o que está no celular: desinstale o RAMS. Isso apaga as conversas, as notas, os ajustes e o arquivo do Hades, e desliga o Hefesto. O que já foi criado em outros aplicativos, como um alarme, continua lá.</li>
       <li>Os seus dados no Firebase: desinstalar não apaga esses dados. Para isso, escreva para o contato do RAMS. O Google apaga em até 180 dias.</li>
       <li>A sua conta de testador no Firebase: entre em <a href="https://appdistribution.firebase.google.com/">appdistribution.firebase.google.com</a> com a mesma conta Google, toque em &quot;<span lang="en">Manage account</span>&quot; e depois em &quot;<span lang="en">Delete account</span>&quot;. O site pode estar em inglês.</li>
     </ul>
@@ -141,7 +165,7 @@
     <h2 id="se-este-texto-mudar">Se este texto mudar</h2>
     <ul class="lista">
       <li>O app mostra o texto novo e pede o seu aceite outra vez.</li>
-      <li>Privacidade, versão 1, de 23 de dezembro de 2026.</li>
+      <li>Privacidade, versão 1, de 24 de dezembro de 2026.</li>
     </ul>
   </section>
 </main>
