@@ -12,8 +12,8 @@ O convite e a instalação passam pelo Firebase, do Google.
 
 ## Quem cuida dos seus dados
 
-- Responsável: [a preencher: nome completo].
-- Contato: [a preencher: e-mail do RAMS].
+- Responsável: Luiz Henrique de Barros Nascimento.
+- Contato: lh24nascimento@gmail.com.
 
 ## O que fica no seu celular
 
