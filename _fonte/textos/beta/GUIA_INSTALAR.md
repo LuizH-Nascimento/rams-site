@@ -9,7 +9,7 @@ Os nomes dos menus mudam um pouco de uma marca de celular para outra. Se um nome
 - Você precisa de um celular Android 11 ou mais novo.
 - A beta é só para quem tem 18 anos ou mais.
 - Você precisa de uma conta Google para aceitar o convite.
-- O Hades é um arquivo grande. Em geral, tem 2,64 GB, ou seja, 2,64 gigabytes. Em celulares com 12 GB de memória RAM ou mais, tem 3,49 GB.
+- O Hades é um arquivo grande. Tem 2,64 GB, ou seja, 2,64 gigabytes.
 - Baixe o Hades no Wi-Fi. Nos dados móveis, o download gasta o seu pacote.
 - Deixe uns 6 GB de espaço livre no celular. Se faltar espaço, o RAMS avisa antes de começar.
 - O Hades precisa de um celular com 6 GB de memória RAM ou mais. Com menos, o Hefesto funciona sem ele: cria alarme e timer, liga a lanterna, abre aplicativos e deixa mensagens prontas para você enviar.

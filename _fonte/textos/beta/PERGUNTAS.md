@@ -24,7 +24,7 @@ Para baixar o Hades, sim, e de preferência no Wi-Fi. Sem Wi-Fi, o RAMS pergunta
 
 ## 5. Quanto espaço ocupa?
 
-O Hades tem 2,64 GB na maioria dos celulares, ou 3,49 GB nos que têm 12 GB de memória RAM ou mais. Deixe uns 6 GB de espaço livre. Se faltar espaço, o RAMS avisa antes de começar.
+O Hades tem 2,64 GB. Deixe uns 6 GB de espaço livre. Se faltar espaço, o RAMS avisa antes de começar.
 
 ## 6. Alguém lê as minhas conversas?
 
