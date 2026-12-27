@@ -31,7 +31,7 @@ Os nomes dos menus mudam um pouco de uma marca de celular para outra. Se um nome
 2. O site pode oferecer o app App Tester, do Firebase. Ele é opcional.
 3. Na primeira vez, o Android pergunta se o navegador, ou o App Tester, pode instalar aplicativos. A opção se chama "Instalar apps desconhecidos". Permita só para ele e volte.
 4. Toque em Instalar.
-5. O Play Protect, do Google, pode bloquear apps que usam a acessibilidade e foram baixados pelo navegador. Se aparecer que o app foi bloqueado, não tente contornar. Avise pelo contato do RAMS: [a preencher: e-mail do RAMS].
+5. O Play Protect, do Google, pode bloquear apps que usam a acessibilidade e foram baixados pelo navegador. Se aparecer que o app foi bloqueado, não tente contornar. Avise pelo contato do RAMS: lh24nascimento@gmail.com.
 6. Instalado, o app aparece com o nome RAMS beta.
 
 ## 3. As boas-vindas

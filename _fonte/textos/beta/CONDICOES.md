@@ -6,7 +6,7 @@ Esta é uma beta: uma versão gratuita, ainda em teste, que pode falhar, mudar o
 
 Ela é só para quem tem 18 anos ou mais.
 
-O que acontece com os seus dados está na página de Privacidade: [a preencher: link da página de Privacidade].
+O que acontece com os seus dados está na página de Privacidade: [Privacidade do RAMS beta](https://luizh-nascimento.github.io/rams-site/beta-privacidade/).
 
 No app, estas condições aparecem antes do primeiro uso. A sua escolha fica no fim delas: "Tenho 18 anos ou mais e concordo" ou "Não concordo".
 
@@ -25,8 +25,8 @@ No app, estas condições aparecem antes do primeiro uso. A sua escolha fica no 
 
 ## Quem responde pelo RAMS
 
-- Responsável: [a preencher: nome completo].
-- Contato: [a preencher: e-mail do RAMS].
+- Responsável: Luiz Henrique de Barros Nascimento.
+- Contato: lh24nascimento@gmail.com.
 
 ## Como funciona o teste
 

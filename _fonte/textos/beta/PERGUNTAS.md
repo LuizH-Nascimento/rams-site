@@ -1,6 +1,6 @@
 # Perguntas sobre o RAMS beta
 
-Respostas curtas para quem não entende de tecnologia. Se a sua dúvida não estiver aqui, escreva para o contato do RAMS: [a preencher: e-mail do RAMS].
+Respostas curtas para quem não entende de tecnologia. Se a sua dúvida não estiver aqui, escreva para o contato do RAMS: lh24nascimento@gmail.com.
 
 ## 1. O que é o RAMS?
 
@@ -41,6 +41,8 @@ O Android pode fazer isso com aplicativos instalados fora da loja. Para liberar,
 ## 9. O RAMS mexe no meu banco ou no Pix?
 
 O RAMS tenta reconhecer e bloquear aplicativos de banco, pagamento e senhas. Nenhum bloqueio é perfeito, ainda mais com um aplicativo muito novo. Por isso, não use o Hefesto com dinheiro.
+
+[a preencher: rascunho de 27/12, falta o Luiz aprovar] Quando um aplicativo de banco ou pagamento abre, o Hefesto se desliga sozinho, porque há banco que recusa o Pix com ele ligado. Se o banco reclamar, feche e abra outra vez. Para ligar de novo, vá aos Ajustes do RAMS e toque em Ligar o serviço.
 
 ## 10. Ele manda mensagem sozinho?
 
