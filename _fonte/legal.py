@@ -8,7 +8,8 @@ Fatos conferidos no código em 20/12/2026:
 Se o app ou o recebedor mudarem, mude este texto junto.
 """
 
-ATUALIZADA = "20 de dezembro de 2026"
+PRIVACIDADE_DE = "27 de dezembro de 2026"  # saiu a promessa sobre o app de banco aberto
+TERMOS_DE = "20 de dezembro de 2026"
 
 PRIVACIDADE = [
     ("resumo", "Em resumo", [
@@ -57,7 +58,6 @@ PRIVACIDADE = [
               <li>Contatos, fotos e telas</li>
               <li>Localização</li>
               <li>Quais apps você abre</li>
-              <li>Nada enquanto um app de banco ou pagamento está aberto</li>
             </ul>
           </div>
         </div>""",
@@ -88,7 +88,7 @@ PRIVACIDADE = [
         "<p>O site e o recebedor só aceitam conexões seguras (HTTPS). O recebedor confere cada envio, recusa campos desconhecidos e limita a quantidade de envios. Nenhum sistema é perfeito; se acontecer um incidente que possa afetar você, isso será comunicado como a LGPD manda.</p>",
     ]),
     ("mudancas", "Mudanças nesta política", [
-        f"<p>Se o que é coletado mudar, esta página muda antes. A data da última atualização fica sempre no topo. Esta versão é de {ATUALIZADA}.</p>",
+        f"<p>Se o que é coletado mudar, esta página muda antes. A data da última atualização fica sempre no topo. Esta versão é de {PRIVACIDADE_DE}.</p>",
     ]),
 ]
 
@@ -112,7 +112,7 @@ TERMOS = [
         '<p>O que é coletado e como você exerce os seus direitos está na <a href="../privacidade/index.html">Política de privacidade</a>.</p>',
     ]),
     ("lei", "Lei aplicável", [
-        f"<p>Estes termos seguem a lei brasileira. Dúvidas: <a href='mailto:lh24nascimento@gmail.com'>lh24nascimento@gmail.com</a>. Versão de {ATUALIZADA}.</p>",
+        f"<p>Estes termos seguem a lei brasileira. Dúvidas: <a href='mailto:lh24nascimento@gmail.com'>lh24nascimento@gmail.com</a>. Versão de {TERMOS_DE}.</p>",
     ]),
 ]
 
@@ -123,7 +123,7 @@ def rodape_legal():
             '<a href="../termos/index.html">Termos do beta</a></nav>')
 
 
-def _pagina(e, versao, titulo, descricao, intro, secoes):
+def _pagina(e, versao, titulo, descricao, intro, secoes, atualizada):
     indice = "\n".join(f'      <li><a href="#{i}">{e(t)}</a></li>' for i, t, _ in secoes)
     corpo = "\n".join(
         f'  <section class="bloco" id="{i}" aria-labelledby="t-{i}">\n    <h2 id="t-{i}">{e(t)}</h2>\n    '
@@ -159,7 +159,7 @@ def _pagina(e, versao, titulo, descricao, intro, secoes):
 <main id="conteudo" tabindex="-1">
   <section class="bloco guia-topo" aria-labelledby="t-doc">
     <h1 id="t-doc">{e(titulo)}</h1>
-    <p class="atualizada">Atualizada em {ATUALIZADA}. Esta versão em português é a que vale.</p>
+    <p class="atualizada">Atualizada em {atualizada}. Esta versão em português é a que vale.</p>
     <p class="intro">{intro}</p>
     <nav aria-label="Partes deste documento">
       <ol class="indice">
@@ -184,11 +184,11 @@ def pagina_privacidade(e, versao):
     return _pagina(e, versao, "Política de privacidade",
                    "Que dados o RAMS beta coleta, para quê, por quanto tempo e como pedir acesso ou exclusão.",
                    "Este texto explica, de forma simples, que dados o site e o beta do RAMS coletam, para quê, por quanto tempo e como você controla tudo.",
-                   PRIVACIDADE)
+                   PRIVACIDADE, PRIVACIDADE_DE)
 
 
 def pagina_termos(e, versao):
     return _pagina(e, versao, "Termos do beta",
                    "Regras curtas para testar o RAMS beta.",
                    "Regras curtas para quem testa o RAMS. Ao usar o beta, você concorda com elas.",
-                   TERMOS)
+                   TERMOS, TERMOS_DE)
