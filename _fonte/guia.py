@@ -90,7 +90,6 @@ SECOES = [
               <li>Contatos, fotos e telas</li>
               <li>Localização</li>
               <li>Quais apps você abre</li>
-              <li>Nada enquanto um app de banco ou pagamento está aberto</li>
             </ul>
           </div>
         </div>""",
