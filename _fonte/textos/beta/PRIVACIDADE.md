@@ -30,6 +30,8 @@ O convite e a instalação passam pelo Firebase, do Google.
 - Do Hefesto que oferece ajuda, ficam neste celular quando ele ofereceu e em quais aplicativos você disse não.
 - Do aviso de site suspeito, fica só um código, sem o endereço, de cada site que você marcou como confiável ou que já teve aviso.
 - As fotos do scanner não vão para a galeria nem para a internet. O rascunho some quando você salva ou cancela. Se ficar esquecido, some na primeira vez que o app abrir depois de 24 horas. O PDF fica onde você escolher.
+- Quando o RAMS muda um documento, ele guarda uma cópia nova em Documentos, na pasta RAMS deste celular. O original não muda.
+- As medidas do Celular leve, como o espaço livre e a bateria, ficam só neste celular.
 
 ## Quando o RAMS usa a internet
 
@@ -42,6 +44,7 @@ O convite e a instalação passam pelo Firebase, do Google.
 - Como em qualquer site, esses serviços veem o endereço de internet da sua conexão. Eles são de empresas de fora do Brasil.
 - Para conferir um site suspeito, o RAMS não usa a internet: a lista de sites de golpe já vem no aplicativo, e o endereço não vai para ninguém.
 - O Filtro da internet é escolha sua, e quem liga é você, nas configurações do Android. Com ele ligado, o serviço que você escolheu, AdGuard ou Quad9, vê os nomes dos sites que este celular abre. Quem fala com ele é o Android, não o RAMS.
+- Os sites de música abrem no seu navegador, e valem as regras de cada um.
 
 ## A sua voz
 
@@ -71,8 +74,8 @@ O convite e a instalação passam pelo Firebase, do Google.
 
 ## Quando você compartilha com o RAMS
 
-- No Compartilhar de outros aplicativos aparecem estas entradas do RAMS: "Isso é golpe?" e "Me explica fácil".
-- O RAMS só recebe o texto que você mandar por ali.
+- No Compartilhar de outros aplicativos aparecem estas entradas do RAMS: "Isso é golpe?", "Me explica fácil" e "Editar com o Hefesto".
+- O RAMS só recebe o arquivo ou o texto que você mandar por ali.
 
 ## Permissões, todas opcionais
 
@@ -83,6 +86,10 @@ Recusar todas não impede a conversa escrita com o Hades.
 - Notificações: para os avisos do RAMS, como o do timer.
 - Acessibilidade: para o Hefesto agir em outros aplicativos. Ela tem um aviso e um aceite só dela.
 - Câmera: para digitalizar um documento ou ler um texto, só quando você abre o scanner.
+- Músicas: para achar e tocar os arquivos de som deste celular.
+- Fotos e vídeos: para achar um arquivo pelo dia, pela pasta ou pelo nome, quando você pede.
+- Agenda: para ler os seus compromissos no Meu dia. O RAMS só lê, não muda nada.
+- Uso de aplicativos: para dizer quais aplicativos estão parados há meses. Você liga numa tela do Android.
 
 ## O que o Hefesto lê, e quando
 
