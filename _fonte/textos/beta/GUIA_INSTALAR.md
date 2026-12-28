@@ -80,12 +80,15 @@ Em celular com menos de 6 GB de memória RAM, o RAMS não oferece o download, e 
 3. Para falar em vez de escrever, toque no microfone e permita o uso do microfone.
 4. Se o celular avisar que o português não está baixado no reconhecimento de voz, siga o aviso do RAMS para baixar.
 5. O Hades pode errar. Confira as respostas, ainda mais em saúde, dinheiro e leis.
+6. As respostas aparecem escritas. Para ouvir também, ligue "Quer ouvir as respostas?", no Início, ou "O Hades fala as respostas", nos Ajustes. Com o leitor de tela ligado, quem lê é ele.
 
 ## 7. As primeiras tarefas
 
 1. Diga ou escreva "me acorda às 7". O alarme é criado direto.
 2. Escreva "abre o relógio". Aparece o cartão "Plano do Hefesto: como vou fazer", com os botões Fazer e Não. Nada acontece antes do Fazer.
 3. Com o Hefesto ligado, peça uma mensagem no WhatsApp. O RAMS deixa o texto escrito e para antes de Enviar. Esse toque é seu.
+4. No Início, o cartão Comece por aqui tem três coisas que já funcionam sem o Hades: conferir um golpe de exemplo, pôr um timer de 1 minuto e anotar onde você guardou uma coisa.
+5. A aba Funções mostra as outras ajudas.
 
 ## 8. Se travar ou der errado
 
@@ -95,7 +98,7 @@ Em celular com menos de 6 GB de memória RAM, o RAMS não oferece o download, e 
 4. Para tirar a pausa, o celular pede a senha da tela ou a digital. Se o seu celular não tem senha de tela, crie uma nas configurações.
 5. Se o RAMS não responder, abra as Configurações do celular, toque em Apps, depois em RAMS beta, e toque em "Forçar parada".
 6. Para desligar o Hefesto de vez, abra o RAMS e vá em Ajustes, Sobre o RAMS, Desligar o Hefesto.
-7. Para contar o problema, vá em Ajustes, Sobre o RAMS, Relatar problema. Você vê o texto inteiro e decide se envia.
+7. Para contar o problema, toque em Relatar problema, no menu do Hefesto ou nos Ajustes, em Sobre o RAMS. Você fala ou escreve, vê o texto inteiro e decide se envia.
 8. Se o app avisar que esta versão tem um problema sério, o Hefesto fica parado até você atualizar. A conversa com o Hades continua.
 9. As versões novas chegam por e-mail do Firebase. Instale sempre pelo e-mail do Firebase ou pelo App Tester.
 

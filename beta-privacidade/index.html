@@ -29,7 +29,7 @@
 <main id="conteudo" tabindex="-1">
   <div class="bloco guia-topo">
     <h1 id="titulo">Privacidade do RAMS beta</h1>
-    <p>Versão 1, de 24 de dezembro de 2026. Vale para a beta do RAMS no celular.</p>
+    <p>Versão 2, de 29 de dezembro de 2026. Vale para a beta do RAMS no celular.</p>
     <p>O formulário de testador, no site, tem uma página de privacidade própria: <a href="https://luizh-nascimento.github.io/rams-site/privacidade/">Política de privacidade do site</a>.</p>
     <p>As suas conversas, as suas notas, o que o Hades aprendeu sobre você e os seus ajustes ficam no seu celular.</p>
     <p>O RAMS usa a internet para baixar o Hades e para conferir se a versão ainda pode ser usada com segurança. Se você quiser, usa também para enviar um relatório.</p>
@@ -42,6 +42,7 @@
         <li><a href="#a-sua-voz">A sua voz</a></li>
         <li><a href="#dados-de-uso-so-se-voce-quiser">Dados de uso, só se você quiser</a></li>
         <li><a href="#quando-voce-relata-um-problema">Quando você relata um problema</a></li>
+        <li><a href="#quando-voce-compartilha-com-o-rams">Quando você compartilha com o RAMS</a></li>
         <li><a href="#permissoes-todas-opcionais">Permissões, todas opcionais</a></li>
         <li><a href="#o-que-o-hefesto-le-e-quando">O que o Hefesto lê, e quando</a></li>
         <li><a href="#como-apagar">Como apagar</a></li>
@@ -69,6 +70,12 @@
       <li>A lista do que o Hefesto fez também fica, por até 7 dias, sem o texto das mensagens nem nomes de contatos. Você apaga nos Ajustes.</li>
       <li>Os nomes dos últimos erros do app ficam por até 7 dias, sem nada do que você escreveu. Eles só saem daqui em um relato que você mesmo manda.</li>
       <li>Se você passar dias sem abrir o RAMS, o que venceu sai na próxima vez que ele abrir.</li>
+      <li>O que você anota no &quot;Onde guardei?&quot; e na Lista de compras fica neste celular até você apagar, na página de cada um.</li>
+      <li>A mensagem que você confere no &quot;Isso é golpe?&quot; fica só na memória e some quando você fecha a página. O RAMS não abre os links dela.</li>
+      <li>O texto do &quot;Me explica fácil&quot; é lido pelo Hades neste celular. Ele fica só na memória e some quando você fecha a página.</li>
+      <li>Do Hefesto que oferece ajuda, ficam neste celular quando ele ofereceu e em quais aplicativos você disse não.</li>
+      <li>Do aviso de site suspeito, fica só um código, sem o endereço, de cada site que você marcou como confiável ou que já teve aviso.</li>
+      <li>As fotos do scanner não vão para a galeria nem para a internet. O rascunho some quando você salva ou cancela. Se ficar esquecido, some na primeira vez que o app abrir depois de 24 horas. O PDF fica onde você escolher.</li>
     </ul>
   </section>
 
@@ -82,6 +89,8 @@
       <li>O convite e a instalação passam pelo Firebase, do Google. Quem cuida do teste vê o e-mail do convite e o nome da conta Google que você usou para aceitar.</li>
       <li>O Firebase também guarda um código deste celular e a sua atividade no teste, como a data da última instalação.</li>
       <li>Como em qualquer site, esses serviços veem o endereço de internet da sua conexão. Eles são de empresas de fora do Brasil.</li>
+      <li>Para conferir um site suspeito, o RAMS não usa a internet: a lista de sites de golpe já vem no aplicativo, e o endereço não vai para ninguém.</li>
+      <li>O Filtro da internet é escolha sua, e quem liga é você, nas configurações do Android. Com ele ligado, o serviço que você escolheu, AdGuard ou Quad9, vê os nomes dos sites que este celular abre. Quem fala com ele é o Android, não o RAMS.</li>
     </ul>
   </section>
 
@@ -101,7 +110,8 @@
       <li>Ajudar a melhorar o RAMS vem desligado.</li>
       <li>Se você ligar, o app anota neste celular como ele está funcionando, com um identificador sorteado, sem conversas, voz, contatos nem telas.</li>
       <li>O relatório leva a versão do app e do Android, o modelo do celular e a faixa de memória.</li>
-      <li>Leva também o nível e a velocidade do Hades, os erros e quantas vezes você usou cada parte do app.</li>
+      <li>Leva também o nível e a velocidade do Hades, os erros e quantas vezes você usou cada parte do app. Se o Android fechou o RAMS no meio do uso, leva o motivo.</li>
+      <li>Das ofertas de ajuda do Hefesto, leva o tipo, quantas foram e quantas você aceitou ou recusou. Não leva em qual aplicativo nem em qual site.</li>
       <li>E leva o que você escreveu para ele: apelido, nota ao app, sugestões e pedido de treinamento. As notas que você guarda no RAMS não vão.</li>
       <li>O app guarda só as anotações dos últimos 30 dias. O apelido e o pedido de treinamento ficam até você apagar.</li>
       <li>Você pode ver tudo antes, e o relatório só sai quando você toca em Enviar.</li>
@@ -120,6 +130,14 @@
   </section>
 
   <section class="bloco">
+    <h2 id="quando-voce-compartilha-com-o-rams">Quando você compartilha com o RAMS</h2>
+    <ul class="lista">
+      <li>No Compartilhar de outros aplicativos aparecem estas entradas do RAMS: &quot;Isso é golpe?&quot; e &quot;Me explica fácil&quot;.</li>
+      <li>O RAMS só recebe o texto que você mandar por ali.</li>
+    </ul>
+  </section>
+
+  <section class="bloco">
     <h2 id="permissoes-todas-opcionais">Permissões, todas opcionais</h2>
     <p>Recusar todas não impede a conversa escrita com o Hades.</p>
     <ul class="lista">
@@ -127,6 +145,7 @@
       <li>Contatos: para achar a pessoa que você citou numa mensagem ou ligação.</li>
       <li>Notificações: para os avisos do RAMS, como o do timer.</li>
       <li>Acessibilidade: para o Hefesto agir em outros aplicativos. Ela tem um aviso e um aceite só dela.</li>
+      <li>Câmera: para digitalizar um documento ou ler um texto, só quando você abre o scanner.</li>
     </ul>
   </section>
 
@@ -134,8 +153,10 @@
     <h2 id="o-que-o-hefesto-le-e-quando">O que o Hefesto lê, e quando</h2>
     <ul class="lista">
       <li>Com o serviço de acessibilidade ligado, o RAMS sabe qual aplicativo está na frente. É assim que ele some em banco, pagamento e senhas.</li>
-      <li>O texto da tela ele só lê quando você pede, durante uma tarefa sua ou no modo só com fala.</li>
+      <li>O texto da tela ele lê quando você pede, durante uma tarefa sua, no modo só com fala ou, se você ligar, para oferecer ajuda.</li>
       <li>Esse texto fica só na memória do celular e some no fim da tarefa ou em até 3 minutos. O RAMS não o envia para a internet.</li>
+      <li>Hefesto oferece ajuda vem desligado. Se você ligar, ele lê o texto da tela quando você troca de aplicativo ou de janela, para saber quando ajudar. Em aplicativo de banco, senha ou pagamento, ele não lê. Você desliga nos Ajustes.</li>
+      <li>O aviso de site suspeito vem desligado. Se você ligar, ele lê o nome do site na barra do Chrome e confere neste celular. Ele não lê a página, não lê nada na guia anônima e não guarda por onde você andou.</li>
     </ul>
   </section>
 
@@ -146,11 +167,14 @@
       <li>As notas: nos Ajustes, em &quot;Notas guardadas no RAMS&quot;, toque em Ver as notas e em Apagar.</li>
       <li>O que o Hades aprendeu: nos Ajustes, em &quot;O que o Hades sabe sobre você&quot;, toque em Apagar em cada item. Os exemplos do Gostei saem todos juntos, em Apagar os exemplos.</li>
       <li>A lista do Hefesto: nos Ajustes, em &quot;O que o Hefesto fez&quot;, toque em Ver a lista e em Apagar a lista.</li>
+      <li>Os sites confiáveis: em Funções, &quot;Isso é golpe?&quot;, toque em Esquecer os sites confiáveis.</li>
+      <li>O &quot;Onde guardei?&quot; e a Lista de compras: em Funções, abra a página e toque em Apagar tudo.</li>
       <li>Os dados de uso: nos Ajustes, desligue Ajudar a melhorar o RAMS. Isso apaga o que o app anotou e o que você escreveu para o relatório.</li>
       <li>Um relatório que você já enviou: escreva para o contato do RAMS. Diga o apelido ou o identificador que aparece no começo do relatório.</li>
-      <li>Tudo o que está no celular: desinstale o RAMS. Isso apaga as conversas, as notas, os ajustes e o arquivo do Hades, e desliga o Hefesto. O que já foi criado em outros aplicativos, como um alarme, continua lá.</li>
+      <li>Tudo o que está no celular: desinstale o RAMS. Isso apaga as conversas, as notas, as listas, os ajustes e o arquivo do Hades, e desliga o Hefesto. O que já foi criado em outros aplicativos, como um alarme, continua lá.</li>
       <li>Os seus dados no Firebase: desinstalar não apaga esses dados. Para isso, escreva para o contato do RAMS. O Google apaga em até 180 dias.</li>
       <li>A sua conta de testador no Firebase: entre em <a href="https://appdistribution.firebase.google.com/">appdistribution.firebase.google.com</a> com a mesma conta Google, toque em &quot;<span lang="en">Manage account</span>&quot; e depois em &quot;<span lang="en">Delete account</span>&quot;. O site pode estar em inglês.</li>
+      <li>O Filtro da internet fica no Android e continua ligado depois de desinstalar o RAMS. Desligue antes: em Funções, Filtro da internet, toque em &quot;Como desligar o filtro&quot;.</li>
     </ul>
   </section>
 
@@ -165,7 +189,7 @@
     <h2 id="se-este-texto-mudar">Se este texto mudar</h2>
     <ul class="lista">
       <li>O app mostra o texto novo e pede o seu aceite outra vez.</li>
-      <li>Privacidade, versão 1, de 24 de dezembro de 2026.</li>
+      <li>Privacidade, versão 2, de 29 de dezembro de 2026.</li>
     </ul>
   </section>
 </main>
