@@ -14,7 +14,7 @@ A beta é gratuita. Ela ainda está em teste e pode mudar ou terminar. Quem cuid
 
 Precisa ser um Android 11 ou mais novo. Não há versão para iPhone. Até agora, o RAMS foi testado em poucos celulares, e por isso a beta existe.
 
-O Hades precisa de um celular com 6 GB de memória RAM ou mais. A memória virtual, que alguns celulares somam, não conta. Com menos, o Hefesto funciona sem ele: cria alarme e timer, liga a lanterna, abre aplicativos e deixa mensagens prontas para você enviar.
+O Hades precisa de um celular com 6 GB de memória RAM ou mais. A memória virtual, que alguns celulares somam, não conta. Com menos, o Hefesto funciona sem ele: cria alarme e timer, liga a lanterna, abre aplicativos e deixa mensagens prontas para você enviar. As ajudas da aba Funções também funcionam, menos o Me explica fácil.
 
 Na dúvida, instale: se o seu celular não servir para o Hades, o RAMS avisa na segunda página, antes de baixar o arquivo grande.
 
@@ -62,7 +62,7 @@ Toque em PAUSA, no alto do RAMS. Tudo para na hora. Também dá para pausar pelo
 
 ## 13. Como conto um problema ou dou uma ideia?
 
-Nos Ajustes do RAMS, entre em Sobre o RAMS e toque em Relatar problema. Você vê o texto inteiro e decide se envia. Não escreva senhas, códigos, dados de banco nem dados de saúde.
+Toque em Relatar problema, no menu do Hefesto ou nos Ajustes do RAMS, em Sobre o RAMS. Você fala ou escreve, vê o texto inteiro e decide se envia. Não escreva senhas, códigos, dados de banco nem dados de saúde.
 
 ## 14. Recebi uma mensagem em nome do RAMS pedindo senha. E agora?
 
@@ -71,3 +71,31 @@ Nos Ajustes do RAMS, entre em Sobre o RAMS e toque em Relatar problema. Você v�
 ## 15. Como saio do teste e apago tudo?
 
 Desinstale o RAMS beta. Isso apaga do celular as conversas, os ajustes e o arquivo do Hades. Os alarmes já criados continuam no Relógio. Desinstalar não apaga os seus dados no Firebase: para isso, escreva para o contato do RAMS. Para apagar a conta de testador, siga a parte 9, Como sair, do guia de instalação.
+
+## 16. Por que o Hades não fala?
+
+A voz vem desligada, e as respostas aparecem escritas. Para ouvir, vá aos Ajustes e ligue "O Hades fala as respostas". Com o leitor de tela ligado, quem lê é ele.
+
+## 17. O "Isso é golpe?" acerta sempre?
+
+Não. Ele procura sinais que os golpes costumam ter. Às vezes deixa passar um golpe, e às vezes desconfia de uma mensagem honesta. Ele não diz que uma mensagem é segura.
+
+## 18. O RAMS avisa se um site for de golpe?
+
+Se você ligar, avisa no Chrome. O Hefesto lê só o nome do site e confere no próprio celular. Se desconfiar, ele bate o martelo e brilha: toque nele para ver o motivo. Ele pode errar, e um site sem aviso ainda pode ser falso. Para ligar, vá em Funções e em "Isso é golpe?".
+
+## 19. O Hefesto bateu e brilhou. O que é isso?
+
+Ele está oferecendo ajuda. Toque nele para ver. Se você não tocar, ele para sozinho. Isso vem desligado, e você muda nos Ajustes, em Hefesto oferece ajuda.
+
+## 20. O que é o Filtro da internet?
+
+É um endereço que você cola nas configurações do Android. Ele bloqueia anúncios, sites de golpe ou conteúdo adulto no celular inteiro. É de graça e é de outra empresa, que passa a ver os nomes dos sites. Ele não pega tudo. Para tirar, siga os passos de desligar na mesma página.
+
+## 21. O que é o Modo simples?
+
+É o Início com letra grande e poucos botões, bom para pais e avós. Ligue em Funções, Modo simples. Para sair, toque duas vezes em Sair do modo simples.
+
+## 22. O que vai no relatório de uso?
+
+Ele só existe se você ligar Ajudar a melhorar o RAMS. Vai quantas vezes cada parte foi usada, a velocidade do Hades, os erros e o que você escreveu para o relatório. Não vão conversas, telas, sites, contatos nem o lugar onde você está. Você vê tudo antes de enviar.

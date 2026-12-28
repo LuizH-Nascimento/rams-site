@@ -12,7 +12,8 @@ import unicodedata
 
 AQUI = pathlib.Path(__file__).resolve().parent
 TEXTOS = AQUI / "textos" / "beta"
-ORIGEM = pathlib.Path(r"D:\Rams\Saidas\Beta\textos")
+# Versão 2 (28/12): enquanto o Luiz não aprova, ela fica à parte. Aprovou: copie para D:\Rams\Saidas\Beta\textos e volte este endereço.
+ORIGEM = pathlib.Path(r"D:\Rams\Saidas\Beta\textos_cand2\pronto")
 
 # arquivo do texto, pasta da página, nome curto no rodapé, descrição para a aba e para quem compartilha
 PAGINAS = [
