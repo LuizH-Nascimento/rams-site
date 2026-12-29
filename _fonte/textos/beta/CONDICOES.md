@@ -40,7 +40,7 @@ No app, estas condições aparecem antes do primeiro uso. A sua escolha fica no 
 - Não escreva senhas, códigos nem dados de banco. Em relatos e sugestões, também não escreva dados de saúde.
 - Não decida sobre remédio, tratamento, dinheiro ou justiça só com a resposta do Hades. Fale com quem entende do assunto.
 - O "Me explica fácil" pode errar e não substitui advogado, médico nem farmacêutico. Antes de assinar, pagar ou tomar um remédio, confira no texto original.
-- "O que é isto?" lê textos e pode errar. Remédio: confira a dose com o farmacêutico ou o médico.
+- "O que é isto?" lê textos e pode errar. Dose de remédio ele não lê: confira na caixa com o farmacêutico ou o médico.
 
 ## Cuidado com golpes
 
