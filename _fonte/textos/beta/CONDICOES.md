@@ -1,6 +1,6 @@
 # Condições de uso do RAMS beta
 
-Versão 2, de 29 de dezembro de 2026.
+Versão 3, de 30 de dezembro de 2026.
 
 Esta é uma beta: uma versão gratuita, ainda em teste, que pode falhar, mudar ou terminar.
 
@@ -41,6 +41,7 @@ No app, estas condições aparecem antes do primeiro uso. A sua escolha fica no 
 - Não decida sobre remédio, tratamento, dinheiro ou justiça só com a resposta do Hades. Fale com quem entende do assunto.
 - O "Me explica fácil" pode errar e não substitui advogado, médico nem farmacêutico. Antes de assinar, pagar ou tomar um remédio, confira no texto original.
 - "O que é isto?" lê textos e pode errar. Dose de remédio ele não lê: confira na caixa com o farmacêutico ou o médico.
+- "Ler em voz alta", no scanner, "Me explica fácil" e "Resumir a tela" também tentam deixar a dose de fora, mas isso pode falhar. Confira no papel ou na caixa.
 
 ## Cuidado com golpes
 
@@ -102,4 +103,4 @@ No app, este aviso tem um aceite só dele, separado das condições.
 
 - No menu do Hefesto ou nos Ajustes, toque em Relatar problema. Você fala ou escreve, vê o que vai junto, e é você quem envia.
 - Se estas condições mudarem, o app mostra o texto novo e pede o seu aceite outra vez.
-- Condições, versão 2, de 29 de dezembro de 2026.
+- Condições, versão 3, de 30 de dezembro de 2026.
