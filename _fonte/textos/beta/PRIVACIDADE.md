@@ -1,6 +1,6 @@
 # Privacidade do RAMS beta
 
-Versão 2, de 29 de dezembro de 2026. Vale para a beta do RAMS no celular.
+Versão 3, de 30 de dezembro de 2026. Vale para a beta do RAMS no celular.
 
 O formulário de testador, no site, tem uma página de privacidade própria: [Política de privacidade do site](https://luizh-nascimento.github.io/rams-site/privacidade/).
 
@@ -28,7 +28,7 @@ O convite e a instalação passam pelo Firebase, do Google.
 - A mensagem que você confere no "Isso é golpe?" fica só na memória e some quando você fecha a página. O RAMS não abre os links dela.
 - O texto do "Me explica fácil" é lido pelo Hades neste celular. Ele fica só na memória e some quando você fecha a página.
 - Do Hefesto que oferece ajuda, ficam neste celular quando ele ofereceu e em quais aplicativos você disse não.
-- Do aviso de site suspeito, fica só um código, sem o endereço, de cada site que você marcou como confiável ou que já teve aviso.
+- Do aviso de site suspeito, fica só um código, sem o endereço, de cada site que você marcou como confiável ou que já teve aviso. Dos sites com aviso, ficam também quantas vezes o RAMS avisou e em que dia.
 - As fotos do scanner não vão para a galeria nem para a internet. O rascunho some quando você salva ou cancela. Se ficar esquecido, some na primeira vez que o app abrir depois de 24 horas. O PDF fica onde você escolher.
 - Quando o RAMS muda um documento, ele guarda uma cópia nova em Documentos, na pasta RAMS deste celular. O original não muda.
 - As medidas do Celular leve, como o espaço livre e a bateria, ficam só neste celular.
@@ -89,7 +89,7 @@ Recusar todas não impede a conversa escrita com o Hades.
 - Músicas: para achar e tocar os arquivos de som deste celular.
 - Fotos e vídeos: para achar um arquivo pelo dia, pela pasta ou pelo nome, quando você pede.
 - Agenda: para ler os seus compromissos no Meu dia. O RAMS só lê, não muda nada.
-- Uso de aplicativos: para dizer quais aplicativos estão parados há meses. Você liga numa tela do Android.
+- Uso de aplicativos: para lembrar de religar o Hefesto depois do banco e dizer quais aplicativos estão parados há meses ou pesam mais. O RAMS vê quais você abriu e quando, e não o que está dentro deles. Isso fica no celular. Você liga numa tela do Android.
 
 ## O que o Hefesto lê, e quando
 
@@ -121,4 +121,4 @@ Recusar todas não impede a conversa escrita com o Hades.
 ## Se este texto mudar
 
 - O app mostra o texto novo e pede o seu aceite outra vez.
-- Privacidade, versão 2, de 29 de dezembro de 2026.
+- Privacidade, versão 3, de 30 de dezembro de 2026.

@@ -12,8 +12,8 @@ import unicodedata
 
 AQUI = pathlib.Path(__file__).resolve().parent
 TEXTOS = AQUI / "textos" / "beta"
-# Versão 2 (28/12): enquanto o Luiz não aprova, ela fica à parte. Aprovou: copie para D:\Rams\Saidas\Beta\textos e volte este endereço.
-ORIGEM = pathlib.Path(r"D:\Rams\Saidas\Beta\textos_cand2\pronto")
+# Versão 3 (30/12): só no PC até o Luiz aprovar. No ar está a versão 2, de textos_cand2. Quem gera a versão 3 é o textos_v3\versao3.py.
+ORIGEM = pathlib.Path(r"D:\Rams\Saidas\Beta\textos_v3\pronto")
 
 # arquivo do texto, pasta da página, nome curto no rodapé, descrição para a aba e para quem compartilha
 PAGINAS = [

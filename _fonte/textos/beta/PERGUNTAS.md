@@ -42,7 +42,7 @@ O Android pode fazer isso com aplicativos instalados fora da loja. Para liberar,
 
 O RAMS tenta reconhecer e bloquear aplicativos de banco, pagamento e senhas. Nenhum bloqueio é perfeito, ainda mais com um aplicativo muito novo. Por isso, não use o Hefesto com dinheiro.
 
-Quando um aplicativo de banco ou pagamento abre, o Hefesto se desliga sozinho, porque há banco que recusa o Pix com ele ligado. Se o banco reclamar, feche e abra outra vez. Para ligar de novo, vá aos Ajustes do RAMS e toque em Ligar o serviço.
+Quando um aplicativo de banco ou pagamento abre, o Hefesto se desliga sozinho, porque há banco que recusa o Pix com ele ligado. Se o banco reclamar, feche e abra outra vez. Depois, uma notificação lembra você de ligar o Hefesto de novo. No Início do RAMS, toque em Ligar o Hefesto. Nos Ajustes, o botão é Ligar o serviço.
 
 ## 10. Ele manda mensagem sozinho?
 
