@@ -516,6 +516,11 @@ def main():
         destino.parent.mkdir(exist_ok=True)
         destino.write_text(pagina(t, cod, pasta, sigla, nome, bandeira), encoding="utf-8", newline="\n")
         print(f"ok {cod} -> {destino.relative_to(SITE)}")
+    # mapa para os buscadores: só as páginas públicas (as do beta e o guia são noindex e ficam fora)
+    paginas = [p + "/" if p else "" for _, p, _, _, _ in IDIOMAS] + ["privacidade/", "termos/"]
+    urls = "".join(f"  <url><loc>https://luizh-nascimento.github.io/rams-site/{p}</loc></url>\n" for p in paginas)
+    (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+        f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n', encoding="utf-8", newline="\n")
     # guia do testador: só pt-BR, sem link no menu e fora da busca (noindex)
     import importlib.util
     spec = importlib.util.spec_from_file_location("guia", AQUI / "guia.py")
