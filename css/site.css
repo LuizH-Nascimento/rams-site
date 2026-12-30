@@ -240,8 +240,8 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem); }
   .topo { gap: 0.25rem; }
   .topo nav { width: 100%; margin-inline-start: 0; order: 2; }
   .idioma { margin-inline-start: auto; order: 1; }
-  .topo nav ul { justify-content: space-between; }
-  .topo nav a { padding: 0 0.6rem; }
+  .topo nav ul { justify-content: space-between; gap: 0; }
+  .topo nav a { padding: 0 0.15rem; }
   /* no celular o menu rola junto com a página: com 5 itens ele pode ocupar 2 linhas e cobriria os títulos */
   .topo { position: static; }
   html { scroll-padding-top: 1rem; }
@@ -358,6 +358,7 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem); }
   position: fixed; z-index: 40; inset-inline-end: max(1rem, env(safe-area-inset-right));
   bottom: max(1rem, env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: flex-end; gap: 0.75rem; }
 .hefesto[hidden], .hef-painel[hidden] { display: none; }
+.hefesto.no-topo { visibility: hidden; }
 .hef-bolha { width: 7rem; height: 7rem; padding: 0; border: 0; border-radius: 50%; cursor: pointer; background: none;
   filter: drop-shadow(0 6px 14px rgb(0 0 0 / 0.55)); transform-origin: 50% 85%; }
 .hef-bolha { position: relative; }

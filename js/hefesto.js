@@ -73,6 +73,15 @@
   bolha.addEventListener("pointerenter", baixaTira);
   bolha.addEventListener("focus", baixaTira);
 
+  // No celular o balão cobria o texto da primeira tela: só aparece depois que a pessoa rola um pouco.
+  var estreito = window.matchMedia("(max-width: 48rem)");
+  function lugar() {
+    caixa.classList.toggle("no-topo", estreito.matches && window.scrollY < window.innerHeight * 0.4 && !aberto());
+  }
+  window.addEventListener("scroll", lugar, { passive: true });
+  window.addEventListener("resize", lugar);
+  lugar();
+
   // Aparece depois que a página assenta e acena uma vez, sem repetir.
   caixa.hidden = false;
   if (!reduz.matches) {
