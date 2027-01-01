@@ -1,0 +1,58 @@
+{
+ "pt-BR": {
+  "t": "Beta fechado por enquanto",
+  "p": "Estamos testando o RAMS por dentro antes de abrir novas vagas. Nenhum pedido está sendo recebido agora. Quando a beta voltar, o aviso sai nesta página."
+ },
+ "en": {
+  "t": "Beta closed for now",
+  "p": "We are testing RAMS ourselves before opening new spots. No requests are being accepted right now. When the beta returns, it will be announced on this page."
+ },
+ "es": {
+  "t": "Beta cerrada por ahora",
+  "p": "Estamos probando RAMS internamente antes de abrir nuevas plazas. Ahora no se reciben solicitudes. Cuando vuelva la beta, lo anunciaremos en esta página."
+ },
+ "fr": {
+  "t": "Bêta fermée pour le moment",
+  "p": "Nous testons RAMS en interne avant d’ouvrir de nouvelles places. Aucune demande n’est acceptée actuellement. Le retour de la bêta sera annoncé sur cette page."
+ },
+ "de": {
+  "t": "Beta vorerst geschlossen",
+  "p": "Wir testen RAMS intern, bevor wir neue Plätze öffnen. Zurzeit werden keine Anfragen angenommen. Wenn die Beta zurückkehrt, steht es auf dieser Seite."
+ },
+ "it": {
+  "t": "Beta chiusa per ora",
+  "p": "Stiamo provando RAMS internamente prima di aprire nuovi posti. Al momento non accettiamo richieste. Quando la beta tornerà, lo annunceremo in questa pagina."
+ },
+ "id": {
+  "t": "Beta ditutup untuk sementara",
+  "p": "Kami sedang menguji RAMS secara internal sebelum membuka tempat baru. Saat ini tidak ada permintaan yang diterima. Jika beta dibuka lagi, akan diumumkan di halaman ini."
+ },
+ "tr": {
+  "t": "Beta şimdilik kapalı",
+  "p": "Yeni kontenjan açmadan önce RAMS’i kendi içimizde test ediyoruz. Şu anda başvuru alınmıyor. Beta yeniden açıldığında bu sayfada duyurulacak."
+ },
+ "ru": {
+  "t": "Бета пока закрыта",
+  "p": "Мы тестируем RAMS сами, прежде чем открыть новые места. Сейчас заявки не принимаются. Когда бета вернётся, мы сообщим об этом на этой странице."
+ },
+ "hi": {
+  "t": "बीटा फ़िलहाल बंद है",
+  "p": "नई जगहें खोलने से पहले हम RAMS को ख़ुद जाँच रहे हैं। अभी कोई अनुरोध नहीं लिया जा रहा है। बीटा दोबारा खुलने पर इसी पेज पर सूचना दी जाएगी।"
+ },
+ "ja": {
+  "t": "ベータ版は現在休止中です",
+  "p": "新しい枠を開く前に、社内で RAMS をテストしています。現在、申し込みは受け付けていません。再開するときは、このページでお知らせします。"
+ },
+ "ko": {
+  "t": "베타는 현재 닫혀 있습니다",
+  "p": "새 자리를 열기 전에 내부에서 RAMS를 테스트하고 있습니다. 지금은 신청을 받지 않습니다. 베타가 다시 열리면 이 페이지에서 알려 드리겠습니다."
+ },
+ "zh-CN": {
+  "t": "测试版暂时关闭",
+  "p": "在开放新名额之前，我们正在内部测试 RAMS。目前不接受申请。测试版重新开放时，会在本页公布。"
+ },
+ "ar": {
+  "t": "النسخة التجريبية مغلقة حاليًا",
+  "p": "نختبر RAMS داخليًا قبل فتح أماكن جديدة. لا نستقبل أي طلبات الآن. وعند عودة النسخة التجريبية سنعلن ذلك في هذه الصفحة."
+ }
+}
