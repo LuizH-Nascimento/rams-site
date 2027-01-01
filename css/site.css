@@ -5,21 +5,22 @@
 /* ---------- tokens: só o tema Ametista (o site não troca de tema) ---------- */
 :root {
   color-scheme: dark;
-  --bg: #1E0E38; --fg: #F9F0FF; --muted: #DCC9F4; --elev3: #341861;
-  --accent: #8730BF; --accent-light: #DFADFF;
-  --b1: #1E0E38; --b2: #1B1242; --b3: #24103F; --tinta-a: #3B4BD8; --tinta-b: #B03BD8;
+  --bg: #0B0715; --fg: #ECE2FF; --muted: #C8B4F2; --elev3: #25134a;
+  --accent: #7A56C2; --accent-light: #B89BF0; --brasa: #FFB370;
+  --placa: linear-gradient(115deg, #25134a 0 32%, #1b0e36 32% 68%, #170c2e 68%);
+  --barra: linear-gradient(90deg, #B89BF0 0 28%, #7A56C2 28% 66%, #482B82 66%);
+  --titulo: "Bricolage Grotesque", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
   --vidro: color-mix(in srgb, var(--fg) 3.5%, transparent);
   --luz1: color-mix(in srgb, var(--fg) 5%, transparent);
   --luz2: color-mix(in srgb, var(--fg) 9%, transparent);
   --fio: color-mix(in srgb, var(--fg) 6%, transparent);
   --indigo: #6F7CF0; --halo: color-mix(in srgb, var(--accent) 22%, transparent);
-  --forte-a: color-mix(in srgb, var(--accent) 55%, var(--bg)); --forte-b: color-mix(in srgb, #4B5BE0 45%, var(--bg));
-  --forte-fg: var(--fg);
+  --forte-a: #FFC795; --forte-b: #E07F3F; --forte-fg: #0B0715;
 }
 
 /* ---------- base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { background-color: var(--b2); scroll-behavior: smooth; scroll-padding-top: 5rem; font-size: 17px; }
+html { background-color: var(--bg); scroll-behavior: smooth; scroll-padding-top: 5rem; font-size: 17px; }
 /* Menos movimento: para tudo, menos o fogo em quadros do Hades e o toque do Hefesto (decisão do Luiz, 22/12):
    são trocas de desenho no lugar, sem deslocar nada. */
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; }
@@ -27,11 +28,8 @@ html { background-color: var(--b2); scroll-behavior: smooth; scroll-padding-top:
 body {
   margin: 0; color: var(--fg); line-height: 1.6;
   font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
-  background:
-    radial-gradient(60rem 40rem at 85% -10%, color-mix(in srgb, var(--tinta-a) 12%, transparent), transparent 70%),
-    radial-gradient(50rem 36rem at 5% 110%, color-mix(in srgb, var(--tinta-b) 10%, transparent), transparent 70%),
-    linear-gradient(160deg, var(--b1), var(--b2) 55%, var(--b3));
-  background-attachment: fixed;
+  font-family: "Atkinson Hyperlegible Next", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  background: var(--bg) url(../img/templo/mural.svg) center top / max(100vw, 100rem) auto no-repeat fixed;
 }
 h1, h2, h3 { line-height: 1.2; margin: 0; font-weight: 600; }
 p { margin: 0; }
@@ -427,3 +425,52 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem); }
 /* o rodapé ganha folga para o balão não cobrir o texto final */
 body:has(.hefesto:not([hidden])) .rodape { padding-bottom: 9rem; }
 @media print { .hefesto { display: none !important; } }
+
+/* ---------- templo (visual aprovado em 01/01/2027): frontão, colunas, meandro, cantos cortados e luz do alto ---------- */
+h1, h2, h3, .marca span { font-family: var(--titulo); font-weight: 700; }
+.topo { border-bottom: 0; padding-bottom: 1.1rem; background: color-mix(in srgb, var(--bg) 82%, transparent)
+  url(../img/templo/meandro.svg) left bottom 2px / 16px 11px repeat-x; }
+.marca img { width: 3rem; height: auto; }
+
+.caverna:not(.caverna-p) { width: min(28rem, 100%); aspect-ratio: 440 / 470;
+  background: url(../img/templo/templo.svg) center / contain no-repeat; }
+.caverna:not(.caverna-p)::before { inset: 22% 18% 8%; }
+.caverna:not(.caverna-p) .hades { position: absolute; left: 17.5%; top: 29%; width: 65%; }
+.hero { padding-top: 1.5rem; }
+.hero h1 { font-weight: 700; }
+.hero .nome { font-weight: 800; letter-spacing: 0.22em; margin-inline-end: -0.22em; }
+.hero .lema { font-weight: 600; }
+
+.bloco h2 { font-weight: 700; }
+.bloco h2::after { width: 7rem; height: 11px; background: url(../img/templo/meandro-brasa.svg) left / 16px 11px repeat-x; }
+[dir="rtl"] .bloco h2::after { background-position: right; }
+
+/* placa de canto cortado: fio violeta, luz em três tons e barra embaixo */
+.cartao, .caminho, .testes li { position: relative; isolation: isolate; border: 0; border-radius: 0; box-shadow: none;
+  backdrop-filter: none; background: var(--accent);
+  clip-path: polygon(16px 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%, 0 16px); }
+.cartao::before, .caminho::before, .testes li::before { content: ""; position: absolute; inset: 1.5px 1.5px 0; z-index: -1;
+  clip-path: polygon(15px 0, calc(100% - 15px) 0, 100% 15px, 100% 100%, 0 100%, 0 15px);
+  background: var(--barra) left bottom / 100% 6px no-repeat, var(--placa); }
+.caminho { background: #482B82; }
+.caminho.dev { background: var(--brasa); }
+.passo, .selo { border-radius: 0; clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px); }
+.passo { background: var(--brasa); color: var(--bg); }
+.selo { background: #25134a; color: var(--fg); padding: 0.35rem 1.1rem; }
+.faq summary { border-radius: 0; }
+.faq summary::after { color: var(--brasa); }
+.garantias li::before { border-radius: 0; background: var(--brasa); transform: rotate(45deg); }
+
+.botao, .idioma summary, .topo nav a.nav-baixar { border-radius: 0; box-shadow: none;
+  clip-path: polygon(11px 0, calc(100% - 11px) 0, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0 calc(100% - 11px), 0 11px); }
+.botao, .idioma summary { background: #33206a; }
+.botao:hover, .botao:active, .idioma summary:hover, .idioma[open] summary { background: #482B82; }
+.botao.forte, .topo nav a.nav-baixar { color: var(--forte-fg); font-weight: 700; box-shadow: none;
+  background: linear-gradient(105deg, #FFC795 0 30%, #F29A5C 30% 72%, #E07F3F 72%); }
+.botao.forte:hover, .botao.forte:active, .topo nav a.nav-baixar:hover {
+  background: linear-gradient(105deg, #FFD6B0 0 30%, #FFAE73 30% 72%, #F09050 72%); }
+/* o corte dos cantos esconderia o contorno do foco: no teclado o botão volta a ser inteiro */
+.botao:focus-visible, .idioma summary:focus-visible, .topo nav a.nav-baixar:focus-visible { clip-path: none; }
+.em-breve { border-color: var(--accent); border-radius: 0; }
+.rodape { background: url(../img/templo/meandro.svg) left top 2px / 16px 11px repeat-x; border-top: 0; padding-top: 3rem; }
+@media (forced-colors: active) { .cartao, .caminho, .botao { border: 1px solid; clip-path: none; } }

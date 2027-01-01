@@ -64,16 +64,12 @@ def e(s):
 
 
 def hades(r, humor, preguica=False):
-    """Hades v7 reto e sem fundo: corpo parado + cada chama numa tira de 10 quadros que o CSS troca em degraus
-    (stop motion; ver hades_quadros.py). O fogo anima também com 'reduzir movimento' (decisão do Luiz, 22/12); sem botão de pausa (decisão do Luiz, 23/12)."""
+    """Hades D com o fogo animado (WebP em quadros, feito por mascotes.py). O fogo anima também com
+    'reduzir movimento' (decisão do Luiz, 22/12)."""
     lz = ' loading="lazy"' if preguica else ""
-    def u(rel):
-        return f'{r}{rel}?v={versao(rel)}'
-    chamas = "".join(
-        f'<div class="chama chama-{l}"><img src="{u(f"img/hades/anim/{humor}_chama_{l}.svg")}" alt="" width="960" height="114"{lz}></div>'
-        for l in "ed")
-    return (f'<div class="hades hades-{humor}"><picture>'
-            f'<img class="ram" src="{u(f"img/hades/anim/{humor}_corpo.svg")}" alt="" width="300" height="310"{lz}></picture>{chamas}</div>')
+    rel = "img/templo/hades.webp"
+    return (f'<div class="hades hades-{humor}"><img class="ram" src="{r}{rel}?v={versao(rel)}" alt="" '
+            f'width="600" height="632"{lz}></div>')
 
 
 def botao_download(t):
@@ -97,7 +93,7 @@ def hefesto(t, r):
         itens.append(f'<li><span class="breve" data-icone="email">{e(t["hef_email_breve"])}</span></li>')
     itens.append(item("#apoie", t["hef_apoiar"], "apoiar"))
     itens.append(item("#perguntas", t["hef_perg"], "perg"))
-    bolha = f'{r}img/hefesto/bolha.svg?v={versao("img/hefesto/bolha.svg")}'
+    bolha = f'{r}img/hefesto/hefesto.webp?v={versao("img/hefesto/hefesto.webp")}'
     lista = "\n      ".join(itens)
     # quadros do toque (stop motion: tira de 18 desenhos), por cima da bolha parada; o js/hefesto.js só baixa a tira
     # depois que a página carrega, para não pesar a primeira visita
@@ -112,7 +108,7 @@ def hefesto(t, r):
     </ul>
   </div>
   <button class="hef-bolha" type="button" aria-expanded="false" aria-controls="hef-painel">
-    <img class="hef-base" src="{bolha}" alt="" width="112" height="112">{quadros}<span class="so-leitor">{e(t["hef_abrir"])}</span>
+    <img class="hef-base" src="{bolha}" alt="" width="112" height="112"><span class="so-leitor">{e(t["hef_abrir"])}</span>
   </button>
 </div>"""
 
@@ -353,7 +349,7 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
 <meta name="description" content="{e(t["descricao"])}">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; manifest-src 'self'{"; connect-src " + origem(BETA_URL) if BETA_URL else ""}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#1E0E38">
+<meta name="theme-color" content="#0B0715">
 <meta property="og:title" content="{e(t["titulo"])}">
 <meta property="og:description" content="{e(t["og"])}">
 <meta property="og:type" content="website">
@@ -379,7 +375,7 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
 
 <header class="topo">
   <a class="marca" href="#inicio" aria-label="{e(t["marca"])}">
-    <img src="{r}img/hades/favicon.svg?v={versao("img/hades/favicon.svg")}" alt="" width="40" height="28">
+    <img src="{r}img/templo/hades-parado.webp?v={versao("img/templo/hades-parado.webp")}" alt="" width="48" height="51">
     <span>RAMS</span>
   </a>
   <nav aria-label="{e(t["nav"])}">
