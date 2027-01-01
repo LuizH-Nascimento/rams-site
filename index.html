@@ -86,12 +86,12 @@
     <div class="caverna">
       <div class="hades hades-calmo"><picture><img class="ram" src="img/hades/anim/calmo_corpo.svg?v=fb1a893f" alt="" width="300" height="310"></picture><div class="chama chama-e"><img src="img/hades/anim/calmo_chama_e.svg?v=bbf5c792" alt="" width="960" height="114"></div><div class="chama chama-d"><img src="img/hades/anim/calmo_chama_d.svg?v=32bebc93" alt="" width="960" height="114"></div></div>
     </div>
-    <p class="selo"><a href="#beta">Beta fechado do celular: peça seu convite</a></p>
+    <p class="selo"><a href="#beta">Beta fechado por enquanto</a></p>
     <p class="selo-br"><img src="img/bandeiras/br.svg" alt="" width="24" height="16">Projeto brasileiro, feito por desenvolvedor brasileiro</p>
     <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">Uma IA que conecta o seu PC ao Claude e a outras IAs.</span></h1>
     <p class="sub">Você conversa com o Hades, a IA do RAMS, por texto ou voz. Quando a tarefa é grande, ele repassa ao Claude ou ao GPT, com o seu OK, e você acompanha cada passo, até pelo celular.</p>
     <div class="acoes">
-      <a class="botao forte" href="#beta">Quero testar primeiro</a>
+      
       <a class="botao" href="#o-que-e">Como funciona</a>
     </div>
     <ul class="garantias" aria-label="Em resumo">
@@ -182,54 +182,16 @@
     <div class="cartao baixar">
       <div class="caverna caverna-p"><div class="hades hades-feito"><picture><img class="ram" src="img/hades/anim/feito_corpo.svg?v=e3bcb492" alt="" width="300" height="310" loading="lazy"></picture><div class="chama chama-e"><img src="img/hades/anim/feito_chama_e.svg?v=c723095c" alt="" width="960" height="114" loading="lazy"></div><div class="chama chama-d"><img src="img/hades/anim/feito_chama_d.svg?v=cfbe4414" alt="" width="960" height="114" loading="lazy"></div></div></div>
       <div>
-        <p class="destaque">Teste o RAMS no celular antes de todo mundo.</p>
-        <p>Celular: peça seu convite para o beta. Os convites saem em ondas, pelo formulário abaixo.</p>
+        
+        
         <p>PC: em breve, primeiro para quem apoia pelo GitHub Sponsors. Depois virá uma versão de código aberto, totalmente modificável.</p>
         <p class="em-breve">App do PC em breve</p>
       </div>
     </div>
-    <form class="cartao beta" id="beta" novalidate aria-labelledby="t-beta" data-url="https://rams-oficial.pages.dev/v1/pedido-beta" data-idioma="pt" data-beta-e-nome="Escreva o seu nome." data-beta-e-email="Escreva um e-mail válido." data-beta-e-motivo="Use no máximo 500 caracteres." data-beta-e-aceite="Marque a caixa de concordância para continuar." data-beta-e-dados="Confira o nome e o e-mail e tente de novo." data-beta-e-limite="Muitos pedidos desta rede hoje. Tente de novo amanhã." data-beta-e-falha="Não deu para enviar agora. Tente de novo em alguns minutos." data-beta-e-resumo="Corrija os campos marcados." data-beta-enviando="Enviando…">
-      <h3 id="t-beta">Quero ser testador beta</h3>
-      <p>Entre na lista do beta do celular. Os convites saem em ondas. O seu retorno molda o RAMS: o que você contar decide o que melhora primeiro.</p>
-      <p class="vagas">As turmas são pequenas, por isso as vagas de cada uma são limitadas.</p>
-      <div class="campo">
-        <label for="beta-nome">Seu nome</label>
-        <input id="beta-nome" name="nome" type="text" maxlength="60" autocomplete="name" required aria-describedby="beta-nome-erro">
-        <p class="erro" id="beta-nome-erro" hidden></p>
-      </div>
-      <div class="campo">
-        <label for="beta-email">Seu e-mail</label>
-        <input id="beta-email" name="email" type="email" maxlength="254" autocomplete="email" inputmode="email" required aria-describedby="beta-email-erro">
-        <p class="erro" id="beta-email-erro" hidden></p>
-      </div>
-      <div class="campo">
-        <label for="beta-aparelho">Seu aparelho <span class="opcional">(opcional)</span></label>
-        <input id="beta-aparelho" name="aparelho" type="text" maxlength="80" aria-describedby="beta-aparelho-dica">
-        <p class="dica" id="beta-aparelho-dica">Por exemplo: Android 14 com 6 GB</p>
-      </div>
-      <div class="campo">
-        <label for="beta-motivo">O que você quer que o RAMS faça por você? <span class="opcional">(opcional)</span></label>
-        <textarea id="beta-motivo" name="motivo" rows="3" maxlength="500" aria-describedby="beta-motivo-dica beta-motivo-erro"></textarea>
-        <p class="dica" id="beta-motivo-dica">Até 500 caracteres.</p>
-        <p class="erro" id="beta-motivo-erro" hidden></p>
-      </div>
-      <div class="armadilha" aria-hidden="true">
-        <label for="beta-site">Deixe este campo vazio</label>
-        <input id="beta-site" name="site" type="text" tabindex="-1" autocomplete="off">
-      </div>
-      <div class="campo aceite">
-        <input id="beta-aceite" name="aceite" type="checkbox" required aria-describedby="beta-leia beta-aceite-erro">
-        <label for="beta-aceite">Concordo que a Ram’s Studio guarde estes dados só para me convidar ao beta e melhorar o RAMS. Posso pedir para apagar a qualquer momento.</label>
-        <p class="leia" id="beta-leia">Leia a <a href="privacidade/index.html" hreflang="pt-BR">Política de privacidade</a> e os <a href="termos/index.html" hreflang="pt-BR">Termos do beta</a>.</p>
-        <p class="erro" id="beta-aceite-erro" hidden></p>
-      </div>
-      <button class="botao forte" type="submit">Quero ser testador</button>
-      <p class="estado" role="status" aria-live="polite"></p>
-      <div class="sucesso" hidden>
-        <h3 tabindex="-1">Pronto, você está na lista!</h3>
-        <p>Obrigado por ajudar a construir o RAMS. Você recebe um convite por e-mail quando abrir a próxima turma.</p>
-      </div>
-    </form>
+    <div class="cartao" id="beta">
+      <h3 id="t-beta">Beta fechado por enquanto</h3>
+      <p>Estamos testando o RAMS por dentro antes de abrir novas vagas. Nenhum pedido está sendo recebido agora. Quando a beta voltar, o aviso sai nesta página.</p>
+    </div>
   </section>
 
   <section class="bloco" id="apoie" aria-labelledby="t-apoie">
@@ -277,7 +239,6 @@
     <p class="hef-ola" id="hef-ola"><img src="img/hefesto/bolha.svg?v=fe84e891" alt="" width="64" height="64">Oi! Eu sou o Hefesto, o ajudante do Hades. Te levo aonde você precisar:</p>
     <ul class="hef-lista">
       <li><a href="#download" data-icone="baixar">Baixar o RAMS</a></li>
-      <li><a href="#beta" data-icone="beta">Pedir acesso ao beta</a></li>
       <li><a href="mailto:lh24nascimento@gmail.com" data-icone="email">Enviar um e-mail</a></li>
       <li><a href="#apoie" data-icone="apoiar">Apoiar o projeto</a></li>
       <li><a href="#perguntas" data-icone="perg">Ver as perguntas</a></li>

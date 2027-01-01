@@ -47,6 +47,9 @@ PIX_CIDADE = ""      # cidade de quem recebe (até 15 letras, sem acento)
 PIX_VALORES = ("5", "10", "25")  # valores sugeridos em reais, além de "outro valor"
 # Recebedor dos pedidos de beta (Cloudflare Pages do projeto). Vazio = formulário não aparece.
 BETA_URL = "https://rams-oficial.pages.dev/v1/pedido-beta"
+# 31/12/2026: o Luiz fechou a beta. True mostra de novo o formulário e os textos de convite.
+BETA_ABERTA = False
+BETA_FECHADA = json.loads((AQUI / "beta_fechada.json").read_text(encoding="utf-8"))
 # E-mail de contato do balão do Hefesto. Vazio = o balão mostra "em breve". Os textos legais (legal.py) citam o mesmo endereço.
 CONTATO_EMAIL = "lh24nascimento@gmail.com"
 
@@ -86,7 +89,7 @@ def hefesto(t, r):
     def item(href, rotulo, icone):
         return f'<li><a href="{e(href)}" data-icone="{icone}">{e(rotulo)}</a></li>'
     itens = [item("#download", t["hef_baixar"], "baixar")]
-    if BETA_URL:
+    if BETA_URL and BETA_ABERTA:
         itens.append(item("#beta", t["hef_beta"], "beta"))
     if CONTATO_EMAIL:
         itens.append(item("mailto:" + CONTATO_EMAIL, t["hef_email"], "email"))
@@ -236,6 +239,12 @@ def origem(url):
 
 
 def formulario_beta(t, cod):
+    if not BETA_ABERTA:
+        f = BETA_FECHADA[cod]
+        return f"""<div class="cartao" id="beta">
+      <h3 id="t-beta">{e(f["t"])}</h3>
+      <p>{e(f["p"])}</p>
+    </div>"""
     if not BETA_URL:
         return ""
     msgs = " ".join(f'data-{k.replace("_", "-")}="{e(t[k])}"' for k in (
@@ -391,12 +400,12 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
     <div class="caverna">
       {hades(r, "calmo")}
     </div>
-    {f'<p class="selo"><a href="#beta">{e(t["selo"])}</a></p>' if BETA_URL else f'<p class="selo">{e(t["selo"])}</p>'}
+    {f'<p class="selo"><a href="#beta">{e(BETA_FECHADA[cod]["t"])}</a></p>' if not BETA_ABERTA else f'<p class="selo"><a href="#beta">{e(t["selo"])}</a></p>' if BETA_URL else f'<p class="selo">{e(t["selo"])}</p>'}
     <p class="selo-br"><img src="{r}img/bandeiras/br.svg" alt="" width="24" height="16">{e(t["selo_br"])}</p>
     <h1 id="titulo"><span class="nome">RAMS</span><span class="so-leitor">: </span><span class="lema">{e(t["lema"])}</span></h1>
     <p class="sub">{e(t["sub"])}</p>
     <div class="acoes">
-      <a class="botao forte" href="{"#beta" if BETA_URL else "#download"}">{e(t["btn_baixar"])}</a>
+      {f'<a class="botao forte" href="{"#beta" if BETA_URL else "#download"}">{e(t["btn_baixar"])}</a>' if BETA_ABERTA else ""}
       <a class="botao" href="#o-que-e">{e(t["btn_como"])}</a>
     </div>
     <ul class="garantias" aria-label="{e(t["garantias"])}">
@@ -439,8 +448,8 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
     <div class="cartao baixar">
       <div class="caverna caverna-p">{hades(r, "feito", preguica=True)}</div>
       <div>
-        <p class="destaque">{e(t["down_dest"])}</p>
-        <p>{e(t["down_p1"])}</p>
+        {f'<p class="destaque">{e(t["down_dest"])}</p>' if BETA_ABERTA else ""}
+        {f'<p>{e(t["down_p1"])}</p>' if BETA_ABERTA else ""}
         <p>{e(t["down_p2"])}</p>
         {botao_download(t)}
       </div>
