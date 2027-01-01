@@ -437,6 +437,18 @@ def principal(args):
     return 0 if ok and not faltas else 1
 
 
+class Letras(unittest.TestCase):
+    def test_as_letras_dos_outros_alfabetos_estao_em_dia(self):
+        import json
+        spec = importlib.util.spec_from_file_location("fontes", AQUI / "fontes.py")
+        fontes = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(fontes)
+        cobertos = json.loads((SITE / "fontes" / "alfabetos.json").read_text(encoding="utf-8"))
+        for idioma in fontes.LETRAS:
+            faltam = set(fontes.caracteres(idioma)) - set(cobertos[idioma])
+            self.assertFalse(faltam, f"{idioma}: rode python -I _fonte/fontes.py")
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     sys.exit(principal(sys.argv[1:]))
