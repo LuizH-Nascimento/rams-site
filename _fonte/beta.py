@@ -163,7 +163,7 @@ def pagina(e, versao, arquivo, pasta, descricao):
 <title>{e(titulo)}</title>
 <meta name="description" content="{e(descricao)}">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1E0E38">
 <link rel="icon" href="{u("img/hades/favicon.svg")}" type="image/svg+xml">

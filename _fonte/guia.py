@@ -113,7 +113,7 @@ def pagina_guia(e, versao):
 <title>Guia do testador do RAMS</title>
 <meta name="description" content="Como instalar, testar e mandar o relatório da versão de teste do RAMS.">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1E0E38">
 <link rel="icon" href="../img/hades/favicon.svg?v={versao("img/hades/favicon.svg")}" type="image/svg+xml">

@@ -347,7 +347,7 @@ def pagina(t, cod, pasta, sigla, nome, bandeira):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(t["titulo"])}</title>
 <meta name="description" content="{e(t["descricao"])}">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; manifest-src 'self'{"; connect-src " + origem(BETA_URL) if BETA_URL else ""}">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; manifest-src 'self'{"; connect-src " + origem(BETA_URL) if BETA_URL else ""}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0B0715">
 <meta property="og:title" content="{e(t["titulo"])}">
