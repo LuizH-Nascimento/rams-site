@@ -137,7 +137,7 @@ def _pagina(e, versao, titulo, descricao, intro, secoes, atualizada):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titulo)} do RAMS</title>
 <meta name="description" content="{e(descricao)}">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1E0E38">
 <link rel="icon" href="../img/hades/favicon.svg?v={versao("img/hades/favicon.svg")}" type="image/svg+xml">
