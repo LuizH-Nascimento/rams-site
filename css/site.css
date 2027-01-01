@@ -478,3 +478,30 @@ h1, h2, h3, .marca span { font-family: var(--titulo); font-weight: 700; }
 .em-breve { border-color: var(--accent); border-radius: 0; }
 .rodape { background: url(../img/templo/meandro.svg) left top 2px / 16px 11px repeat-x; border-top: 0; padding-top: 3rem; }
 @media (forced-colors: active) { .cartao, .caminho, .botao { border: 1px solid; clip-path: none; } }
+
+/* alfabetos: gerado por _fonte/fontes.py */
+@font-face { font-family: "Golos Text"; font-weight: 400; font-display: swap; src: url("../fontes/ru-400.woff2") format("woff2"); }
+@font-face { font-family: "Golos Text"; font-weight: 700; font-display: swap; src: url("../fontes/ru-700.woff2") format("woff2"); }
+html:lang(ru) { --titulo: "Bricolage Grotesque", "Golos Text", system-ui, sans-serif; }
+html:lang(ru) body { font-family: "Atkinson Hyperlegible Next", "Golos Text", system-ui, sans-serif; }
+@font-face { font-family: "BIZ UDPGothic"; font-weight: 400; font-display: swap; src: url("../fontes/ja-400.woff2") format("woff2"); }
+@font-face { font-family: "BIZ UDPGothic"; font-weight: 700; font-display: swap; src: url("../fontes/ja-700.woff2") format("woff2"); }
+html:lang(ja) { --titulo: "Bricolage Grotesque", "BIZ UDPGothic", system-ui, sans-serif; }
+html:lang(ja) body { font-family: "Atkinson Hyperlegible Next", "BIZ UDPGothic", system-ui, sans-serif; }
+@font-face { font-family: "IBM Plex Sans KR"; font-weight: 400; font-display: swap; src: url("../fontes/ko-400.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans KR"; font-weight: 700; font-display: swap; src: url("../fontes/ko-700.woff2") format("woff2"); }
+html:lang(ko) { --titulo: "Bricolage Grotesque", "IBM Plex Sans KR", system-ui, sans-serif; }
+html:lang(ko) body { font-family: "Atkinson Hyperlegible Next", "IBM Plex Sans KR", system-ui, sans-serif; }
+@font-face { font-family: "Noto Sans SC"; font-weight: 400; font-display: swap; src: url("../fontes/zh-400.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans SC"; font-weight: 700; font-display: swap; src: url("../fontes/zh-700.woff2") format("woff2"); }
+html:lang(zh) { --titulo: "Bricolage Grotesque", "Noto Sans SC", system-ui, sans-serif; }
+html:lang(zh) body { font-family: "Atkinson Hyperlegible Next", "Noto Sans SC", system-ui, sans-serif; }
+@font-face { font-family: "Readex Pro"; font-weight: 400; font-display: swap; src: url("../fontes/ar-400.woff2") format("woff2"); }
+@font-face { font-family: "Readex Pro"; font-weight: 700; font-display: swap; src: url("../fontes/ar-700.woff2") format("woff2"); }
+html:lang(ar) { --titulo: "Bricolage Grotesque", "Readex Pro", system-ui, sans-serif; }
+html:lang(ar) body { font-family: "Atkinson Hyperlegible Next", "Readex Pro", system-ui, sans-serif; }
+@font-face { font-family: "Anek Devanagari"; font-weight: 400; font-display: swap; src: url("../fontes/hi-400.woff2") format("woff2"); }
+@font-face { font-family: "Anek Devanagari"; font-weight: 700; font-display: swap; src: url("../fontes/hi-700.woff2") format("woff2"); }
+html:lang(hi) { --titulo: "Bricolage Grotesque", "Anek Devanagari", system-ui, sans-serif; }
+html:lang(hi) body { font-family: "Atkinson Hyperlegible Next", "Anek Devanagari", system-ui, sans-serif; }
+/* alfabetos: fim */
