@@ -64,12 +64,18 @@ def e(s):
 
 
 def hades(r, humor, preguica=False):
-    """Hades D com o fogo animado (WebP em quadros, feito por mascotes.py). O fogo anima também com
-    'reduzir movimento' (decisão do Luiz, 22/12)."""
+    """Hades D: corpo parado e duas chamas em tiras de 48 desenhos que o CSS passa em degraus (os mesmos
+    arquivos do app). O fogo anima também com 'reduzir movimento' (decisão do Luiz, 22/12)."""
     lz = ' loading="lazy"' if preguica else ""
-    rel = "img/templo/hades.webp"
-    return (f'<div class="hades hades-{humor}"><img class="ram" src="{r}{rel}?v={versao(rel)}" alt="" '
-            f'width="600" height="632"{lz}></div>')
+
+    def img(nome, extra):
+        rel = f"img/templo/{nome}.webp"
+        return f'<img src="{r}{rel}?v={versao(rel)}" alt=""{extra}{lz}>'
+
+    chamas = "".join(f'<span class="chama chama-{lado}">{img(f"fogo_{lado}", ' width="4800" height="176"')}</span>'
+                     for lado in ("e", "d"))
+    corpo = img(f"{humor}_corpo", ' class="ram" width="600" height="620"')
+    return f'<div class="hades hades-{humor}"><div class="hades-conj">{corpo}{chamas}</div></div>'
 
 
 def botao_download(t):

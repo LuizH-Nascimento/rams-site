@@ -1,6 +1,7 @@
 """Hades D (fogo animado), placa de ébano e ouro e Hefesto E, aprovados em 01/01/2027.
 
 Uso (na pasta do repositório):  <python com PIL> -I -B _fonte/mascotes.py <python com Playwright>
+O corpo e as tiras de fogo em img/templo (<humor>_corpo, fogo_e, fogo_d) vêm do app (apps/pc/ui/img/hades).
 Só lê D:\\Rams\\Saidas\\Carneiro_Hades\\v10_meio_termo; grava WebP e ícones em img/. Rodar só se o desenho mudar.
 """
 import base64
@@ -61,10 +62,7 @@ def main():
         return im.resize((LARG, ALT), Image.LANCZOS)
 
     (IMG / "templo").mkdir(parents=True, exist_ok=True)
-    animado = [desenha(f) for f in quadros[::2]]  # 3 s, 45 desenhos
-    animado[0].save(IMG / "templo" / "hades.webp", save_all=True, append_images=animado[1:], duration=67, loop=0,
-                    quality=76, method=5, minimize_size=True)
-    parado = animado[0]
+    parado = desenha(quadros[0])
     parado.resize((300, 316), Image.LANCZOS).save(IMG / "templo" / "hades-parado.webp", quality=84, method=6)
     Image.open(tmp / "hefesto.png").resize((256, 256), Image.LANCZOS).save(IMG / "hefesto" / "hefesto.webp", quality=86, method=6)
 
@@ -94,7 +92,7 @@ def main():
     (h / "favicon.svg").write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><image width="96" height="96" '
                                    f'href="data:image/png;base64,{base64.b64encode(b.getvalue()).decode()}"/></svg>\n',
                                    encoding="utf-8", newline="\n")
-    for f in (IMG / "templo" / "hades.webp", IMG / "templo" / "hades-parado.webp", IMG / "hefesto" / "hefesto.webp"):
+    for f in (IMG / "templo" / "hades-parado.webp", IMG / "hefesto" / "hefesto.webp"):
         print(f.name, f.stat().st_size)
 
 
