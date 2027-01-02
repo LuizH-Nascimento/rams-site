@@ -168,24 +168,24 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem); }
 
 /* ---------- Hades v7 ----------
    Sem quadro de fundo: só o troféu (tábua, busto e cabeça reta) sobre a página, com um brilho leve atrás.
-   O corpo é uma imagem parada; cada chama é uma tira de 10 desenhos (img/hades/anim, gerada por
-   hades_quadros.py) que o CSS troca em degraus, como stop motion, só com transform: nada é redesenhado.
+   O corpo é uma imagem parada; cada chama é uma tira de 48 desenhos (img/templo/fogo_e|d.webp, os do app)
+   que o CSS troca em degraus, 30 por segundo, só com transform: nada é redesenhado.
    Fora da tela, nada anima (animacoes.js). Com menos movimento o fogo segue em quadros, sem respirar. */
 .caverna { position: relative; isolation: isolate; flex: none; }
 .caverna::before { content: ""; position: absolute; inset: 10% 8% 12%; z-index: -1; border-radius: 50%; pointer-events: none;
   background: radial-gradient(closest-side, color-mix(in srgb, #6C5CE8 26%, transparent), transparent); }
 .hades { position: relative; width: min(17rem, 50vw); }
 .hades picture { display: block; }
+.hades-conj { position: relative; line-height: 0; }
 .hades .ram { display: block; width: 100%; height: auto; filter: drop-shadow(0 0.8rem 1.4rem rgb(0 0 0 / 0.45)); }
 .caverna-p .hades { width: 9rem; }
 @media (max-width: 40rem) { .caverna-p .hades { width: 6rem; } }
-.hades-calmo { --ritmo: 1.2s; } .hades-feito { --ritmo: 0.9s; } /* 10 quadros: ~120 ms cada no calmo */
-/* hades-ancoras:inicio (gerado por _fonte/hades_quadros.py) */
-.chama { position: absolute; width: 32.000%; aspect-ratio: 96 / 114; overflow: hidden; }
-.chama-e { left: 14.020%; top: 6.570%; }
-.chama-d { left: 53.980%; top: 6.570%; }
-.chama img { position: absolute; top: 0; left: 0; width: 1000%; max-width: none; height: 100%; }
-/* hades-ancoras:fim */
+/* âncoras do Hades D (as do app), em partes do corpo de 600 x 620: a chama nasce na ponta de cada chifre */
+.chama { position: absolute; width: 18.62%; aspect-ratio: 55.86 / 98.04; top: 1.635%; overflow: hidden;
+  pointer-events: none; transform-origin: 50% 94.2%; }
+.chama-e { left: 9.753%; } .chama-d { left: 71.627%; }
+.hades-feito .chama { transform: scale(1.2); }
+.chama img { position: absolute; top: 0; left: 0; width: 4800%; max-width: none; height: 100%; }
 
 
 /* ---------- movimento ----------
@@ -198,13 +198,8 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem); }
   /* entrada: o Hades sobe, assenta, abaixa um pouco (antecipação) e as chamas acendem com mola */
   .hero .hades { animation: surge 1100ms var(--curva-entrar) backwards; }
   .hero .chama { animation: acende 760ms var(--curva-mola) 780ms backwards; }
-  /* respiração (propriedade translate, que soma com o transform dos quadros); as chamas vêm 180 ms
-     depois do corpo (follow-through) */
-  .hades .ram { will-change: translate; animation: respira 4.5s var(--curva-padrao) infinite; }
-  /* fogo em stop motion: 10 desenhos trocados em degraus; o chifre direito começa em outro quadro */
-  .chama img { will-change: transform, translate; animation: quadros var(--ritmo) steps(10) infinite,
-    respira 4.5s var(--curva-padrao) 180ms infinite; }
-  .chama-d img { animation-delay: -0.6s, 180ms; }
+  /* respiração do conjunto: corpo e chamas sobem juntos */
+  .hades-conj { will-change: translate; animation: respira 4.5s var(--curva-padrao) infinite; }
   .hero > :not(.caverna) { animation: entra 620ms var(--curva-entrar) backwards; }
   .hero > :nth-child(2) { animation-delay: 380ms; } .hero > :nth-child(3) { animation-delay: 440ms; }
   .hero > :nth-child(4) { animation-delay: 500ms; } .hero > :nth-child(5) { animation-delay: 560ms; }
@@ -228,12 +223,10 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem); }
 @keyframes respira { 0%, 100% { translate: 0 0; } 50% { translate: 0 -3px; } }
 @keyframes entra { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
 @keyframes quadros { to { transform: translateX(-100%); } }
-/* fogo em stop motion também com menos movimento (sem a respiração, que desloca) */
-@media (prefers-reduced-motion: reduce) {
-  .chama img { animation: quadros var(--ritmo) steps(10) infinite; }
-  .chama-d img { animation-delay: -0.6s; }
-}
-.hades.fora, .hades.fora img, .hades.fora .chama { animation-play-state: paused !important; }
+/* o fogo segue também com menos movimento (decisão do Luiz); o chifre direito vai meio ciclo à frente */
+.chama img { will-change: transform; animation: quadros 1.6s steps(48) infinite; }
+.chama-d img { animation-delay: -0.8s; }
+.hades.fora, .hades.fora * { animation-play-state: paused !important; }
 
 
 .rodape { text-align: center; color: var(--muted); font-size: 0.9rem; padding: 2.5rem 1rem 3rem; border-top: 1px solid var(--fio); }
